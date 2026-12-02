@@ -138,6 +138,23 @@ class OfficialGallery extends HTMLElement {
       if (this.hasAttribute('preview')) { this.preview(entries,day); return; }
       const grid = element('div');
       if (booth) {
+        if (entries.some(item => item.zone)) {
+          const groups = new Map();
+          for (const item of entries.filter(i => dayStatus(i,day) !== 'other')) {
+            const title = item.zone ? '판매 굿즈 · '+item.zone+'존 자판기' : item.kind;
+            if (!groups.has(title)) groups.set(title, []);
+            groups.get(title).push(item);
+          }
+          this.replaceChildren();
+          for (const [title, photos] of groups) {
+            const section = element('section','section');
+            const grid = element('div','photoGrid');
+            grid.append(...photos.map(i => card(i,false)));
+            section.append(element('h2','',title+' ('+photos.length+')'),grid);
+            this.append(section);
+          }
+          return;
+        }
         const section = element('section', 'section');
         section.append(element('h2','','공식 굿즈·참여 보상 이미지'), grid);
         this.replaceChildren(section);

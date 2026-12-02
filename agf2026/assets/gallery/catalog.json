@@ -432,22 +432,9 @@
   },
   {
     "booth": "A10",
-    "title": "직원 창작 굿즈 자판기 상품표",
-    "kind": "판매",
-    "condition": "A·B존 자판기에서 카드로 구매 · 판매 수익금 전액 기부",
-    "src": "assets/gallery/new-a10-vending.webp",
-    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
-    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png?type=w1678",
-    "days": [
-      4,
-      6
-    ]
-  },
-  {
-    "booth": "A10",
     "title": "버터 백팩",
     "kind": "참여 보상",
-    "condition": "부스 사진에 #에피드게임즈 #AGF #공식입장이아닙니다 태그를 달아 SNS 게시 후 매직미러 인증 · 소진 시 종료",
+    "condition": "부스 사진을 #에피드게임즈 #AGF #공식입장이아닙니다 태그와 함께 SNS에 올리고 게시글 화면을 부스 매직미러에 비추세요. 인증되면 자판기에서 지급합니다. 1인 1회 · 당일 수량 소진 시 종료.",
     "src": "assets/gallery/new-a10-backpack.webp",
     "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMjE5/MDAxNzk1NzY4MzU3NDI4.ToVmLQWw2jC03_Jkxg2xA6Leqc1ldRcVJnUkYfYZsfAg.xyDsfervZsxr3fiK5G_qvGtqIOmo85E-A6M0gz3guYEg.PNG/4.png?type=w1678",
@@ -460,7 +447,7 @@
     "booth": "A10",
     "title": "특특대 우로롱 쿠션",
     "kind": "참여 보상",
-    "condition": "SNS 인증 참여자 중 매일 17시 5명 추첨 · 당첨 DM 확인 후 부스 수령",
+    "condition": "SNS 인증 이벤트 참여자 중 매일 17시에 5명을 추첨합니다. 부스 전광판과 참여 계정 DM에서 당첨 여부를 확인하고 부스에서 수령하세요.",
     "src": "assets/gallery/new-a10-cushion.webp",
     "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMjUw/MDAxNzk1NzY4MzYxMTcw.K1BvTfvsz0wVlB-jJayentKInilgJDeQUwDa7hXD18Mg.iURCScyDQiKWLXTlbu5-J512MISdRMf6HFnj1hc5Ocsg.PNG/5.png?type=w1678",
@@ -468,6 +455,454 @@
       4,
       6
     ]
+  },
+  {
+    "booth": "A10",
+    "title": "크레페 금속 배지",
+    "kind": "판매",
+    "condition": "A존 자판기 · 18,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-a-01.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "A"
+  },
+  {
+    "booth": "A10",
+    "title": "조안 LD 다키마쿠라 커버",
+    "kind": "판매",
+    "condition": "A존 자판기 · 52,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-a-02.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "A"
+  },
+  {
+    "booth": "A10",
+    "title": "한복 담요",
+    "kind": "판매",
+    "condition": "A존 자판기 · 30,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-a-03.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "A"
+  },
+  {
+    "booth": "A10",
+    "title": "물·불 양면 아크릴 블록",
+    "kind": "판매",
+    "condition": "A존 자판기 · 14,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-a-04.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "A"
+  },
+  {
+    "booth": "A10",
+    "title": "파워타워 코롯토 세트",
+    "kind": "판매",
+    "condition": "A존 자판기 · 40,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-a-05.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "A"
+  },
+  {
+    "booth": "A10",
+    "title": "버터 안경닦이",
+    "kind": "판매",
+    "condition": "A존 자판기 · 6,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-a-06.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "A"
+  },
+  {
+    "booth": "A10",
+    "title": "앨리스 안경닦이",
+    "kind": "판매",
+    "condition": "A존 자판기 · 6,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-a-07.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "A"
+  },
+  {
+    "booth": "A10",
+    "title": "리온 안경닦이",
+    "kind": "판매",
+    "condition": "A존 자판기 · 6,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-a-08.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "A"
+  },
+  {
+    "booth": "A10",
+    "title": "슈로 아크릴 키링",
+    "kind": "판매",
+    "condition": "A존 자판기 · 7,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-a-09.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "A"
+  },
+  {
+    "booth": "A10",
+    "title": "버터 아크릴 키링",
+    "kind": "판매",
+    "condition": "A존 자판기 · 7,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-a-10.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "A"
+  },
+  {
+    "booth": "A10",
+    "title": "코미 아크릴 키링",
+    "kind": "판매",
+    "condition": "A존 자판기 · 7,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-a-11.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "A"
+  },
+  {
+    "booth": "A10",
+    "title": "영춘 아크릴 키링",
+    "kind": "판매",
+    "condition": "A존 자판기 · 7,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-a-12.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "A"
+  },
+  {
+    "booth": "A10",
+    "title": "아크릴 자석 코롯토",
+    "kind": "판매",
+    "condition": "A존 자판기 · 22,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-a-13.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "A"
+  },
+  {
+    "booth": "A10",
+    "title": "스피키 쿠션 키링",
+    "kind": "판매",
+    "condition": "A존 자판기 · 20,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-a-14.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "A"
+  },
+  {
+    "booth": "A10",
+    "title": "회색 티셔츠",
+    "kind": "판매",
+    "condition": "A존 자판기 · 30,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-a-15.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "A"
+  },
+  {
+    "booth": "A10",
+    "title": "요미 기도 티셔츠",
+    "kind": "판매",
+    "condition": "A존 자판기 · 30,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-a-16.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "A"
+  },
+  {
+    "booth": "A10",
+    "title": "에피카 아크릴 스탠드",
+    "kind": "판매",
+    "condition": "B존 자판기 · 8,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-b-01.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "B"
+  },
+  {
+    "booth": "A10",
+    "title": "우이 아크릴 스탠드",
+    "kind": "판매",
+    "condition": "B존 자판기 · 8,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-b-02.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "B"
+  },
+  {
+    "booth": "A10",
+    "title": "잉클 아크릴 스탠드",
+    "kind": "판매",
+    "condition": "B존 자판기 · 8,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-b-03.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "B"
+  },
+  {
+    "booth": "A10",
+    "title": "사샤 아크릴 스탠드",
+    "kind": "판매",
+    "condition": "B존 자판기 · 8,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-b-04.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "B"
+  },
+  {
+    "booth": "A10",
+    "title": "한복 블랑셰 LD 스탠드",
+    "kind": "판매",
+    "condition": "B존 자판기 · 10,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-b-05.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "B"
+  },
+  {
+    "booth": "A10",
+    "title": "바니걸 리스티 LD 스탠드",
+    "kind": "판매",
+    "condition": "B존 자판기 · 10,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-b-06.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "B"
+  },
+  {
+    "booth": "A10",
+    "title": "아야 LD 스탠드",
+    "kind": "판매",
+    "condition": "B존 자판기 · 10,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-b-07.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "B"
+  },
+  {
+    "booth": "A10",
+    "title": "피코라 LD 스탠드",
+    "kind": "판매",
+    "condition": "B존 자판기 · 10,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-b-08.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "B"
+  },
+  {
+    "booth": "A10",
+    "title": "스피키 LD 스탠드",
+    "kind": "판매",
+    "condition": "B존 자판기 · 10,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-b-09.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "B"
+  },
+  {
+    "booth": "A10",
+    "title": "키디언 아크릴 코롯토",
+    "kind": "판매",
+    "condition": "B존 자판기 · 8,500원 · 카드 결제",
+    "src": "assets/gallery/trickcal-b-10.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "B"
+  },
+  {
+    "booth": "A10",
+    "title": "버터 아크릴 코롯토",
+    "kind": "판매",
+    "condition": "B존 자판기 · 8,500원 · 카드 결제",
+    "src": "assets/gallery/trickcal-b-11.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "B"
+  },
+  {
+    "booth": "A10",
+    "title": "티그 아크릴 코롯토",
+    "kind": "판매",
+    "condition": "B존 자판기 · 8,500원 · 카드 결제",
+    "src": "assets/gallery/trickcal-b-12.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "B"
+  },
+  {
+    "booth": "A10",
+    "title": "코미 아크릴 코롯토",
+    "kind": "판매",
+    "condition": "B존 자판기 · 8,500원 · 카드 결제",
+    "src": "assets/gallery/trickcal-b-13.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "B"
+  },
+  {
+    "booth": "A10",
+    "title": "슈로 아크릴 코롯토",
+    "kind": "판매",
+    "condition": "B존 자판기 · 8,500원 · 카드 결제",
+    "src": "assets/gallery/trickcal-b-14.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "B"
+  },
+  {
+    "booth": "A10",
+    "title": "에르핀 & 벨리타 아크릴 코롯토",
+    "kind": "판매",
+    "condition": "B존 자판기 · 9,000원 · 카드 결제",
+    "src": "assets/gallery/trickcal-b-15.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "B"
+  },
+  {
+    "booth": "A10",
+    "title": "코미 데굴데굴 코롯토",
+    "kind": "판매",
+    "condition": "B존 자판기 · 8,500원 · 카드 결제",
+    "src": "assets/gallery/trickcal-b-16.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
+    "days": [
+      4,
+      6
+    ],
+    "zone": "B"
   },
   {
     "booth": "A11",

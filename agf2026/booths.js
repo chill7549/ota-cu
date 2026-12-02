@@ -10,7 +10,7 @@ export const booths = [
   { id: "A07", name: "아크시스템웍스 아시아", x: 527, y: 610, aliases: "ARC SYSTEM WORKS ASIA 아크시스템웍스아시아" },
   { id: "A08", name: "hololive Dreams", x: 1062, y: 525, aliases: "홀로라이브 드림즈 홀로라이브드림즈" },
   { id: "A09", name: "고양이와 스프", x: 1166, y: 538, aliases: "Cats and Soup" },
-  { id: "A10", name: "에피드게임즈의 공식입장이 아닙니다", x: 1247, y: 502, aliases: "에피드게임즈 트릭컬 리바이브" },
+  { id: "A10", name: "트릭컬 리바이브 · 에피드게임즈의 공식입장이 아닙니다", x: 1247, y: 502, aliases: "에피드게임즈 트릭컬 리바이브 Trickcal" },
   { id: "A11", name: "스마일게이트", x: 77, y: 421, aliases: "Smilegate" },
   { id: "A12", name: "브라운더스트2", x: 216, y: 379, aliases: "Browndust2 브더2" },
   { id: "A13", name: "스콘", x: 498, y: 395, aliases: "SCON" },

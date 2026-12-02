@@ -1,16 +1,971 @@
 [
   {
+    "booth": "A01",
+    "title": "라라잼 포토카드와 DLsite 1,000P 쿠폰",
+    "kind": "참여 보상",
+    "condition": "DLsite 한국 X 팔로우 화면을 카운터에 제시 · 포토카드 랜덤",
+    "src": "assets/gallery/new-a01-photo.webp",
+    "source": "https://x.com/DLsiteKR_Revive/status/2127674059940831691",
+    "original": "https://pbs.twimg.com/media/HYBZKIbbkAA-aDG.jpg",
+    "days": null
+  },
+  {
+    "booth": "A01",
+    "title": "라임라이트 레모네이드 잼 마우스패드",
+    "kind": "참여 보상",
+    "condition": "애니메이트 부스에서 랠리 용지 수령 → viviON 부스에서 스탬프 및 카운터 확인",
+    "src": "assets/gallery/new-a01-mousepad.webp",
+    "source": "https://x.com/DLsiteKR_Revive/status/2127674059940831691",
+    "original": "https://pbs.twimg.com/media/HYBZMLkb0AAZsdO.jpg",
+    "days": null
+  },
+  {
+    "booth": "A02",
+    "title": "웰컴 키트",
+    "kind": "참여 보상",
+    "condition": "실버 팰리스 부스 방문",
+    "src": "assets/gallery/new-a02-welcome.webp",
+    "source": "https://x.com/SilverPalace_KO/status/2125152462646473215",
+    "original": "https://pbs.twimg.com/media/HX4G3q7awAA64ou.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A02",
+    "title": "수사 폴더와 알프의 핫팩",
+    "kind": "참여 보상",
+    "condition": "스토어 사전예약 인증",
+    "src": "assets/gallery/new-a02-reserve.webp",
+    "source": "https://x.com/SilverPalace_KO/status/2125152462646473215",
+    "original": "https://pbs.twimg.com/media/HX4G3q7awAA64ou.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A02",
+    "title": "캐릭터 코스터",
+    "kind": "참여 보상",
+    "condition": "현장 사진을 해시태그와 함께 SNS에 게시 · 랜덤",
+    "src": "assets/gallery/new-a02-coaster.webp",
+    "source": "https://x.com/SilverPalace_KO/status/2125152462646473215",
+    "original": "https://pbs.twimg.com/media/HX4G3q7awAA64ou.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A02",
+    "title": "캔배지 세트·아크릴 색지·PVC 토트백",
+    "kind": "참여 보상",
+    "condition": "실버 팰리스 현장 시연 참여",
+    "src": "assets/gallery/new-a02-demo.webp",
+    "source": "https://x.com/SilverPalace_KO/status/2125152462646473215",
+    "original": "https://pbs.twimg.com/media/HX4G3rBasAAN3nX.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A02",
+    "title": "한정 포토카드",
+    "kind": "참여 보상",
+    "condition": "현장 특별 미션에 참여해 숨겨진 단서를 찾기",
+    "src": "assets/gallery/new-a02-photo.webp",
+    "source": "https://x.com/SilverPalace_KO/status/2125152462646473215",
+    "original": "https://pbs.twimg.com/media/HX4G3rBasAAN3nX.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A02",
+    "title": "럭키드로우 경품",
+    "kind": "참여 보상",
+    "condition": "럭키드로우 당첨 시 캐릭터 스탠드 등 지급",
+    "src": "assets/gallery/new-a02-draw.webp",
+    "source": "https://x.com/SilverPalace_KO/status/2125152462646473215",
+    "original": "https://pbs.twimg.com/media/HX4G3rBasAAN3nX.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A03",
+    "title": "페르소나4 리바이벌 색박 포토카드",
+    "kind": "참여 보상",
+    "condition": "게임 시연 · 8종 중 랜덤 1장",
+    "src": "assets/gallery/new-a03-demo.webp",
+    "source": "https://x.com/Atlus_korea/status/2124699473830117732",
+    "original": "https://pbs.twimg.com/media/HXSZBvWbQAAeMBh.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A03",
+    "title": "주인공 홀로모델 체험판 포토카드",
+    "kind": "참여 보상",
+    "condition": "Steam 찜 등록",
+    "src": "assets/gallery/new-a03-wish.webp",
+    "source": "https://x.com/Atlus_korea/status/2124699473830117732",
+    "original": "https://pbs.twimg.com/media/HXSZBvWbQAAeMBh.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A03",
+    "title": "P4R 뮤직 키링",
+    "kind": "참여 보상",
+    "condition": "스탬프 랠리 참여",
+    "src": "assets/gallery/new-a03-music.webp",
+    "source": "https://x.com/Atlus_korea/status/2124699473830117732",
+    "original": "https://pbs.twimg.com/media/HXSZBvPaEAAAHdE.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A03",
+    "title": "P4G 주인공 인형",
+    "kind": "참여 보상",
+    "condition": "공식 X 팔로우 후 부스 사진에 #AGF_아틀러스 태그 달아 게시 · 행사 후 10명 추첨",
+    "src": "assets/gallery/new-a03-plush.webp",
+    "source": "https://x.com/Atlus_korea/status/2124699473830117732",
+    "original": "https://pbs.twimg.com/media/HXSZBvPaEAAAHdE.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A03",
+    "title": "메타포 판타지 소설풍 책자와 엽서",
+    "kind": "참여 보상",
+    "condition": "검의 시련 체험 · 동봉 엽서 디자인 랜덤",
+    "src": "assets/gallery/new-a03-book.webp",
+    "source": "https://x.com/Atlus_korea/status/2124699473830117732",
+    "original": "https://pbs.twimg.com/media/HXSZBvea4AA6SlP.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A03",
+    "title": "호모 텐타 손수건",
+    "kind": "참여 보상",
+    "condition": "책자에서 당첨 스티커 발견 시 수령 현장에서 확인·교환",
+    "src": "assets/gallery/new-a03-towel.webp",
+    "source": "https://x.com/Atlus_korea/status/2124699473830117732",
+    "original": "https://pbs.twimg.com/media/HXSZBvea4AA6SlP.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A03",
+    "title": "잭 프로스트 선캡",
+    "kind": "참여 보상",
+    "condition": "메타포 부스에서 배포",
+    "src": "assets/gallery/new-a03-cap.webp",
+    "source": "https://x.com/Atlus_korea/status/2124699473830117732",
+    "original": "https://pbs.twimg.com/media/HXSZBvea4AA6SlP.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A04",
+    "title": "크리스마스 리스 키링·스티커·여권 케이스·아크릴 장식",
+    "kind": "판매",
+    "condition": "신규 굿즈는 옵션별 1인 최대 3개까지 구매할 수 있어요.",
+    "src": "assets/gallery/a04-shop.webp",
+    "source": "https://game.naver.com/lounge/stellasora/board/detail/8490248",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfODQg/MDAxNzk1MDcyNDIzMDU5.mq8uhTWgL2VMZQ7dzH77HEpfJiqRLhmb_ppCBaMnTyQg.AsOfslhkQMxNqP6B-tWt7jHS51qN1SqwhdNajCnt0qQg.JPEG/%E5%B1%95%E5%8C%BA%E5%86%85%E5%AE%B9%E4%B8%80%E8%A7%882.jpg?type=w1678",
+    "days": null
+  },
+  {
+    "booth": "A04",
+    "title": "기념 엽서와 포토카드",
+    "kind": "구매 특전",
+    "condition": "1만 원 이상 구매하면 기념 엽서 1장, 3만 원 이상 구매하면 포토카드 2종 중 무작위 1장을 증정해요.",
+    "src": "assets/gallery/a04-bonus.webp",
+    "source": "https://game.naver.com/lounge/stellasora/board/detail/8490248",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfODQg/MDAxNzk1MDcyNDIzMDU5.mq8uhTWgL2VMZQ7dzH77HEpfJiqRLhmb_ppCBaMnTyQg.AsOfslhkQMxNqP6B-tWt7jHS51qN1SqwhdNajCnt0qQg.JPEG/%E5%B1%95%E5%8C%BA%E5%86%85%E5%AE%B9%E4%B8%80%E8%A7%882.jpg?type=w1678",
+    "days": null
+  },
+  {
+    "booth": "A04",
+    "title": "대왕 주사위 · 증명사진 디자인 경품",
+    "kind": "참여 보상",
+    "condition": "12월 4일 주사위 체험 경품. 지급 조건과 잔여 수량은 현장에서 확인하세요.",
+    "src": "assets/gallery/new-a04-friday.webp",
+    "source": "https://game.naver.com/lounge/stellasora/board/detail/8490248",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfMTQ3/MDAxNzk1MDcyNDIzMTk1.hrbRkZAIaWWp5FLhomBCk3ck8YWErLqsx9txg0EQ7S0g.NRZbq-6uzReKvfKUQLq7_bt_T_TtSkG7vWwTGAU6Xiwg.PNG/%E5%B1%95%E5%8C%BA%E5%86%85%E5%AE%B9%E4%B8%80%E8%A7%881(%E6%94%B9).png?type=w1678",
+    "days": [
+      4
+    ]
+  },
+  {
+    "booth": "A04",
+    "title": "대왕 주사위 · 티켓 디자인 경품",
+    "kind": "참여 보상",
+    "condition": "12월 6일 주사위 체험 경품. 지급 조건과 잔여 수량은 현장에서 확인하세요.",
+    "src": "assets/gallery/new-a04-sunday.webp",
+    "source": "https://game.naver.com/lounge/stellasora/board/detail/8490248",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfMTQ3/MDAxNzk1MDcyNDIzMTk1.hrbRkZAIaWWp5FLhomBCk3ck8YWErLqsx9txg0EQ7S0g.NRZbq-6uzReKvfKUQLq7_bt_T_TtSkG7vWwTGAU6Xiwg.PNG/%E5%B1%95%E5%8C%BA%E5%86%85%E5%AE%B9%E4%B8%80%E8%A7%881(%E6%94%B9).png?type=w1678",
+    "days": [
+      6
+    ]
+  },
+  {
+    "booth": "A04",
+    "title": "레벨 40 인증 왕쇼핑백",
+    "kind": "참여 보상",
+    "condition": "레벨 40 이상 마왕 인증 시 획득 기회. 수량 소진 시 종료될 수 있어요.",
+    "src": "assets/gallery/new-a04-bag.webp",
+    "source": "https://game.naver.com/lounge/stellasora/board/detail/8490248",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfMTQ3/MDAxNzk1MDcyNDIzMTk1.hrbRkZAIaWWp5FLhomBCk3ck8YWErLqsx9txg0EQ7S0g.NRZbq-6uzReKvfKUQLq7_bt_T_TtSkG7vWwTGAU6Xiwg.PNG/%E5%B1%95%E5%8C%BA%E5%86%85%E5%AE%B9%E4%B8%80%E8%A7%881(%E6%94%B9).png?type=w1678",
+    "days": null
+  },
+  {
+    "booth": "A04",
+    "title": "스탬프 랠리 왕부채",
+    "kind": "참여 보상",
+    "condition": "현장 스탬프 미션 완료 시 수령. 당일 운영과 재고는 현장에서 확인하세요.",
+    "src": "assets/gallery/new-a04-fan.webp",
+    "source": "https://game.naver.com/lounge/stellasora/board/detail/8490248",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfMTQ3/MDAxNzk1MDcyNDIzMTk1.hrbRkZAIaWWp5FLhomBCk3ck8YWErLqsx9txg0EQ7S0g.NRZbq-6uzReKvfKUQLq7_bt_T_TtSkG7vWwTGAU6Xiwg.PNG/%E5%B1%95%E5%8C%BA%E5%86%85%E5%AE%B9%E4%B8%80%E8%A7%881(%E6%94%B9).png?type=w1678",
+    "days": null
+  },
+  {
+    "booth": "A05",
+    "title": "25mm 배지",
+    "kind": "참여 보상",
+    "condition": "사격 미션 완료 · 랜덤 1개",
+    "src": "assets/gallery/new-a05-badge.webp",
+    "source": "https://x.com/GFLLC_KR/status/2126121326515785785",
+    "original": "https://pbs.twimg.com/media/HYCisyZacAArmEu.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "A05",
+    "title": "SD 이모티콘 스티커",
+    "kind": "참여 보상",
+    "condition": "공식 X를 팔로우하고 현장 사진을 본인 계정에 게시",
+    "src": "assets/gallery/new-a05-sticker.webp",
+    "source": "https://x.com/GFLLC_KR/status/2126121326515785785",
+    "original": "https://pbs.twimg.com/media/HYCisyZacAArmEu.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "A05",
+    "title": "키캡 키링",
+    "kind": "참여 보상",
+    "condition": "현장 미션 3개 완료 후 럭키드로우 2등 · 1인 1회",
+    "src": "assets/gallery/new-a05-keycap.webp",
+    "source": "https://x.com/GFLLC_KR/status/2126121326515785785",
+    "original": "https://pbs.twimg.com/media/HYCisyZacAArmEu.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "A05",
+    "title": "전술인형 홀로그램 카드",
+    "kind": "참여 보상",
+    "condition": "현장 QR 설문 완료 · 랜덤 1장",
+    "src": "assets/gallery/new-a05-holo.webp",
+    "source": "https://x.com/GFLLC_KR/status/2126121326515785785",
+    "original": "https://pbs.twimg.com/media/HYCisyZacAArmEu.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "A05",
+    "title": "일러스트 엽서",
+    "kind": "참여 보상",
+    "condition": "현장 미션 3개 완료 후 럭키드로우 참여상 · 랜덤 1장",
+    "src": "assets/gallery/new-a05-postcard.webp",
+    "source": "https://x.com/GFLLC_KR/status/2126121326515785785",
+    "original": "https://pbs.twimg.com/media/HYCisyZacAArmEu.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "A05",
+    "title": "게임 비주얼 마우스패드",
+    "kind": "참여 보상",
+    "condition": "현장 미션 3개 완료 후 럭키드로우 1등",
+    "src": "assets/gallery/new-a05-mat.webp",
+    "source": "https://x.com/GFLLC_KR/status/2126121326515785785",
+    "original": "https://pbs.twimg.com/media/HYCisyZacAArmEu.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "A06",
+    "title": "9주년 웰컴 굿즈",
+    "kind": "참여 보상",
+    "condition": "부스 방문 기념품은 통로 쪽 교환소에서 수령해요. 한복 일러스트 홀로그램 포토카드는 7종 중 무작위 1종이에요.",
+    "src": "assets/gallery/a06-welcome.webp",
+    "source": "https://ch.netmarble.com/Games/GameNews/Detail?bbs_code=1005&post_seq=7146",
+    "original": "https://channeln.gcdn.netmarble.com/channeln/Upload/f3da4764-5b71-4c31-8b23-f58e4bfb3528.jpg",
+    "days": null
+  },
+  {
+    "booth": "A06",
+    "title": "한복 일러스트 스티커 세트·아크릴 키링",
+    "kind": "참여 보상",
+    "condition": "스탬프 3개는 스티커 세트, 5개는 아크릴 키링 7종 중 무작위 1종으로 교환해요.",
+    "src": "assets/gallery/a06-stamp.webp",
+    "source": "https://ch.netmarble.com/Games/GameNews/Detail?bbs_code=1005&post_seq=7146",
+    "original": "https://channeln.gcdn.netmarble.com/channeln/Upload/f3da4764-5b71-4c31-8b23-f58e4bfb3528.jpg",
+    "days": null
+  },
+  {
+    "booth": "A06",
+    "title": "BB 두바이 골드카드·톤투 캔배지·성정석 손난로",
+    "kind": "참여 보상",
+    "condition": "부스 미니게임 경품이에요. 게임별 수령 조건은 현장 안내를 확인하세요.",
+    "src": "assets/gallery/a06-minigames.webp",
+    "source": "https://ch.netmarble.com/Games/GameNews/Detail?bbs_code=1005&post_seq=7146",
+    "original": "https://channeln.gcdn.netmarble.com/channeln/Upload/f3da4764-5b71-4c31-8b23-f58e4bfb3528.jpg",
+    "days": null
+  },
+  {
+    "booth": "A06",
+    "title": "라이선스 카드·슬로건 타올·안경 클리너",
+    "kind": "참여 보상",
+    "condition": "대미지 트라이얼 순위에 따라 라이선스 카드를 지급해요. 타올과 안경 클리너는 무대 이벤트 참여 경품이에요.",
+    "src": "assets/gallery/a06-stage.webp",
+    "source": "https://ch.netmarble.com/Games/GameNews/Detail?bbs_code=1005&post_seq=7146",
+    "original": "https://channeln.gcdn.netmarble.com/channeln/Upload/f3da4764-5b71-4c31-8b23-f58e4bfb3528.jpg",
+    "days": null
+  },
+  {
+    "booth": "A06",
+    "title": "커맨드 카드 볼캡 (버스터·퀵·아츠)",
+    "kind": "판매",
+    "condition": "공식 가격 28,000원. 사전 판매 후 잔여 수량이 있는 품목만 현장에서 판매해요.",
+    "src": "assets/gallery/a06-18854.webp",
+    "source": "https://fgo.netmarble.com/9thanniversary/goods",
+    "original": "https://sgimage.netmarble.com/images/netmarble/fgok/20261026/rdjh1792996868375.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A06",
+    "title": "커맨드 카드 키캡 세트",
+    "kind": "판매",
+    "condition": "공식 가격 15,000원. 사전 판매 후 잔여 수량이 있는 품목만 현장에서 판매해요.",
+    "src": "assets/gallery/a06-18855.webp",
+    "source": "https://fgo.netmarble.com/9thanniversary/goods",
+    "original": "https://sgimage.netmarble.com/images/netmarble/fgok/20261026/ym7c1792996895796.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A06",
+    "title": "9주년 기념 축전 일러스트 아크릴 피규어",
+    "kind": "판매",
+    "condition": "공식 가격 19,000원. 사전 판매 후 잔여 수량이 있는 품목만 현장에서 판매해요.",
+    "src": "assets/gallery/a06-18858.webp",
+    "source": "https://fgo.netmarble.com/9thanniversary/goods",
+    "original": "https://sgimage.netmarble.com/images/netmarble/fgok/20261026/f9wn1792997021380.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A06",
+    "title": "9주년 기념 축전 일러스트 태피스트리 포스터",
+    "kind": "판매",
+    "condition": "공식 가격 25,000원. 사전 판매 후 잔여 수량이 있는 품목만 현장에서 판매해요.",
+    "src": "assets/gallery/a06-18856.webp",
+    "source": "https://fgo.netmarble.com/9thanniversary/goods",
+    "original": "https://sgimage.netmarble.com/images/netmarble/fgok/20261026/icm41792996970625.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A06",
+    "title": "9주년 기념 한복 일러스트 아크릴 블록",
+    "kind": "판매",
+    "condition": "공식 가격 15,000원. 사전 판매 후 잔여 수량이 있는 품목만 현장에서 판매해요.",
+    "src": "assets/gallery/a06-18859.webp",
+    "source": "https://fgo.netmarble.com/9thanniversary/goods",
+    "original": "https://sgimage.netmarble.com/images/netmarble/fgok/20261026/9ape1792997219997.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A06",
+    "title": "9주년 기념 한복 일러스트 구절판 디오라마",
+    "kind": "판매",
+    "condition": "공식 가격 55,000원. 사전 판매 후 잔여 수량이 있는 품목만 현장에서 판매해요.",
+    "src": "assets/gallery/a06-18860.webp",
+    "source": "https://fgo.netmarble.com/9thanniversary/goods",
+    "original": "https://sgimage.netmarble.com/images/netmarble/fgok/20261026/swgm1792997278098.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A10",
+    "title": "직원 창작 굿즈 자판기 상품표",
+    "kind": "판매",
+    "condition": "A·B존 자판기에서 카드로 구매 · 판매 수익금 전액 기부",
+    "src": "assets/gallery/new-a10-vending.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png?type=w1678",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A10",
+    "title": "버터 백팩",
+    "kind": "참여 보상",
+    "condition": "부스 사진에 #에피드게임즈 #AGF #공식입장이아닙니다 태그를 달아 SNS 게시 후 매직미러 인증 · 소진 시 종료",
+    "src": "assets/gallery/new-a10-backpack.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMjE5/MDAxNzk1NzY4MzU3NDI4.ToVmLQWw2jC03_Jkxg2xA6Leqc1ldRcVJnUkYfYZsfAg.xyDsfervZsxr3fiK5G_qvGtqIOmo85E-A6M0gz3guYEg.PNG/4.png?type=w1678",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A10",
+    "title": "특특대 우로롱 쿠션",
+    "kind": "참여 보상",
+    "condition": "SNS 인증 참여자 중 매일 17시 5명 추첨 · 당첨 DM 확인 후 부스 수령",
+    "src": "assets/gallery/new-a10-cushion.webp",
+    "source": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMjUw/MDAxNzk1NzY4MzYxMTcw.K1BvTfvsz0wVlB-jJayentKInilgJDeQUwDa7hXD18Mg.iURCScyDQiKWLXTlbu5-J512MISdRMf6HFnj1hc5Ocsg.PNG/5.png?type=w1678",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A11",
+    "title": "응원봉·랜덤 포토카드팩·아크릴 스탠드·장패드",
+    "kind": "판매",
+    "condition": "응원봉 32,000원, 포토카드 5장 한 팩 7,000원, 아크릴 스탠드 18,000원, 장패드 28,000원이에요.",
+    "src": "assets/gallery/a11-shop.webp",
+    "source": "https://x.com/CZN_Official_KR/status/2126195723758874964",
+    "original": "https://pbs.twimg.com/media/HYFwmTebQAAQx_w.jpg",
+    "days": null
+  },
+  {
+    "booth": "A11",
+    "title": "카제나 쇼핑백·하트 캔배지·응원 타올",
+    "kind": "구매 특전",
+    "condition": "구매 금액 3만 원 이상은 쇼핑백, 5만 원 이상은 무작위 하트 캔배지 1종, 10만 원 이상은 응원 타올을 증정해요.",
+    "src": "assets/gallery/a11-purchase.webp",
+    "source": "https://x.com/CZN_Official_KR/status/2126195723758874964",
+    "original": "https://pbs.twimg.com/media/HYFwmTebQAAQx_w.jpg",
+    "days": null
+  },
+  {
+    "booth": "A12",
+    "title": "크리스마스 타운 굿즈 · 후드 타월·캔배지·머그잔",
+    "kind": "판매",
+    "condition": "AGF 공식 굿즈샵 판매 목록. 사진을 확대하면 개별 상품과 가격을 볼 수 있어요.",
+    "src": "assets/gallery/new-a12-line-1.webp",
+    "source": "https://x.com/BROWNDUST2_KR/status/2126306301773000833",
+    "original": "https://pbs.twimg.com/media/HYIoRJJbYAAupFd.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "A12",
+    "title": "크리스마스 타운 굿즈 · 아크릴 스탠드·캔버스·홀로그램 색지",
+    "kind": "판매",
+    "condition": "AGF 공식 굿즈샵 판매 목록. 사진을 확대하면 개별 상품과 가격을 볼 수 있어요.",
+    "src": "assets/gallery/new-a12-line-2.webp",
+    "source": "https://x.com/BROWNDUST2_KR/status/2126306301773000833",
+    "original": "https://pbs.twimg.com/media/HYIoR-ObQAA5oNR.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "A12",
+    "title": "크리스마스 타운 굿즈 · 수면 바지와 마그넷 그립톡 등",
+    "kind": "판매",
+    "condition": "AGF 공식 굿즈샵 판매 목록. 사진을 확대하면 개별 상품과 가격을 볼 수 있어요.",
+    "src": "assets/gallery/new-a12-line-3.webp",
+    "source": "https://x.com/BROWNDUST2_KR/status/2126306301773000833",
+    "original": "https://pbs.twimg.com/media/HYIoStBakAAwtzq.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "A12",
+    "title": "크리스마스 타운 타포린백",
+    "kind": "구매 특전",
+    "condition": "굿즈 구매 시 증정.",
+    "src": "assets/gallery/new-a12-bag.webp",
+    "source": "https://x.com/BROWNDUST2_KR/status/2126306301773000833",
+    "original": "https://pbs.twimg.com/media/HYIoTa7bAAERhI6.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "A12",
+    "title": "크리스마스 타운 뽑기권 10장",
+    "kind": "구매 특전",
+    "condition": "5만 원 이상 구매 시 증정.",
+    "src": "assets/gallery/new-a12-draw.webp",
+    "source": "https://x.com/BROWNDUST2_KR/status/2126306301773000833",
+    "original": "https://pbs.twimg.com/media/HYIoTa7bAAERhI6.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "A12",
+    "title": "크리스마스 자석 3종",
+    "kind": "구매 특전",
+    "condition": "10만 원 이상 구매 시 3종 중 1종 선택. 구매 금액에 따라 누적 적용되며 최대 3종까지 지급.",
+    "src": "assets/gallery/new-a12-magnet.webp",
+    "source": "https://x.com/BROWNDUST2_KR/status/2126306301773000833",
+    "original": "https://pbs.twimg.com/media/HYIoTa7bAAERhI6.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "A12",
+    "title": "산타 유스티아 금속 책갈피",
+    "kind": "구매 특전",
+    "condition": "20만 원 이상 구매 시 증정.",
+    "src": "assets/gallery/new-a12-bookmark.webp",
+    "source": "https://x.com/BROWNDUST2_KR/status/2126306301773000833",
+    "original": "https://pbs.twimg.com/media/HYIoTa7bAAERhI6.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "A13",
+    "title": "라방 TCG 스타터덱 3종",
+    "kind": "판매",
+    "condition": "스타터덱 3종 1세트 39,000원 · 1인 1세트",
+    "src": "assets/gallery/new-a13-starter.webp",
+    "source": "https://x.com/_LAVANG_/status/2125797127725232441",
+    "original": "https://pbs.twimg.com/media/HYBY6NzbsAALeSy.jpg",
+    "days": null
+  },
+  {
+    "booth": "A13",
+    "title": "시루짱·수르짱 AGF 프로모 카드",
+    "kind": "참여 보상",
+    "condition": "SCON 부스에서 라방 카드 배틀 강습 참여",
+    "src": "assets/gallery/new-a13-promo.webp",
+    "source": "https://x.com/SCON_Official/status/2127679325071925252",
+    "original": "https://pbs.twimg.com/media/HYcIy24bQAA7eev.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A14",
+    "title": "데롱데롱 아크릴 키링",
+    "kind": "참여 보상",
+    "condition": "부스 스탬프 랠리 참여",
+    "src": "assets/gallery/new-a14-keyring.webp",
+    "source": "https://x.com/Fareidolia_KR/status/2127266380361978071",
+    "original": "https://pbs.twimg.com/media/HYWGJZPaEAAwhpi.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A14",
+    "title": "캐릭터 박스 티슈",
+    "kind": "참여 보상",
+    "condition": "부스 스탬프 랠리 참여",
+    "src": "assets/gallery/new-a14-tissue.webp",
+    "source": "https://x.com/Fareidolia_KR/status/2127266380361978071",
+    "original": "https://pbs.twimg.com/media/HYWGJZPaEAAwhpi.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A14",
+    "title": "마우스 장패드",
+    "kind": "참여 보상",
+    "condition": "스탬프 랠리 완성",
+    "src": "assets/gallery/new-a14-deskmat.webp",
+    "source": "https://x.com/Fareidolia_KR/status/2127266380361978071",
+    "original": "https://pbs.twimg.com/media/HYWGJZPaEAAwhpi.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A14",
+    "title": "자이언트 서클백",
+    "kind": "참여 보상",
+    "condition": "센터장 등록 후 부스에서 등록 완료 화면 제시",
+    "src": "assets/gallery/new-a14-bag.webp",
+    "source": "https://x.com/Fareidolia_KR/status/2127266380361978071",
+    "original": "https://pbs.twimg.com/media/HYWGJZPaEAAwhpi.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A14",
+    "title": "파레이돌리아 L홀더",
+    "kind": "참여 보상",
+    "condition": "공식 SNS 팔로우 인증",
+    "src": "assets/gallery/new-a14-folder.webp",
+    "source": "https://x.com/Fareidolia_KR/status/2127266380361978071",
+    "original": "https://pbs.twimg.com/media/HYWGJZPaEAAwhpi.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A16",
+    "title": "아비 원형 가방",
+    "kind": "참여 보상",
+    "condition": "현장 스탬프 랠리 완료",
+    "src": "assets/gallery/new-a16-bag.webp",
+    "source": "https://x.com/AzurPromiliaKR/status/2127720111922713010",
+    "original": "https://pbs.twimg.com/media/HYctlHUa0AA8aTv.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A16",
+    "title": "대형 트롤리 가방",
+    "kind": "참여 보상",
+    "condition": "추가 미션까지 모두 완료 · 매일 한정 수량",
+    "src": "assets/gallery/new-a16-trolley.webp",
+    "source": "https://x.com/AzurPromiliaKR/status/2127720111922713010",
+    "original": "https://pbs.twimg.com/media/HYctlHUa0AA8aTv.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A16",
+    "title": "AGF 한정 패키지·아크릴 스탠드·데스크 패드",
+    "kind": "판매",
+    "condition": "공식 굿즈샵 상품 및 가격표 · 현장 재고에 따라 종료",
+    "src": "assets/gallery/new-a16-goods-one.webp",
+    "source": "https://x.com/AzurPromiliaKR/status/2127720111922713010",
+    "original": "https://pbs.twimg.com/media/HYcthGRbEAEqMRK.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A16",
+    "title": "핫피·담요·쿠션·필름 키링·태피스트리",
+    "kind": "판매",
+    "condition": "공식 굿즈샵 상품 및 가격표 · 현장 재고에 따라 종료",
+    "src": "assets/gallery/new-a16-goods-two.webp",
+    "source": "https://x.com/AzurPromiliaKR/status/2127720111922713010",
+    "original": "https://pbs.twimg.com/media/HYctiDnbEAA9ayh.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A17",
+    "title": "니케 공식 굿즈 가격표",
+    "kind": "판매",
+    "condition": "AGF 굿즈샵 현장 판매 상품이에요. 일일 준비 수량이 소진되면 판매가 조기 종료될 수 있어요.",
+    "src": "assets/gallery/a17-catalog.webp",
+    "source": "https://game.naver.com/lounge/nikke/board/detail/8516232",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMjg5/MDAxNzk1NzYzMjgzMTU3.6xn60hMy4N6sS01-OeDEeF1XoQ2SjcXK8p9nfMrZsdgg.lPsZNIOFFrS4oj2Eqor3zEhFZVoIQsI4UtZVI2rUt8wg.PNG/19._AGF2026_%EA%B5%BF%EC%A6%88_%EB%9D%BC%EC%9D%B8%EC%97%85.png?type=w1678",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A17",
+    "title": "캔배지·아크릴 스탠드·4주년 금속 메달",
+    "kind": "참여 보상",
+    "condition": "앱 설치, 공식 채널 구독·팔로우·가입 중 한 가지, 부스 현장 SNS 인증으로 스탬프 3개를 모으면 돌림판 결과에 따라 1가지를 받아요. 1인 하루 1회예요.",
+    "src": "assets/gallery/a17-stamps.webp",
+    "source": "https://game.naver.com/lounge/nikke/board/detail/8516232",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfNSAg/MDAxNzk1NzYzNjY1NjYy.w2fviwSR8TXVhnl8nb1yPK_ZF-bU6h4jERZQ_KRQY2gg.465nIz3qQrYvxc6jSd9RA3uiWLwOma7O0mhrJJGKUngg.JPEG/6._AGF2026_%EC%8A%A4%ED%83%AC%ED%94%84_%EB%AF%B8%EC%85%98_%EB%B3%B4%EC%83%81_%EC%95%88%EB%82%B4(%EB%A6%AC%EC%82%AC%EC%9D%B4%EC%A7%95).jpg?type=w1678",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A17",
+    "title": "퀴즈 쇼 아크릴 스탠드 3종",
+    "kind": "참여 보상",
+    "condition": "매일 오전 11시부터 11시 50분까지 열리는 무대 퀴즈 쇼에서 정답을 맞히면 3종을 모두 받아요.",
+    "src": "assets/gallery/a17-quiz.webp",
+    "source": "https://game.naver.com/lounge/nikke/board/detail/8516232",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMjU0/MDAxNzk1NzYzOTIwNzYz.ZOOgjq8bHVdWHbv071SqL4fDuu6WnFp77iz3CwiZgE0g.SA3Ql3M4SOA_dC9w71wV9lw7QDVnrrrRBKgq_E5kUpkg.JPEG/15._AGF2026_%ED%80%B4%EC%A6%88%EC%87%BC_rs.jpg?type=w1678",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A18",
+    "title": "대형 원형 가방",
+    "kind": "구매 특전",
+    "condition": "현장 굿즈 3만원 이상 구매 시 핫팩과 택1 · 배송 지연으로 주말부터 제공 예정 · 한정 수량",
+    "src": "assets/gallery/new-a18-round-bag.webp",
+    "source": "https://x.com/Team_Tetrapod/status/2127342859460461037",
+    "original": "https://pbs.twimg.com/media/HX4JD84b0AAYy9K.jpg",
+    "days": [
+      6
+    ]
+  },
+  {
+    "booth": "A18",
+    "title": "스테퍼 레트로 핫팩",
+    "kind": "구매 특전",
+    "condition": "현장 굿즈 3만원 이상 구매 특전 · 금요일은 원형 가방 제공 전 · 주말에는 가방과 택1 · 한정 수량",
+    "src": "assets/gallery/new-a18-heat-pack.webp",
+    "source": "https://x.com/Team_Tetrapod/status/2127342859460461037",
+    "original": "https://pbs.twimg.com/media/HX4JD84b0AAYy9K.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A20",
+    "title": "아가타 웰컴 굿즈",
+    "kind": "참여 보상",
+    "condition": "부스 방문 · 공식 포스터에 공개된 웰컴 굿즈",
+    "src": "assets/gallery/new-a20-welcome.webp",
+    "source": "https://x.com/Agatha_Kr__/status/2127317171462348877",
+    "original": "https://pbs.twimg.com/media/HYW_J5IbAAMxnoR.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A20",
+    "title": "아가타 아크릴 스탠드 1종",
+    "kind": "참여 보상",
+    "condition": "데모 시연 후 설문조사 제출 · 매일 선착순 50명",
+    "src": "assets/gallery/new-a20-stand.webp",
+    "source": "https://x.com/Agatha_Kr__/status/2127317171462348877",
+    "original": "https://pbs.twimg.com/media/HYW_J5IbAAMxnoR.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A25",
+    "title": "스탬프 룰렛 경품과 프로모션 팩",
+    "kind": "참여 보상",
+    "condition": "현장 미션 스탬프 4개로 룰렛 참여 · 등수별 경품과 프로모션 팩 vol.1·2 각 1팩",
+    "src": "assets/gallery/new-a25-roulette.webp",
+    "source": "https://x.com/Stacker_TCG/status/2126549890490900833",
+    "original": "https://pbs.twimg.com/media/HYH79TQbMAAHOtL.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A25",
+    "title": "스타터덱·심연에서 피는 꽃·디 아키텍트",
+    "kind": "판매",
+    "condition": "AGF 부스 판매 · 품목별 가격은 공식 이미지 참조",
+    "src": "assets/gallery/new-a25-tcg.webp",
+    "source": "https://x.com/Stacker_TCG/status/2125838029499838871",
+    "original": "https://pbs.twimg.com/media/HYB9fQlboAAoTPp.png",
+    "days": null
+  },
+  {
+    "booth": "A25",
+    "title": "스태커배틀 슬리브 6종",
+    "kind": "판매",
+    "condition": "AGF 부스 판매 · 품목별 가격은 공식 이미지 참조",
+    "src": "assets/gallery/new-a25-sleeve.webp",
+    "source": "https://x.com/Stacker_TCG/status/2125838029499838871",
+    "original": "https://pbs.twimg.com/media/HYB9fOTacAAdsN-.png",
+    "days": null
+  },
+  {
+    "booth": "A25",
+    "title": "스태커배틀 플레이매트 4종",
+    "kind": "판매",
+    "condition": "AGF 부스 판매 · 품목별 가격은 공식 이미지 참조",
+    "src": "assets/gallery/new-a25-mat.webp",
+    "source": "https://x.com/Stacker_TCG/status/2125838029499838871",
+    "original": "https://pbs.twimg.com/media/HYB9fOXbcAAZLIZ.png",
+    "days": null
+  },
+  {
+    "booth": "A25",
+    "title": "플레이매트와 ASP 카드 세트",
+    "kind": "판매",
+    "condition": "AGF 부스 판매 · 품목별 가격은 공식 이미지 참조",
+    "src": "assets/gallery/new-a25-set.webp",
+    "source": "https://x.com/Stacker_TCG/status/2125838029499838871",
+    "original": "https://pbs.twimg.com/media/HYB9fOTaEAAa5L2.png",
+    "days": null
+  },
+  {
+    "booth": "A25",
+    "title": "플레잉 마커 4종",
+    "kind": "판매",
+    "condition": "AGF 부스 판매 · 품목별 가격은 공식 이미지 참조",
+    "src": "assets/gallery/new-a25-charm.webp",
+    "source": "https://x.com/Stacker_TCG/status/2125838029499838871",
+    "original": "https://pbs.twimg.com/media/HYB9fOZbAAANW5o.png",
+    "days": null
+  },
+  {
+    "booth": "A25",
+    "title": "아크릴 멀티스탠드 3종",
+    "kind": "판매",
+    "condition": "AGF 부스 판매 · 품목별 가격은 공식 이미지 참조",
+    "src": "assets/gallery/new-a25-stand.webp",
+    "source": "https://x.com/Stacker_TCG/status/2125838029499838871",
+    "original": "https://pbs.twimg.com/media/HYB9fOaa4AAJ1Kw.png",
+    "days": null
+  },
+  {
+    "booth": "A26",
+    "title": "실버레인 캔배지",
+    "kind": "참여 보상",
+    "condition": "유튜브 구독과 공식 X 팔로우",
+    "src": "assets/gallery/new-a26-badge.webp",
+    "source": "https://incominggames.co.kr/news.html#agf2026-onsite",
+    "original": "https://pbs.twimg.com/media/HYXMvnIakAAsDJB.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A26",
+    "title": "아크릴 키링 또는 스탠드",
+    "kind": "참여 보상",
+    "condition": "게임 시연 후 설문 참여 · 랜덤 증정",
+    "src": "assets/gallery/new-a26-acrylic.webp",
+    "source": "https://incominggames.co.kr/news.html#agf2026-onsite",
+    "original": "https://pbs.twimg.com/media/HYXMvnIakAAsDJB.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A26",
+    "title": "구글 기프트 카드 3만원권",
+    "kind": "참여 보상",
+    "condition": "설문 참여자 중 행사 종료 후 5명 추첨",
+    "src": "assets/gallery/new-a26-gift.webp",
+    "source": "https://incominggames.co.kr/news.html#agf2026-onsite",
+    "original": "https://pbs.twimg.com/media/HYXMvnIakAAsDJB.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A30",
+    "title": "위프 쇼핑백·양면 엽서",
+    "kind": "참여 보상",
+    "condition": "A30 부스 방문 · 양면 엽서는 9종 중 1종 선택",
+    "src": "assets/gallery/new-a30-welcome.webp",
+    "source": "https://www.whif.io/events/agf-2026",
+    "original": "https://static.whif.io/page-assets/events/agf-2026/agf-2026-v4-a1.webp",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A30",
+    "title": "위픽스 포토카드 9종 세트",
+    "kind": "참여 보상",
+    "condition": "행사 전 가입한 계정으로 부스 QR 체크인 · 매일 선착순 100명, 1인 1회 · 할인 쿠폰도 지급",
+    "src": "assets/gallery/new-a30-photos.webp",
+    "source": "https://www.whif.io/events/agf-2026",
+    "original": "https://static.whif.io/page-assets/events/agf-2026/agf-2026-v4-a1.webp",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A30",
+    "title": "떡메모지·티셔츠·포토카드·캔배지",
+    "kind": "참여 보상",
+    "condition": "현장 이벤트 경품 · 티셔츠 2종 중 택1, 포토카드 9종·캔배지 3종 중 랜덤 1종",
+    "src": "assets/gallery/new-a30-event.webp",
+    "source": "https://www.whif.io/events/agf-2026",
+    "original": "https://static.whif.io/page-assets/events/agf-2026/agf-2026-v4-a1.webp",
+    "days": null
+  },
+  {
+    "booth": "A32",
+    "title": "라스트오리진 포토카드",
+    "kind": "판매",
+    "condition": "A32 밸로프 부스 포카이브 스테이션에서 판매",
+    "src": "assets/gallery/new-a32-poca.webp",
+    "source": "https://x.com/POCAIVE_/status/2127221081006305389",
+    "original": "https://pbs.twimg.com/media/HYVaAGLbwAAdR8D.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
     "booth": "A33",
     "title": "키링 랜덤 1종",
     "kind": "참여 보상",
     "condition": "스탬프 4개 이상 · 누적 지급",
     "src": "assets/gallery/a33-keyrings.webp",
-    "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
+    "source": "https://x.com/Asora_KR/status/2124737206892040364",
     "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-keyring1.webp",
     "originals": [
       "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-keyring1.webp",
       "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-keyring2.webp",
       "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-keyring3.webp"
+    ],
+    "days": [
+      4,
+      6
     ]
   },
   {
@@ -19,8 +974,12 @@
     "kind": "참여 보상",
     "condition": "스탬프 4개 이상 · 누적 지급",
     "src": "assets/gallery/a33-lenticular.webp",
-    "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
-    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-lenticular.webp"
+    "source": "https://x.com/Asora_KR/status/2124737206892040364",
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-lenticular.webp",
+    "days": [
+      4,
+      6
+    ]
   },
   {
     "booth": "A33",
@@ -28,8 +987,12 @@
     "kind": "참여 보상",
     "condition": "스탬프 4개 이상 · 누적 지급",
     "src": "assets/gallery/a33-stringbag.webp",
-    "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
-    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-stringbag.webp"
+    "source": "https://x.com/Asora_KR/status/2124737206892040364",
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-stringbag.webp",
+    "days": [
+      4,
+      6
+    ]
   },
   {
     "booth": "A33",
@@ -37,8 +1000,12 @@
     "kind": "참여 보상",
     "condition": "스탬프 4개 이상 · 누적 지급",
     "src": "assets/gallery/a33-doll-keyring.webp",
-    "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
-    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-keyring4.webp"
+    "source": "https://x.com/Asora_KR/status/2124737206892040364",
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-keyring4.webp",
+    "days": [
+      4,
+      6
+    ]
   },
   {
     "booth": "A33",
@@ -46,8 +1013,12 @@
     "kind": "참여 보상",
     "condition": "스탬프 5개 이상 · 누적 지급",
     "src": "assets/gallery/a33-cardcase.webp",
-    "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
-    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-cardcase.webp"
+    "source": "https://x.com/Asora_KR/status/2124737206892040364",
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-cardcase.webp",
+    "days": [
+      4,
+      6
+    ]
   },
   {
     "booth": "A33",
@@ -55,8 +1026,12 @@
     "kind": "참여 보상",
     "condition": "스탬프 6개 이상 · 스티커 포함 · 누적 지급",
     "src": "assets/gallery/a33-foldingcart.webp",
-    "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
-    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-foldingcart.webp"
+    "source": "https://x.com/Asora_KR/status/2124737206892040364",
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-foldingcart.webp",
+    "days": [
+      4,
+      6
+    ]
   },
   {
     "booth": "A33",
@@ -65,7 +1040,8 @@
     "condition": "25,000원 · 품목별 1인 최대 2개",
     "src": "assets/gallery/a33-artbook.webp",
     "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
-    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-artbook.webp"
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-artbook.webp",
+    "days": null
   },
   {
     "booth": "A33",
@@ -74,7 +1050,8 @@
     "condition": "20,000원 · 품목별 1인 최대 2개",
     "src": "assets/gallery/a33-calendar.webp",
     "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
-    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-calendar.webp"
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-calendar.webp",
+    "days": null
   },
   {
     "booth": "A33",
@@ -83,7 +1060,8 @@
     "condition": "28,000원 · 품목별 1인 최대 2개",
     "src": "assets/gallery/a33-acrylframe.webp",
     "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
-    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-acrylframe.webp"
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-acrylframe.webp",
+    "days": null
   },
   {
     "booth": "A33",
@@ -92,7 +1070,8 @@
     "condition": "25,000원 · 품목별 1인 최대 2개",
     "src": "assets/gallery/a33-deskmat.webp",
     "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
-    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-deskmat.webp"
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-deskmat.webp",
+    "days": null
   },
   {
     "booth": "A33",
@@ -101,7 +1080,8 @@
     "condition": "각 6,000원 · 품목별 1인 최대 2개",
     "src": "assets/gallery/a33-canbadge.webp",
     "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
-    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-canbadge.webp"
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-canbadge.webp",
+    "days": null
   },
   {
     "booth": "A33",
@@ -114,7 +1094,8 @@
     "originals": [
       "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-sticker1.webp",
       "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-sticker2.webp"
-    ]
+    ],
+    "days": null
   },
   {
     "booth": "A33",
@@ -123,7 +1104,8 @@
     "condition": "6,000원 · 품목별 1인 최대 2개",
     "src": "assets/gallery/a33-acrylblock.webp",
     "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
-    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-acrylblock.webp"
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-acrylblock.webp",
+    "days": null
   },
   {
     "booth": "A33",
@@ -136,7 +1118,8 @@
     "originals": [
       "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-tarp-front.webp",
       "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-tarp-back.webp"
-    ]
+    ],
+    "days": null
   },
   {
     "booth": "A33",
@@ -145,187 +1128,176 @@
     "condition": "티저아트북 1권당 1매",
     "src": "assets/gallery/a33-clearfile.webp",
     "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
-    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-clearfile.webp"
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-clearfile.webp",
+    "days": null
   },
   {
-    "booth": "A04",
-    "title": "크리스마스 리스 키링·스티커·여권 케이스·아크릴 장식",
-    "kind": "판매",
-    "condition": "신규 굿즈는 옵션별 1인 최대 3개까지 구매할 수 있어요.",
-    "src": "assets/gallery/a04-shop.webp",
-    "source": "https://game.naver.com/lounge/stellasora/board/detail/8490248",
-    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfODQg/MDAxNzk1MDcyNDIzMDU5.mq8uhTWgL2VMZQ7dzH77HEpfJiqRLhmb_ppCBaMnTyQg.AsOfslhkQMxNqP6B-tWt7jHS51qN1SqwhdNajCnt0qQg.JPEG/%E5%B1%95%E5%8C%BA%E5%86%85%E5%AE%B9%E4%B8%80%E8%A7%882.jpg?type=w1678"
+    "booth": "A34",
+    "title": "아워 노트 스티커",
+    "kind": "참여 보상",
+    "condition": "게임 화면을 보여주고 공식 SNS 팔로우 후 프리 라이브 참여 · 랜덤 1종",
+    "src": "assets/gallery/new-a34-sticker.webp",
+    "source": "https://game.naver.com/lounge/BanG_Dream_Our_Notes/board/detail/8488723",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfMTAx/MDAxNzk1MDg5NTY5ODAw.V4KDlZT5sIW4GYTVXKshTmFuoEqRXjNrCO1CS_sC_kYg.SoaGDRTBStfcBbT9U5S1TMQBpxGC3l7omIey7Cxkrl0g.JPEG/01_%E5%B1%95%E5%8F%B0%E6%B4%BB%E5%8A%A8.jpg",
+    "days": [
+      4,
+      6
+    ]
   },
   {
-    "booth": "A04",
-    "title": "기념 엽서와 포토카드",
+    "booth": "A34",
+    "title": "아워 노트 엽서",
+    "kind": "참여 보상",
+    "condition": "프리 라이브 풀 콤보 달성 또는 앨범 재킷 퍼즐 참여",
+    "src": "assets/gallery/new-a34-postcard.webp",
+    "source": "https://game.naver.com/lounge/BanG_Dream_Our_Notes/board/detail/8488723",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfMTAx/MDAxNzk1MDg5NTY5ODAw.V4KDlZT5sIW4GYTVXKshTmFuoEqRXjNrCO1CS_sC_kYg.SoaGDRTBStfcBbT9U5S1TMQBpxGC3l7omIey7Cxkrl0g.JPEG/01_%E5%B1%95%E5%8F%B0%E6%B4%BB%E5%8A%A8.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A34",
+    "title": "아워 노트 포스터",
+    "kind": "참여 보상",
+    "condition": "난이도 27 이상 프리 라이브 풀 콤보 또는 앨범 재킷 퍼즐 완료",
+    "src": "assets/gallery/new-a34-poster.webp",
+    "source": "https://game.naver.com/lounge/BanG_Dream_Our_Notes/board/detail/8488723",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfMTAx/MDAxNzk1MDg5NTY5ODAw.V4KDlZT5sIW4GYTVXKshTmFuoEqRXjNrCO1CS_sC_kYg.SoaGDRTBStfcBbT9U5S1TMQBpxGC3l7omIey7Cxkrl0g.JPEG/01_%E5%B1%95%E5%8F%B0%E6%B4%BB%E5%8A%A8.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A34",
+    "title": "AGF 한정 특전 교환 카드",
+    "kind": "참여 보상",
+    "condition": "지정 포토존 사진을 안내된 해시태그와 함께 X에 공개하고 스태프에게 인증",
+    "src": "assets/gallery/new-a34-redeem.webp",
+    "source": "https://game.naver.com/lounge/BanG_Dream_Our_Notes/board/detail/8488723",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfMTAx/MDAxNzk1MDg5NTY5ODAw.V4KDlZT5sIW4GYTVXKshTmFuoEqRXjNrCO1CS_sC_kYg.SoaGDRTBStfcBbT9U5S1TMQBpxGC3l7omIey7Cxkrl0g.JPEG/01_%E5%B1%95%E5%8F%B0%E6%B4%BB%E5%8A%A8.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A34",
+    "title": "와타세 유즈키 친필 사인 색지",
+    "kind": "참여 보상",
+    "condition": "12월 6일 11:45~12:30 · 5홀 블루 스테이지 토크·게임 참여자에게 당첨 기회",
+    "src": "assets/gallery/new-a34-autograph.webp",
+    "source": "https://game.naver.com/lounge/BanG_Dream_Our_Notes/board/detail/8488723",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfMjU0/MDAxNzk1MDg5Njc4OTkz.1JpOJcai6dIJRVvY6sR7sC9dkvgwSiyQ4iNaO3VsuoMg.A7Y2u7UK_9LPl556R00YSKIuOeG8HkAljnt2Qw6c2Tog.JPEG/04_BLUE-STAGE.jpg",
+    "days": [
+      6
+    ]
+  },
+  {
+    "booth": "A34",
+    "title": "밴드 투명 카드 vol.1",
     "kind": "구매 특전",
-    "condition": "1만 원 이상 구매하면 기념 엽서 1장, 3만 원 이상 구매하면 포토카드 2종 중 무작위 1장을 증정해요.",
-    "src": "assets/gallery/a04-bonus.webp",
-    "source": "https://game.naver.com/lounge/stellasora/board/detail/8490248",
-    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfODQg/MDAxNzk1MDcyNDIzMDU5.mq8uhTWgL2VMZQ7dzH77HEpfJiqRLhmb_ppCBaMnTyQg.AsOfslhkQMxNqP6B-tWt7jHS51qN1SqwhdNajCnt0qQg.JPEG/%E5%B1%95%E5%8C%BA%E5%86%85%E5%AE%B9%E4%B8%80%E8%A7%882.jpg?type=w1678"
+    "condition": "1회 5만원 이상 구매 시 랜덤 1종 · 1회 결제당 최대 5장 · 소진 시 종료",
+    "src": "assets/gallery/new-a34-clear-card.webp",
+    "source": "https://game.naver.com/lounge/BanG_Dream_Our_Notes/board/detail/8488723",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfMjEw/MDAxNzk1MDg5NjQ1Nzg0.uwVvW4i4NYIynPmnTgA7QewNnBn6K2XUZetDI0MvTJAg.0a9xxfiLRpIRu-jD7rFiC_Tx6pwBYVH1JDHUubkUPt0g.JPEG/03_%E5%9C%BA%E8%B4%A9%E6%B4%BB%E5%8A%A8.jpg",
+    "days": [
+      4,
+      6
+    ]
   },
   {
-    "booth": "A04",
-    "title": "왕쇼핑백·날짜별 주사위 경품·왕부채",
+    "booth": "A34",
+    "title": "특대 배지 vol.1",
+    "kind": "판매",
+    "condition": "5종 · 각 9,900원",
+    "src": "assets/gallery/new-a34-badge.webp",
+    "source": "https://game.naver.com/lounge/BanG_Dream_Our_Notes/board/detail/8488723",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfMjEw/MDAxNzk1MDg5NjQ1Nzg0.uwVvW4i4NYIynPmnTgA7QewNnBn6K2XUZetDI0MvTJAg.0a9xxfiLRpIRu-jD7rFiC_Tx6pwBYVH1JDHUubkUPt0g.JPEG/03_%E5%9C%BA%E8%B4%A9%E6%B4%BB%E5%8A%A8.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A34",
+    "title": "카드 케이스 vol.1",
+    "kind": "판매",
+    "condition": "5종 · 각 11,900원",
+    "src": "assets/gallery/new-a34-case.webp",
+    "source": "https://game.naver.com/lounge/BanG_Dream_Our_Notes/board/detail/8488723",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfMjEw/MDAxNzk1MDg5NjQ1Nzg0.uwVvW4i4NYIynPmnTgA7QewNnBn6K2XUZetDI0MvTJAg.0a9xxfiLRpIRu-jD7rFiC_Tx6pwBYVH1JDHUubkUPt0g.JPEG/03_%E5%9C%BA%E8%B4%A9%E6%B4%BB%E5%8A%A8.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A34",
+    "title": "트레이딩 캔배지",
+    "kind": "판매",
+    "condition": "라이브 의상·키 비주얼 버전 · 1팩 6,500원",
+    "src": "assets/gallery/new-a34-can.webp",
+    "source": "https://game.naver.com/lounge/BanG_Dream_Our_Notes/board/detail/8488723",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfMjEw/MDAxNzk1MDg5NjQ1Nzg0.uwVvW4i4NYIynPmnTgA7QewNnBn6K2XUZetDI0MvTJAg.0a9xxfiLRpIRu-jD7rFiC_Tx6pwBYVH1JDHUubkUPt0g.JPEG/03_%E5%9C%BA%E8%B4%A9%E6%B4%BB%E5%8A%A8.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A34",
+    "title": "비닐 파우치",
+    "kind": "판매",
+    "condition": "밴드별 라이브 의상 디자인 · 각 20,500원",
+    "src": "assets/gallery/new-a34-pouch.webp",
+    "source": "https://game.naver.com/lounge/BanG_Dream_Our_Notes/board/detail/8488723",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfMjEw/MDAxNzk1MDg5NjQ1Nzg0.uwVvW4i4NYIynPmnTgA7QewNnBn6K2XUZetDI0MvTJAg.0a9xxfiLRpIRu-jD7rFiC_Tx6pwBYVH1JDHUubkUPt0g.JPEG/03_%E5%9C%BA%E8%B4%A9%E6%B4%BB%E5%8A%A8.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A34",
+    "title": "메쉬 라인 토트백",
+    "kind": "판매",
+    "condition": "개당 38,000원",
+    "src": "assets/gallery/new-a34-tote.webp",
+    "source": "https://game.naver.com/lounge/BanG_Dream_Our_Notes/board/detail/8488723",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfMjEw/MDAxNzk1MDg5NjQ1Nzg0.uwVvW4i4NYIynPmnTgA7QewNnBn6K2XUZetDI0MvTJAg.0a9xxfiLRpIRu-jD7rFiC_Tx6pwBYVH1JDHUubkUPt0g.JPEG/03_%E5%9C%BA%E8%B4%A9%E6%B4%BB%E5%8A%A8.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "A35",
+    "title": "아우터플레인 부스 방문 굿즈",
     "kind": "참여 보상",
-    "condition": "레벨 40 이상을 인증하면 왕쇼핑백을 받을 기회가 있어요. 주사위 경품은 날짜별로 달라지며 스탬프 랠리 미션을 완료하면 왕부채를 받아요.",
-    "src": "assets/gallery/a04-missions.webp",
-    "source": "https://game.naver.com/lounge/stellasora/board/detail/8490248",
-    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfMTQ3/MDAxNzk1MDcyNDIzMTk1.hrbRkZAIaWWp5FLhomBCk3ck8YWErLqsx9txg0EQ7S0g.NRZbq-6uzReKvfKUQLq7_bt_T_TtSkG7vWwTGAU6Xiwg.PNG/%E5%B1%95%E5%8C%BA%E5%86%85%E5%AE%B9%E4%B8%80%E8%A7%881(%E6%94%B9).png?type=w1678"
+    "condition": "아우터플레인 부스 방문 시 배포 · 재고 소진 시 종료",
+    "src": "assets/gallery/new-a35-visitor.webp",
+    "source": "https://x.com/OP_TWT_KR/status/2126526501105652213",
+    "original": "https://pbs.twimg.com/media/HYH95oubAAA11mG.jpg",
+    "days": [
+      4,
+      6
+    ]
   },
   {
-    "booth": "A06",
-    "title": "9주년 웰컴 굿즈",
+    "booth": "A35",
+    "title": "루나의 크리스마스 룰렛 경품",
     "kind": "참여 보상",
-    "condition": "부스 방문 기념품은 통로 쪽 교환소에서 수령해요. 한복 일러스트 홀로그램 포토카드는 7종 중 무작위 1종이에요.",
-    "src": "assets/gallery/a06-welcome.webp",
-    "source": "https://ch.netmarble.com/Games/GameNews/Detail?bbs_code=1005&post_seq=7146",
-    "original": "https://channeln.gcdn.netmarble.com/channeln/Upload/f3da4764-5b71-4c31-8b23-f58e4bfb3528.jpg"
-  },
-  {
-    "booth": "A06",
-    "title": "한복 일러스트 스티커 세트·아크릴 키링",
-    "kind": "참여 보상",
-    "condition": "스탬프 3개는 스티커 세트, 5개는 아크릴 키링 7종 중 무작위 1종으로 교환해요.",
-    "src": "assets/gallery/a06-stamp.webp",
-    "source": "https://ch.netmarble.com/Games/GameNews/Detail?bbs_code=1005&post_seq=7146",
-    "original": "https://channeln.gcdn.netmarble.com/channeln/Upload/f3da4764-5b71-4c31-8b23-f58e4bfb3528.jpg"
-  },
-  {
-    "booth": "A06",
-    "title": "BB 두바이 골드카드·톤투 캔배지·성정석 손난로",
-    "kind": "참여 보상",
-    "condition": "부스 미니게임 경품이에요. 게임별 수령 조건은 현장 안내를 확인하세요.",
-    "src": "assets/gallery/a06-minigames.webp",
-    "source": "https://ch.netmarble.com/Games/GameNews/Detail?bbs_code=1005&post_seq=7146",
-    "original": "https://channeln.gcdn.netmarble.com/channeln/Upload/f3da4764-5b71-4c31-8b23-f58e4bfb3528.jpg"
-  },
-  {
-    "booth": "A06",
-    "title": "라이선스 카드·슬로건 타올·안경 클리너",
-    "kind": "참여 보상",
-    "condition": "대미지 트라이얼 순위에 따라 라이선스 카드를 지급해요. 타올과 안경 클리너는 무대 이벤트 참여 경품이에요.",
-    "src": "assets/gallery/a06-stage.webp",
-    "source": "https://ch.netmarble.com/Games/GameNews/Detail?bbs_code=1005&post_seq=7146",
-    "original": "https://channeln.gcdn.netmarble.com/channeln/Upload/f3da4764-5b71-4c31-8b23-f58e4bfb3528.jpg"
-  },
-  {
-    "booth": "A06",
-    "title": "커맨드 카드 볼캡 (버스터·퀵·아츠)",
-    "kind": "판매",
-    "condition": "공식 가격 28,000원. 사전 판매 후 잔여 수량이 있는 품목만 현장에서 판매해요.",
-    "src": "assets/gallery/a06-18854.webp",
-    "source": "https://fgo.netmarble.com/9thanniversary/goods",
-    "original": "https://sgimage.netmarble.com/images/netmarble/fgok/20261026/rdjh1792996868375.jpg"
-  },
-  {
-    "booth": "A06",
-    "title": "커맨드 카드 키캡 세트",
-    "kind": "판매",
-    "condition": "공식 가격 15,000원. 사전 판매 후 잔여 수량이 있는 품목만 현장에서 판매해요.",
-    "src": "assets/gallery/a06-18855.webp",
-    "source": "https://fgo.netmarble.com/9thanniversary/goods",
-    "original": "https://sgimage.netmarble.com/images/netmarble/fgok/20261026/ym7c1792996895796.jpg"
-  },
-  {
-    "booth": "A06",
-    "title": "9주년 기념 축전 일러스트 아크릴 피규어",
-    "kind": "판매",
-    "condition": "공식 가격 19,000원. 사전 판매 후 잔여 수량이 있는 품목만 현장에서 판매해요.",
-    "src": "assets/gallery/a06-18858.webp",
-    "source": "https://fgo.netmarble.com/9thanniversary/goods",
-    "original": "https://sgimage.netmarble.com/images/netmarble/fgok/20261026/f9wn1792997021380.jpg"
-  },
-  {
-    "booth": "A06",
-    "title": "9주년 기념 축전 일러스트 태피스트리 포스터",
-    "kind": "판매",
-    "condition": "공식 가격 25,000원. 사전 판매 후 잔여 수량이 있는 품목만 현장에서 판매해요.",
-    "src": "assets/gallery/a06-18856.webp",
-    "source": "https://fgo.netmarble.com/9thanniversary/goods",
-    "original": "https://sgimage.netmarble.com/images/netmarble/fgok/20261026/icm41792996970625.jpg"
-  },
-  {
-    "booth": "A06",
-    "title": "9주년 기념 한복 일러스트 아크릴 블록",
-    "kind": "판매",
-    "condition": "공식 가격 15,000원. 사전 판매 후 잔여 수량이 있는 품목만 현장에서 판매해요.",
-    "src": "assets/gallery/a06-18859.webp",
-    "source": "https://fgo.netmarble.com/9thanniversary/goods",
-    "original": "https://sgimage.netmarble.com/images/netmarble/fgok/20261026/9ape1792997219997.jpg"
-  },
-  {
-    "booth": "A06",
-    "title": "9주년 기념 한복 일러스트 구절판 디오라마",
-    "kind": "판매",
-    "condition": "공식 가격 55,000원. 사전 판매 후 잔여 수량이 있는 품목만 현장에서 판매해요.",
-    "src": "assets/gallery/a06-18860.webp",
-    "source": "https://fgo.netmarble.com/9thanniversary/goods",
-    "original": "https://sgimage.netmarble.com/images/netmarble/fgok/20261026/swgm1792997278098.jpg"
-  },
-  {
-    "booth": "A11",
-    "title": "응원봉·랜덤 포토카드팩·아크릴 스탠드·장패드",
-    "kind": "판매",
-    "condition": "응원봉 32,000원, 포토카드 5장 한 팩 7,000원, 아크릴 스탠드 18,000원, 장패드 28,000원이에요.",
-    "src": "assets/gallery/a11-shop.webp",
-    "source": "https://x.com/CZN_Official_KR/status/2126195723758874964",
-    "original": "https://pbs.twimg.com/media/HYFwmTebQAAQx_w.jpg"
-  },
-  {
-    "booth": "A11",
-    "title": "카제나 쇼핑백·하트 캔배지·응원 타올",
-    "kind": "구매 특전",
-    "condition": "구매 금액 3만 원 이상은 쇼핑백, 5만 원 이상은 무작위 하트 캔배지 1종, 10만 원 이상은 응원 타올을 증정해요.",
-    "src": "assets/gallery/a11-purchase.webp",
-    "source": "https://x.com/CZN_Official_KR/status/2126195723758874964",
-    "original": "https://pbs.twimg.com/media/HYFwmTebQAAQx_w.jpg"
-  },
-  {
-    "booth": "A17",
-    "title": "니케 공식 굿즈 가격표",
-    "kind": "판매",
-    "condition": "AGF 굿즈샵 현장 판매 상품이에요. 일일 준비 수량이 소진되면 판매가 조기 종료될 수 있어요.",
-    "src": "assets/gallery/a17-catalog.webp",
-    "source": "https://game.naver.com/lounge/nikke/board/detail/8516232",
-    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMjg5/MDAxNzk1NzYzMjgzMTU3.6xn60hMy4N6sS01-OeDEeF1XoQ2SjcXK8p9nfMrZsdgg.lPsZNIOFFrS4oj2Eqor3zEhFZVoIQsI4UtZVI2rUt8wg.PNG/19._AGF2026_%EA%B5%BF%EC%A6%88_%EB%9D%BC%EC%9D%B8%EC%97%85.png?type=w1678"
-  },
-  {
-    "booth": "A17",
-    "title": "캔배지·아크릴 스탠드·4주년 금속 메달",
-    "kind": "참여 보상",
-    "condition": "앱 설치, 공식 채널 구독·팔로우·가입 중 한 가지, 부스 현장 SNS 인증으로 스탬프 3개를 모으면 돌림판 결과에 따라 1가지를 받아요. 1인 하루 1회예요.",
-    "src": "assets/gallery/a17-stamps.webp",
-    "source": "https://game.naver.com/lounge/nikke/board/detail/8516232",
-    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfNSAg/MDAxNzk1NzYzNjY1NjYy.w2fviwSR8TXVhnl8nb1yPK_ZF-bU6h4jERZQ_KRQY2gg.465nIz3qQrYvxc6jSd9RA3uiWLwOma7O0mhrJJGKUngg.JPEG/6._AGF2026_%EC%8A%A4%ED%83%AC%ED%94%84_%EB%AF%B8%EC%85%98_%EB%B3%B4%EC%83%81_%EC%95%88%EB%82%B4(%EB%A6%AC%EC%82%AC%EC%9D%B4%EC%A7%95).jpg?type=w1678"
-  },
-  {
-    "booth": "A17",
-    "title": "퀴즈 쇼 아크릴 스탠드 3종",
-    "kind": "참여 보상",
-    "condition": "매일 오전 11시부터 11시 50분까지 열리는 무대 퀴즈 쇼에서 정답을 맞히면 3종을 모두 받아요.",
-    "src": "assets/gallery/a17-quiz.webp",
-    "source": "https://game.naver.com/lounge/nikke/board/detail/8516232",
-    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMjU0/MDAxNzk1NzYzOTIwNzYz.ZOOgjq8bHVdWHbv071SqL4fDuu6WnFp77iz3CwiZgE0g.SA3Ql3M4SOA_dC9w71wV9lw7QDVnrrrRBKgq_E5kUpkg.JPEG/15._AGF2026_%ED%80%B4%EC%A6%88%EC%87%BC_rs.jpg?type=w1678"
-  },
-  {
-    "booth": "C19",
-    "title": "ReGLOSS 배지·스티커·아크릴 스탠드 등 7개 품목",
-    "kind": "판매",
-    "condition": "이스타에그 부스에서 선판매해요. 품목별 가격과 디자인은 공식 가격표에서 확인할 수 있어요.",
-    "src": "assets/gallery/c19-regloss-shop.webp",
-    "source": "https://x.com/E_staregg/status/2126224643396939960",
-    "original": "https://pbs.twimg.com/media/HYHawFpagAAydpJ.jpg"
-  },
-  {
-    "booth": "C19",
-    "title": "ReGLOSS 일러스트 카드와 A3 포스터",
-    "kind": "구매 특전",
-    "condition": "굿즈 구매 금액 3만 원당 일러스트 카드 1장, 5만 원당 A3 포스터 1장을 증정해요. 각각 8종 중 무작위예요.",
-    "src": "assets/gallery/c19-regloss-bonus.webp",
-    "source": "https://x.com/E_staregg/status/2126224643396939960",
-    "original": "https://pbs.twimg.com/media/HYHawqqawAAXrsE.jpg"
+    "condition": "아우터플레인 부스 크리스마스 룰렛 참여",
+    "src": "assets/gallery/new-a35-roulette.webp",
+    "source": "https://x.com/OP_TWT_KR/status/2126526501105652213",
+    "original": "https://pbs.twimg.com/media/HYH95ouagAE6n9H.jpg",
+    "days": [
+      4,
+      6
+    ]
   },
   {
     "booth": "B02",
@@ -334,7 +1306,11 @@
     "condition": "글리터 캔 배지 7,000원, 브로마이드·일러스트 카드 각 3,000원. 단품 기준.",
     "src": "assets/gallery/b02-marin-card-goods.webp",
     "source": "https://prtimes.jp/main/html/rd/p/000009893.000016064.html",
-    "original": "https://prcdn.freetls.fastly.net/release_image/16064/9893/16064-9893-b8c93d59369c81b4de2dbb9acbfc8eed-1909x2700.png"
+    "original": "https://prcdn.freetls.fastly.net/release_image/16064/9893/16064-9893-b8c93d59369c81b4de2dbb9acbfc8eed-1909x2700.png",
+    "days": [
+      4,
+      6
+    ]
   },
   {
     "booth": "B02",
@@ -343,7 +1319,11 @@
     "condition": "아크릴 스탠드는 BIG 22,000원·특대 36,000원. 데스크 매트는 44,000원.",
     "src": "assets/gallery/b02-marin-stands.webp",
     "source": "https://prtimes.jp/main/html/rd/p/000009893.000016064.html",
-    "original": "https://prcdn.freetls.fastly.net/release_image/16064/9893/16064-9893-0165b1c0bc6c981294ca568d09ecc55e-1909x2700.png"
+    "original": "https://prcdn.freetls.fastly.net/release_image/16064/9893/16064-9893-0165b1c0bc6c981294ca568d09ecc55e-1909x2700.png",
+    "days": [
+      4,
+      6
+    ]
   },
   {
     "booth": "B02",
@@ -352,7 +1332,103 @@
     "condition": "한 번에 비스크 돌 상품 20,000원 구매할 때마다 랜덤 1장. 영수증 합산 불가, 소진 시 종료.",
     "src": "assets/gallery/b02-marin-postcards.webp",
     "source": "https://prtimes.jp/main/html/rd/p/000009893.000016064.html",
-    "original": "https://prcdn.freetls.fastly.net/release_image/16064/9893/16064-9893-3b334c0e5c2bf3463fc99d6a7f40f82a-1909x2700.png"
+    "original": "https://prcdn.freetls.fastly.net/release_image/16064/9893/16064-9893-3b334c0e5c2bf3463fc99d6a7f40f82a-1909x2700.png",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "B03",
+    "title": "학산 윈터 페스타 · 캔배지",
+    "kind": "구매 특전",
+    "condition": "캔배지 디자인 랜덤. 학산 도서·팬시·웹툰 굿즈·퍼즐 대상. 영수증 1건 기준 2만 원 1종, 5만 원 3종, 9만 원 5종, 13만 원 7종, 18만 원 10종, 20만 원 12종. 선착순 소진 시 종료. 게임 굿즈는 별도 특전.",
+    "src": "assets/gallery/new-b03-haksan-4.webp",
+    "source": "https://x.com/haksan_comic/status/2123335174859718956",
+    "original": "https://pbs.twimg.com/media/HXeZ7QLa4AATZVA.jpg?name=orig",
+    "originals": [
+      "https://pbs.twimg.com/media/HXeZ7QLa4AATZVA.jpg?name=orig",
+      "https://pbs.twimg.com/media/HXeZ7S0a4AAjS-l.jpg?name=orig",
+      "https://pbs.twimg.com/media/HXeZ7SybsAAPikz.jpg?name=orig",
+      "https://pbs.twimg.com/media/HXeZ7SyagAAwerG.jpg?name=orig"
+    ],
+    "days": [
+      4
+    ]
+  },
+  {
+    "booth": "B03",
+    "title": "학산 윈터 페스타 · 캔배지 또는 PVC 카드",
+    "kind": "구매 특전",
+    "condition": "캔배지와 PVC 카드를 섞어 랜덤으로 증정. 학산 도서·팬시·웹툰 굿즈·퍼즐 대상. 영수증 1건 기준 2만 원 1종, 5만 원 3종, 9만 원 5종, 13만 원 7종, 18만 원 10종, 20만 원 12종. 선착순 소진 시 종료. 게임 굿즈는 별도 특전.",
+    "src": "assets/gallery/new-b03-haksan-6.webp",
+    "source": "https://x.com/haksan_comic/status/2123335174859718956",
+    "original": "https://pbs.twimg.com/media/HXeZ7SybsAAPikz.jpg?name=orig",
+    "originals": [
+      "https://pbs.twimg.com/media/HXeZ7SybsAAPikz.jpg?name=orig",
+      "https://pbs.twimg.com/media/HXeZ7S0a4AAjS-l.jpg?name=orig",
+      "https://pbs.twimg.com/media/HXeZ7QLa4AATZVA.jpg?name=orig",
+      "https://pbs.twimg.com/media/HXeZ7SyagAAwerG.jpg?name=orig"
+    ],
+    "days": [
+      6
+    ]
+  },
+  {
+    "booth": "B03",
+    "title": "블루 아카이브 오피셜 아트웍스 3권",
+    "kind": "판매",
+    "condition": "학산 부스 선판매. 3권에는 일러스트 카드 3매와 B6 미니 클리어파일이 포함돼요.",
+    "src": "assets/gallery/new-b03-haksan-artbook.webp",
+    "source": "https://x.com/haksan_comic/status/2127696405607133400",
+    "original": "https://pbs.twimg.com/media/HYcYkD2a4AAlqPp.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "B03",
+    "title": "블루 아카이브 아코디언 엽서",
+    "kind": "구매 특전",
+    "condition": "오피셜 아트웍스 1~3권 구매 시 일반판·한정판 모두 1권당 엽서 1개. AGF 한정으로 선착순 증정.",
+    "src": "assets/gallery/new-b03-haksan-postcard.webp",
+    "source": "https://x.com/haksan_comic/status/2127696405607133400",
+    "original": "https://pbs.twimg.com/media/HYcYkD3aQAAuVHL.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "B04",
+    "title": "봇치 더 록! 콜라보 캔 메뉴",
+    "kind": "판매",
+    "condition": "6종 · 각 5,500원 · 메뉴 1개당 캐릭터 띠부씰 5종 중 랜덤 1개",
+    "src": "assets/gallery/new-b04-27146764-0-1.webp",
+    "source": "https://x.com/animate_hongdae/status/2127689157527146764",
+    "original": "https://pbs.twimg.com/media/HYcE3g0bsAANJkk.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "B04",
+    "title": "봇치 더 록! 후드 양털 담요",
+    "kind": "판매",
+    "condition": "39,500원 · 150×130cm",
+    "src": "assets/gallery/new-b04-27146764-0-2.webp",
+    "source": "https://x.com/animate_hongdae/status/2127689157527146764",
+    "original": "https://pbs.twimg.com/media/HYcE3g0bsAANJkk.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "B04",
+    "title": "봇치 더 록! 랜덤 아크릴 메지루시",
+    "kind": "판매",
+    "condition": "5종 · 각 6,000원",
+    "src": "assets/gallery/new-b04-27146764-0-3.webp",
+    "source": "https://x.com/animate_hongdae/status/2127689157527146764",
+    "original": "https://pbs.twimg.com/media/HYcE3g0bsAANJkk.jpg?name=orig",
+    "days": null
   },
   {
     "booth": "B08",
@@ -361,7 +1437,11 @@
     "condition": "랜덤 1팩 7,500원.",
     "src": "assets/gallery/b08-rezero-badges.webp",
     "source": "https://prtimes.jp/main/html/rd/p/000020749.000007006.html",
-    "original": "https://prcdn.freetls.fastly.net/release_image/7006/20749/7006-20749-108f9ed0fac6e592e80843aa9ed973fd-2000x2000.png"
+    "original": "https://prcdn.freetls.fastly.net/release_image/7006/20749/7006-20749-108f9ed0fac6e592e80843aa9ed973fd-2000x2000.png",
+    "days": [
+      4,
+      6
+    ]
   },
   {
     "booth": "B08",
@@ -370,7 +1450,11 @@
     "condition": "랜덤 1팩 7,500원.",
     "src": "assets/gallery/b08-konosuba-badges.webp",
     "source": "https://prtimes.jp/main/html/rd/p/000020749.000007006.html",
-    "original": "https://prcdn.freetls.fastly.net/release_image/7006/20749/7006-20749-9e276cd5cb73d93c139d3ddfd91b0409-2000x2000.png"
+    "original": "https://prcdn.freetls.fastly.net/release_image/7006/20749/7006-20749-9e276cd5cb73d93c139d3ddfd91b0409-2000x2000.png",
+    "days": [
+      4,
+      6
+    ]
   },
   {
     "booth": "B08",
@@ -379,7 +1463,11 @@
     "condition": "AGF 2026 버전 20,500원.",
     "src": "assets/gallery/b08-atsushi-stand.webp",
     "source": "https://prtimes.jp/main/html/rd/p/000020749.000007006.html",
-    "original": "https://prcdn.freetls.fastly.net/release_image/7006/20749/7006-20749-98cad368f6863c2c62659ed42ed09a9f-1000x1000.jpg"
+    "original": "https://prcdn.freetls.fastly.net/release_image/7006/20749/7006-20749-98cad368f6863c2c62659ed42ed09a9f-1000x1000.jpg",
+    "days": [
+      4,
+      6
+    ]
   },
   {
     "booth": "B08",
@@ -388,7 +1476,11 @@
     "condition": "AGF 한국 선행 판매. 24,000원.",
     "src": "assets/gallery/b08-aqua-stand.webp",
     "source": "https://prtimes.jp/main/html/rd/p/000020749.000007006.html",
-    "original": "https://prcdn.freetls.fastly.net/release_image/7006/20749/7006-20749-2f12d1f0bfb2e56784e0241f5048d4a5-2000x2000.jpg"
+    "original": "https://prcdn.freetls.fastly.net/release_image/7006/20749/7006-20749-2f12d1f0bfb2e56784e0241f5048d4a5-2000x2000.jpg",
+    "days": [
+      4,
+      6
+    ]
   },
   {
     "booth": "B08",
@@ -397,7 +1489,888 @@
     "condition": "같은 작품 상품 20,000원당 랜덤 1장. 피규어·프라모델은 제외하며 소진 시 종료.",
     "src": "assets/gallery/b08-bonus-cards.webp",
     "source": "https://prtimes.jp/main/html/rd/p/000020749.000007006.html",
-    "original": "https://prcdn.freetls.fastly.net/release_image/7006/20749/7006-20749-c75b1a218cd335a609db97f58dafd59c-1550x1619.png"
+    "original": "https://prcdn.freetls.fastly.net/release_image/7006/20749/7006-20749-c75b1a218cd335a609db97f58dafd59c-1550x1619.png",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C01",
+    "title": "룩업 포스터 마그넷",
+    "kind": "구매 특전",
+    "condition": "룩업 1개 구매당 7종 중 랜덤 1개 · 미니어처 제외 · 소진 시 종료",
+    "src": "assets/gallery/new-c01-32036536-1.webp",
+    "source": "https://x.com/MegahouseStore/status/2125200985132036536",
+    "original": "https://pbs.twimg.com/media/HX463Q5bwAA5lz1.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C01",
+    "title": "메가하우스 주요 피규어",
+    "kind": "판매",
+    "condition": "귀멸의 칼날·나루토·은혼 등 공식 현장 MD 미리보기",
+    "src": "assets/gallery/new-c01-32036536-2.webp",
+    "source": "https://x.com/MegahouseStore/status/2125200985132036536",
+    "original": "https://pbs.twimg.com/media/HX464a6bkAAqEy5.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C01",
+    "title": "메가하우스 현장 판매 피규어",
+    "kind": "판매",
+    "condition": "특별 판매 제품과 라인업은 이미지 참고",
+    "src": "assets/gallery/new-c01-32036536-3.webp",
+    "source": "https://x.com/MegahouseStore/status/2125200985132036536",
+    "original": "https://pbs.twimg.com/media/HX465KSbsAAXiyr.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C02",
+    "title": "꽝 없는 가챠 참여 안내 · 1등 피규어",
+    "kind": "참여 보상",
+    "condition": "공식 이벤트 안내 이미지 · 브랜드 스토어 알림받기와 전략마케팅팀 X 팔로우 · 1인 1회",
+    "src": "assets/gallery/new-c02-19015580-0.webp",
+    "source": "https://x.com/smc_comics_smc/status/2127686730619015580",
+    "original": "https://pbs.twimg.com/media/HYcPgwxaIAA14Zy.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C02",
+    "title": "서미코 캐릭터 아크릴 블록 10종",
+    "kind": "구매 특전",
+    "condition": "현장 단행본 1만 원 이상 구매 시 랜덤 1종 · 10만 원 이상 구매 시 전 10종",
+    "src": "assets/gallery/new-c02-07667397-0.webp",
+    "source": "https://x.com/smg_comic/status/2125491585907667397",
+    "original": "https://pbs.twimg.com/media/HX9DVEkasAAZnT3.png?name=orig",
+    "days": null
+  },
+  {
+    "booth": "C03",
+    "title": "둘이서 버스 사인·코멘트 일러스트 카드",
+    "kind": "참여 보상",
+    "condition": "부스 사진에 #둘이서_버스 태그를 붙여 SNS에 게시하고 스태프에게 인증",
+    "src": "assets/gallery/new-c03-69961708-3.webp",
+    "source": "https://x.com/dnc_comics/status/2124669335469961708",
+    "original": "https://pbs.twimg.com/media/HXxXPwRaAAAVUJe.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C03",
+    "title": "상처와 붕대·오와 바둑 양면 L홀더",
+    "kind": "참여 보상",
+    "condition": "상처와 붕대·오와 바둑 부스 방문",
+    "src": "assets/gallery/new-c03-69961708-4-1.webp",
+    "source": "https://x.com/dnc_comics/status/2124669335469961708",
+    "original": "https://pbs.twimg.com/media/HXxXQcBakAA-A_m.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C03",
+    "title": "둘이서 버스 1화 미리보기 소책자",
+    "kind": "참여 보상",
+    "condition": "둘이서 버스 부스 방문",
+    "src": "assets/gallery/new-c03-69961708-4-2.webp",
+    "source": "https://x.com/dnc_comics/status/2124669335469961708",
+    "original": "https://pbs.twimg.com/media/HXxXQcBakAA-A_m.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C03",
+    "title": "게임개발부 쇼핑백·세미나 캔배지 3종 세트",
+    "kind": "구매 특전",
+    "condition": "청춘? 일상! 블루 아카이브 2권 특별판 현장 구매 · 조기 종료 가능",
+    "src": "assets/gallery/new-c03-86100467-3-1.webp",
+    "source": "https://x.com/dnc_comics/status/2127311671186100467",
+    "original": "https://pbs.twimg.com/media/HYW42QAagAADSDt.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C03",
+    "title": "게임개발부 쇼핑백·랜덤 캔배지",
+    "kind": "구매 특전",
+    "condition": "1권(일반판 포함) 또는 코믹 앤솔로지 현장 구매 · 캔배지는 1만 원당 4종 중 1개",
+    "src": "assets/gallery/new-c03-86100467-3-2.webp",
+    "source": "https://x.com/dnc_comics/status/2127311671186100467",
+    "original": "https://pbs.twimg.com/media/HYW42QAagAADSDt.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C03",
+    "title": "블루 아카이붓! 클리어 파일",
+    "kind": "참여 보상",
+    "condition": "부스 사진·발매 정보 SNS 게시 또는 공식 X 게시물 좋아요와 재게시",
+    "src": "assets/gallery/new-c03-86100467-4.webp",
+    "source": "https://x.com/dnc_comics/status/2127311671186100467",
+    "original": "https://pbs.twimg.com/media/HYW42QQaoAAD47l.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C04",
+    "title": "리코리스 리코일 PP카드",
+    "kind": "구매 특전",
+    "condition": "해당 MD 3만 원당 8종 중 랜덤 1장 · 1회 결제 최대 8장",
+    "src": "assets/gallery/new-c04-59080632-0.webp",
+    "source": "https://x.com/YNKMEDIA_X/status/2126244638659080632",
+    "original": "https://pbs.twimg.com/media/HYHHzIsbIAAeKo-.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C04",
+    "title": "스킵과 로퍼 캔배지 4종 세트",
+    "kind": "구매 특전",
+    "condition": "시리즈 도서 3만 원 이상 구매 시 · 1회 결제 최대 1세트",
+    "src": "assets/gallery/new-c04-59080632-1.webp",
+    "source": "https://x.com/YNKMEDIA_X/status/2126244638659080632",
+    "original": "https://pbs.twimg.com/media/HYHHzIvaYAA6gcZ.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C04",
+    "title": "Fate/stay night UBW 캔배지",
+    "kind": "구매 특전",
+    "condition": "시리즈 도서 1권당 7종 중 랜덤 1개 · 1회 결제 최대 7개",
+    "src": "assets/gallery/new-c04-59080632-2.webp",
+    "source": "https://x.com/YNKMEDIA_X/status/2126244638659080632",
+    "original": "https://pbs.twimg.com/media/HYHHzIwbYAA2cD6.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C04",
+    "title": "리코리스 리코일 캔배지",
+    "kind": "판매",
+    "condition": "6,000원 · 현장 한정 · 소진 시 종료",
+    "src": "assets/gallery/new-c04-48516550-1-1.webp",
+    "source": "https://x.com/YNKMEDIA_X/status/2125882251548516550",
+    "original": "https://pbs.twimg.com/media/HYCQXHQawAAVHju.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C04",
+    "title": "리코리스 리코일 아크릴 코롯토",
+    "kind": "판매",
+    "condition": "8,000원 · 현장 한정 · 소진 시 종료",
+    "src": "assets/gallery/new-c04-48516550-1-2.webp",
+    "source": "https://x.com/YNKMEDIA_X/status/2125882251548516550",
+    "original": "https://pbs.twimg.com/media/HYCQXHQawAAVHju.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C04",
+    "title": "리코리스 리코일 아크릴 키링",
+    "kind": "판매",
+    "condition": "10,000원 · 현장 한정 · 소진 시 종료",
+    "src": "assets/gallery/new-c04-48516550-1-3.webp",
+    "source": "https://x.com/YNKMEDIA_X/status/2125882251548516550",
+    "original": "https://pbs.twimg.com/media/HYCQXHQawAAVHju.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C04",
+    "title": "리코리스 리코일 아크릴 스탠드",
+    "kind": "판매",
+    "condition": "18,000원 · 현장 한정 · 소진 시 종료",
+    "src": "assets/gallery/new-c04-48516550-1-4.webp",
+    "source": "https://x.com/YNKMEDIA_X/status/2125882251548516550",
+    "original": "https://pbs.twimg.com/media/HYCQXHQawAAVHju.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C04",
+    "title": "리코리스 리코일 아크릴 판넬",
+    "kind": "판매",
+    "condition": "23,000원 · 현장 한정 · 소진 시 종료",
+    "src": "assets/gallery/new-c04-48516550-2-1.webp",
+    "source": "https://x.com/YNKMEDIA_X/status/2125882251548516550",
+    "original": "https://pbs.twimg.com/media/HYCQXGdasAA3Xd5.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C04",
+    "title": "리코리스 리코일 아크릴 블록",
+    "kind": "판매",
+    "condition": "30,000원 · 현장 한정 · 소진 시 종료",
+    "src": "assets/gallery/new-c04-48516550-2-2.webp",
+    "source": "https://x.com/YNKMEDIA_X/status/2125882251548516550",
+    "original": "https://pbs.twimg.com/media/HYCQXGdasAA3Xd5.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C04",
+    "title": "리코리스 리코일 반팔 티셔츠",
+    "kind": "판매",
+    "condition": "30,000원 · 현장 한정 · 소진 시 종료",
+    "src": "assets/gallery/new-c04-48516550-2-3.webp",
+    "source": "https://x.com/YNKMEDIA_X/status/2125882251548516550",
+    "original": "https://pbs.twimg.com/media/HYCQXGdasAA3Xd5.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C04",
+    "title": "리코리스 리코일 후드티",
+    "kind": "판매",
+    "condition": "45,000원 · 현장 한정 · 소진 시 종료",
+    "src": "assets/gallery/new-c04-48516550-2-4.webp",
+    "source": "https://x.com/YNKMEDIA_X/status/2125882251548516550",
+    "original": "https://pbs.twimg.com/media/HYCQXGdasAA3Xd5.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C04",
+    "title": "스킵과 로퍼 13권 한정판",
+    "kind": "판매",
+    "condition": "AGF 선행 발매 · 일별 수량 한정",
+    "src": "assets/gallery/new-c04-14994723-1.webp",
+    "source": "https://x.com/YNKMEDIA_X/status/2125157475514994723",
+    "original": "https://pbs.twimg.com/media/HX33zhhbMAAceSf.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C07",
+    "title": "명조: 워더링 웨이브 아트웍스",
+    "kind": "구매 특전",
+    "condition": "1등 추첨 · 5만 원당 추첨권 1장 · 당일 16시 현장 추첨",
+    "src": "assets/gallery/new-c07-91395205-2-1.webp",
+    "source": "https://x.com/hanlimsa01/status/2125159442891395205",
+    "original": "https://pbs.twimg.com/media/HX4VOgFbwAAxaAS.jpg?name=orig",
+    "days": [
+      4
+    ]
+  },
+  {
+    "booth": "C07",
+    "title": "리버스 1999 설정집 Vol.1",
+    "kind": "구매 특전",
+    "condition": "2등 추첨 · 5만 원당 추첨권 1장 · 당일 16시 현장 추첨",
+    "src": "assets/gallery/new-c07-91395205-2-2.webp",
+    "source": "https://x.com/hanlimsa01/status/2125159442891395205",
+    "original": "https://pbs.twimg.com/media/HX4VOgFbwAAxaAS.jpg?name=orig",
+    "days": [
+      4
+    ]
+  },
+  {
+    "booth": "C07",
+    "title": "아주르 레인 8주년 일러스트 북",
+    "kind": "구매 특전",
+    "condition": "3등 추첨 · 5만 원당 추첨권 1장 · 당일 16시 현장 추첨",
+    "src": "assets/gallery/new-c07-91395205-2-3.webp",
+    "source": "https://x.com/hanlimsa01/status/2125159442891395205",
+    "original": "https://pbs.twimg.com/media/HX4VOgFbwAAxaAS.jpg?name=orig",
+    "days": [
+      4
+    ]
+  },
+  {
+    "booth": "C07",
+    "title": "Ran9u 친필 일러스트보드(A3)",
+    "kind": "구매 특전",
+    "condition": "1등 추첨 · 5만 원당 추첨권 1장 · 당일 16시 현장 추첨",
+    "src": "assets/gallery/new-c07-91395205-4-1.webp",
+    "source": "https://x.com/hanlimsa01/status/2125159442891395205",
+    "original": "https://pbs.twimg.com/media/HX4VPrVawAA6v_4.jpg?name=orig",
+    "days": [
+      6
+    ]
+  },
+  {
+    "booth": "C07",
+    "title": "걸즈 밴드 크라이 테시마 nari 팬북",
+    "kind": "구매 특전",
+    "condition": "2등 추첨 · 5만 원당 추첨권 1장 · 당일 16시 현장 추첨",
+    "src": "assets/gallery/new-c07-91395205-4-2.webp",
+    "source": "https://x.com/hanlimsa01/status/2125159442891395205",
+    "original": "https://pbs.twimg.com/media/HX4VPrVawAA6v_4.jpg?name=orig",
+    "days": [
+      6
+    ]
+  },
+  {
+    "booth": "C07",
+    "title": "니케 설정집",
+    "kind": "구매 특전",
+    "condition": "3등 추첨 · 5만 원당 추첨권 1장 · 당일 16시 현장 추첨",
+    "src": "assets/gallery/new-c07-91395205-4-3.webp",
+    "source": "https://x.com/hanlimsa01/status/2125159442891395205",
+    "original": "https://pbs.twimg.com/media/HX4VPrVawAA6v_4.jpg?name=orig",
+    "days": [
+      6
+    ]
+  },
+  {
+    "booth": "C07",
+    "title": "JOHN KAFKA 그래픽 후드 집업",
+    "kind": "판매",
+    "condition": "사전 주문 후 AGF 현장 수령",
+    "src": "assets/gallery/new-c07-60627705-0.webp",
+    "source": "https://x.com/hanlimsa01/status/2121090554360627705",
+    "original": "https://pbs.twimg.com/media/HW-gYJoaIAA1IKs.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "C07",
+    "title": "한림사 현장 판매 도서",
+    "kind": "판매",
+    "condition": "공식 도서 리스트 · 현장 판매",
+    "src": "assets/gallery/new-c07-91395205-1.webp",
+    "source": "https://x.com/hanlimsa01/status/2125159442891395205",
+    "original": "https://pbs.twimg.com/media/HX4VODwakAApz3l.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C08",
+    "title": "학생회에도 구멍은 있다 양면 일러스트 카드",
+    "kind": "구매 특전",
+    "condition": "해당 도서 구매 시 1장 · 한정 수량",
+    "src": "assets/gallery/new-c08-27599098-1.webp",
+    "source": "https://x.com/SomyMedia/status/2123703684827599098",
+    "original": "https://pbs.twimg.com/media/HXjpHAvaMAEezP7.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C08",
+    "title": "묘쌤은 이렇게 말했다 양면 일러스트 카드",
+    "kind": "구매 특전",
+    "condition": "해당 도서 구매 시 1장 · 한정 수량",
+    "src": "assets/gallery/new-c08-27599098-2.webp",
+    "source": "https://x.com/SomyMedia/status/2123703684827599098",
+    "original": "https://pbs.twimg.com/media/HXjpHDPaMAAGzM3.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C08",
+    "title": "놀이의 관계 양면 일러스트 카드",
+    "kind": "구매 특전",
+    "condition": "해당 도서 구매 시 1장 · 한정 수량",
+    "src": "assets/gallery/new-c08-27599098-3.webp",
+    "source": "https://x.com/SomyMedia/status/2123703684827599098",
+    "original": "https://pbs.twimg.com/media/HXjpHAyaUAArwwK.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C08",
+    "title": "티어문 제국 이야기 양면 일러스트 카드",
+    "kind": "구매 특전",
+    "condition": "해당 도서 구매 시 1장 · 한정 수량",
+    "src": "assets/gallery/new-c08-27599098-4.webp",
+    "source": "https://x.com/SomyMedia/status/2123703684827599098",
+    "original": "https://pbs.twimg.com/media/HXjpHA9aMAAxFKE.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C08",
+    "title": "흉란 영애 니아 리스톤 양면 일러스트 카드",
+    "kind": "구매 특전",
+    "condition": "해당 도서 구매 시 1장 · 한정 수량",
+    "src": "assets/gallery/new-c08-27599098-5.webp",
+    "source": "https://x.com/SomyMedia/status/2123703684827599098",
+    "original": "https://pbs.twimg.com/media/HXjpHA0awAA23fw.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C08",
+    "title": "그 비스크 돌은 사랑을 한다 한정판 박스 Vol.1",
+    "kind": "판매",
+    "condition": "현장 선행 판매 · 10% 할인 · 재고 소진 시 종료",
+    "src": "assets/gallery/new-c08-45514211-1.webp",
+    "source": "https://x.com/SomyMedia/status/2123739635545514211",
+    "original": "https://pbs.twimg.com/media/HXkJ4mQbEAA08sq.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C08",
+    "title": "비스크 돌 Vol.1 한정 코롯토",
+    "kind": "구매 특전",
+    "condition": "해당 박스 현장 구매 시 증정 · 한정 수량",
+    "src": "assets/gallery/new-c08-45514211-2.webp",
+    "source": "https://x.com/SomyMedia/status/2123739635545514211",
+    "original": "https://pbs.twimg.com/media/HXkJ4mtasAEqa63.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C08",
+    "title": "그 비스크 돌은 사랑을 한다 한정판 박스 Vol.2",
+    "kind": "판매",
+    "condition": "현장 선행 판매 · 10% 할인 · 재고 소진 시 종료",
+    "src": "assets/gallery/new-c08-01987537-1.webp",
+    "source": "https://x.com/SomyMedia/status/2124035396501987537",
+    "original": "https://pbs.twimg.com/media/HXoW7MRbkAEEaSA.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C08",
+    "title": "비스크 돌 Vol.2 한정 코롯토",
+    "kind": "구매 특전",
+    "condition": "해당 박스 현장 구매 시 증정 · 한정 수량",
+    "src": "assets/gallery/new-c08-01987537-2.webp",
+    "source": "https://x.com/SomyMedia/status/2124035396501987537",
+    "original": "https://pbs.twimg.com/media/HXoW7r_bIAAQdMy.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C08",
+    "title": "그 비스크 돌은 사랑을 한다 한정판 박스 Vol.3",
+    "kind": "판매",
+    "condition": "현장 선행 판매 · 10% 할인 · 재고 소진 시 종료",
+    "src": "assets/gallery/new-c08-02684917-1.webp",
+    "source": "https://x.com/SomyMedia/status/2124417917802684917",
+    "original": "https://pbs.twimg.com/media/HXty01lbAAAKGVs.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C08",
+    "title": "비스크 돌 Vol.3 한정 코롯토",
+    "kind": "구매 특전",
+    "condition": "해당 박스 현장 구매 시 증정 · 한정 수량",
+    "src": "assets/gallery/new-c08-02684917-2.webp",
+    "source": "https://x.com/SomyMedia/status/2124417917802684917",
+    "original": "https://pbs.twimg.com/media/HXty1WFa0AAoNTp.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C08",
+    "title": "학생회에도 구멍은 있다 13권",
+    "kind": "판매",
+    "condition": "현장 선행 판매",
+    "src": "assets/gallery/new-c08-11897839-3.webp",
+    "source": "https://x.com/SomyMedia/status/2123293603711897839",
+    "original": "https://pbs.twimg.com/media/HXd0MJvbAAAodnm.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C08",
+    "title": "묘쌤은 이렇게 말했다 12권",
+    "kind": "판매",
+    "condition": "현장 선행 판매",
+    "src": "assets/gallery/new-c08-11897839-4.webp",
+    "source": "https://x.com/SomyMedia/status/2123293603711897839",
+    "original": "https://pbs.twimg.com/media/HXd0MJvaQAAwvAZ.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C10",
+    "title": "큐에 포인트 키캡",
+    "kind": "판매",
+    "condition": "VLooM 협력 IP · 현장 특가 29,000원 · 한정 수량",
+    "src": "assets/gallery/new-c10-79712123-0.webp",
+    "source": "https://x.com/Yu_0w0r/status/2126608173079712123",
+    "original": "https://pbs.twimg.com/media/HYM621LaQAAMK09.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ],
+    "sources": [
+      "https://x.com/Yu_0w0r/status/2126608173079712123",
+      "https://x.com/VLooM_Corp/status/2125410247825379684",
+      "https://x.com/VLooM_Corp/status/2122898019628757143"
+    ]
+  },
+  {
+    "booth": "C10",
+    "title": "아리스 마나 포인트 키캡",
+    "kind": "판매",
+    "condition": "VLooM 협력 IP · 현장 특가 29,000원 · 한정 수량",
+    "src": "assets/gallery/new-c10-02162803-0.webp",
+    "source": "https://x.com/alicemana_kr/status/2126311790502162803",
+    "original": "https://pbs.twimg.com/media/HYItP1vboAEDsup.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ],
+    "sources": [
+      "https://x.com/alicemana_kr/status/2126311790502162803",
+      "https://x.com/VLooM_Corp/status/2125410247825379684",
+      "https://x.com/VLooM_Corp/status/2122898019628757143"
+    ]
+  },
+  {
+    "booth": "C13",
+    "title": "도로롱 액션 하비 컬렉션 전동 피규어",
+    "kind": "판매",
+    "condition": "아미아미 부스 판매 · 상품별 가격은 이미지 참고",
+    "src": "assets/gallery/new-c13-12682982-0.webp",
+    "source": "https://x.com/amiami_k_event/status/2126239626612682982",
+    "original": "https://pbs.twimg.com/media/HYCwh9pagAAkYDP.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "C13",
+    "title": "홀로라이브 English in Monotones 굿즈",
+    "kind": "판매",
+    "condition": "아미아미 부스 판매 · 상품별 가격은 이미지 참고",
+    "src": "assets/gallery/new-c13-69870243-0.webp",
+    "source": "https://x.com/amiami_k_event/status/2126239777569870243",
+    "original": "https://pbs.twimg.com/media/HYHrzuGa0AAvR9Y.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "C13",
+    "title": "엘프 마을 피규어·굿즈",
+    "kind": "판매",
+    "condition": "아미아미 부스 판매 · 상품별 가격은 이미지 참고",
+    "src": "assets/gallery/new-c13-23452075-0.webp",
+    "source": "https://x.com/amiami_k_event/status/2126239858423452075",
+    "original": "https://pbs.twimg.com/media/HYCxufBacAAiB_v.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "C13",
+    "title": "엘프 마을 캐릭터 굿즈",
+    "kind": "판매",
+    "condition": "아미아미 부스 판매 · 상품별 가격은 이미지 참고",
+    "src": "assets/gallery/new-c13-23452075-1.webp",
+    "source": "https://x.com/amiami_k_event/status/2126239858423452075",
+    "original": "https://pbs.twimg.com/media/HYCxvDyaMAAo3Fh.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "C13",
+    "title": "브라운더스트2 굿즈",
+    "kind": "판매",
+    "condition": "아미아미 부스 판매 · 상품별 가격은 이미지 참고",
+    "src": "assets/gallery/new-c13-02173869-0.webp",
+    "source": "https://x.com/amiami_k_event/status/2126240109402173869",
+    "original": "https://pbs.twimg.com/media/HYCx8xTbsAAOenz.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "C13",
+    "title": "몬스터 헌터·바이오하자드 굿즈",
+    "kind": "판매",
+    "condition": "아미아미 부스 판매 · 상품별 가격은 이미지 참고",
+    "src": "assets/gallery/new-c13-43657173-0.webp",
+    "source": "https://x.com/amiami_k_event/status/2126240361043657173",
+    "original": "https://pbs.twimg.com/media/HYCyT-pbIAA4s4g.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "C13",
+    "title": "코에이테크모 게임 굿즈",
+    "kind": "판매",
+    "condition": "아미아미 부스 판매 · 상품별 가격은 이미지 참고",
+    "src": "assets/gallery/new-c13-68317712-0.webp",
+    "source": "https://x.com/amiami_k_event/status/2126240612668317712",
+    "original": "https://pbs.twimg.com/media/HYCzRQOaYAAoRY3.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "C13",
+    "title": "유즈소프트·사노바위치 굿즈",
+    "kind": "판매",
+    "condition": "아미아미 부스 판매 · 상품별 가격은 이미지 참고",
+    "src": "assets/gallery/new-c13-98933991-0.webp",
+    "source": "https://x.com/amiami_k_event/status/2126240864598933991",
+    "original": "https://pbs.twimg.com/media/HYCzqHDaoAAZ7Sc.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "C13",
+    "title": "트릭컬 리바이브 굿즈",
+    "kind": "판매",
+    "condition": "아미아미 부스 판매 · 상품별 가격은 이미지 참고",
+    "src": "assets/gallery/new-c13-74019475-0.webp",
+    "source": "https://x.com/amiami_k_event/status/2127689161474019475",
+    "original": "https://pbs.twimg.com/media/HYbTVuNa4AAa01P.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "C13",
+    "title": "홀로라이브 브로마이드",
+    "kind": "구매 특전",
+    "condition": "관련 상품 25,000원 구매당 1장 · 6종 중 랜덤 · CD·Blu-ray는 별도 특전",
+    "src": "assets/gallery/new-c13-69870243-0-2.webp",
+    "source": "https://x.com/amiami_k_event/status/2126239777569870243",
+    "original": "https://pbs.twimg.com/media/HYHrzuGa0AAvR9Y.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "C14",
+    "title": "언데이즈 랜덤 포토카드",
+    "kind": "판매",
+    "condition": "5종 중 1장 · 5,000원",
+    "src": "assets/gallery/new-c14-11478569-0.webp",
+    "source": "https://x.com/POCAIVE_/status/2126984071511478569",
+    "original": "https://pbs.twimg.com/media/HYSQIRwbcAAGPd6.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C14",
+    "title": "SSSS.GRIDMAN 와이드 포카이브",
+    "kind": "판매",
+    "condition": "8종 중 1장 · 5,000원",
+    "src": "assets/gallery/new-c14-00673698-0.webp",
+    "source": "https://x.com/POCAIVE_/status/2127915650500673698",
+    "original": "https://pbs.twimg.com/media/HYdB3xyacAArnLf.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C19",
+    "title": "ReGLOSS 배지·스티커·아크릴 스탠드 등 7개 품목",
+    "kind": "판매",
+    "condition": "이스타에그 부스에서 선판매해요. 품목별 가격과 디자인은 공식 가격표에서 확인할 수 있어요.",
+    "src": "assets/gallery/c19-regloss-shop.webp",
+    "source": "https://x.com/E_staregg/status/2126224643396939960",
+    "original": "https://pbs.twimg.com/media/HYHawFpagAAydpJ.jpg",
+    "days": null
+  },
+  {
+    "booth": "C19",
+    "title": "ReGLOSS 일러스트 카드와 A3 포스터",
+    "kind": "구매 특전",
+    "condition": "굿즈 구매 금액 3만 원당 일러스트 카드 1장, 5만 원당 A3 포스터 1장을 증정해요. 각각 8종 중 무작위예요.",
+    "src": "assets/gallery/c19-regloss-bonus.webp",
+    "source": "https://x.com/E_staregg/status/2126224643396939960",
+    "original": "https://pbs.twimg.com/media/HYHawqqawAAXrsE.jpg",
+    "days": null
+  },
+  {
+    "booth": "C22",
+    "title": "하이라이트픽 판매 굿즈 목록",
+    "kind": "판매",
+    "condition": "공식 MD 리스트 · 가격은 이미지 참고",
+    "src": "assets/gallery/new-c22-00612569-0.webp",
+    "source": "https://x.com/H_P_goods/status/2125109660000612569",
+    "original": "https://pbs.twimg.com/media/HX3iyx0a8AAHtVz.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "C22",
+    "title": "태양샵 20% 할인 쿠폰",
+    "kind": "참여 보상",
+    "condition": "하이라이트픽 부스 방문객 전원",
+    "src": "assets/gallery/new-c22-00612569-1.webp",
+    "source": "https://x.com/H_P_goods/status/2125109660000612569",
+    "original": "https://pbs.twimg.com/media/HX3iyxSa0AAGZoM.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "C22",
+    "title": "구매자 뽑기 경품",
+    "kind": "구매 특전",
+    "condition": "3만 원 이상 구매 시 1회 참여",
+    "src": "assets/gallery/new-c22-00612569-1-2.webp",
+    "source": "https://x.com/H_P_goods/status/2125109660000612569",
+    "original": "https://pbs.twimg.com/media/HX3iyxSa0AAGZoM.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "C25",
+    "title": "도로롱 키비주얼 포스터",
+    "kind": "구매 특전",
+    "condition": "해당 테마 구역에서 5만 원 이상 구매 시 증정",
+    "src": "assets/gallery/new-c25-90772328-0.webp",
+    "source": "https://x.com/somggori/status/2126164113390772328",
+    "original": "https://pbs.twimg.com/media/HYB03jZaAAAUNbD.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C25",
+    "title": "니케 키비주얼 포스터",
+    "kind": "구매 특전",
+    "condition": "해당 테마 구역에서 5만 원 이상 구매 시 증정",
+    "src": "assets/gallery/new-c25-90772328-1.webp",
+    "source": "https://x.com/somggori/status/2126164113390772328",
+    "original": "https://pbs.twimg.com/media/HYB03_pbkAAAOFT.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C25",
+    "title": "솜꼬리 신상품 · 데스크패드·아크릴 블럭·머그컵 등",
+    "kind": "판매",
+    "condition": "공식 현장 판매 목록 · 상품별 가격은 이미지 참고",
+    "src": "assets/gallery/new-c25-49173161-0.webp",
+    "source": "https://x.com/somggori/status/2125801724749173161",
+    "original": "https://pbs.twimg.com/media/HYBV3WdaUAAu6BG.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C25",
+    "title": "솜꼬리 신상품 · 핫피·타로카드·접시 등",
+    "kind": "판매",
+    "condition": "공식 현장 판매 목록 · 상품별 가격은 이미지 참고",
+    "src": "assets/gallery/new-c25-49173161-1.webp",
+    "source": "https://x.com/somggori/status/2125801724749173161",
+    "original": "https://pbs.twimg.com/media/HYBV3vzbUAA_ndQ.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C25",
+    "title": "솜꼬리 기존 상품 · 인형·쿠션·방석 등",
+    "kind": "판매",
+    "condition": "공식 현장 판매 목록 · 상품별 가격은 이미지 참고",
+    "src": "assets/gallery/new-c25-49173161-2.webp",
+    "source": "https://x.com/somggori/status/2125801724749173161",
+    "original": "https://pbs.twimg.com/media/HYBV4LEbcAA7_mC.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "C25",
+    "title": "DORO의 몽글몽글 가습기",
+    "kind": "판매",
+    "condition": "C25와 A17에서 첫 판매",
+    "src": "assets/gallery/new-c25-13331372-0.webp",
+    "source": "https://x.com/GNFTOYZ/status/2126497011713331372",
+    "original": "https://pbs.twimg.com/media/HYLVvlSbMAAdDRP.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "C25",
+    "title": "레비아탄 목베개",
+    "kind": "판매",
+    "condition": "GNFTOYZ·솜꼬리 부스 첫 판매",
+    "src": "assets/gallery/new-c25-55998337-0.webp",
+    "source": "https://x.com/GNFTOYZ/status/2126135394655998337",
+    "original": "https://pbs.twimg.com/media/HYGMpc1bEAAXKeW.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "C25",
+    "title": "니케 랜덤 렌티큘러 뱃지",
+    "kind": "판매",
+    "condition": "6종 중 랜덤 · 현장 선행 판매",
+    "src": "assets/gallery/new-c25-55478424-0.webp",
+    "source": "https://x.com/GNFTOYZ/status/2126203072955478424",
+    "original": "https://pbs.twimg.com/media/HYHKXkua8AAFEEH.jpg?name=orig",
+    "days": null
+  },
+  {
+    "booth": "C25",
+    "title": "니케 PVC 젤리 랜덤 키링",
+    "kind": "판매",
+    "condition": "GNFTOYZ·솜꼬리 부스 첫 판매",
+    "src": "assets/gallery/new-c25-40580524-0.webp",
+    "source": "https://x.com/GNFTOYZ/status/2127225124340580524",
+    "original": "https://pbs.twimg.com/media/HYVoqkBacAEnbqO.jpg?name=orig",
+    "days": null
   },
   {
     "booth": "D02",
@@ -406,7 +2379,8 @@
     "condition": "뱅드림 클리어파일 6,500원, 파우치 26,000원. 키다니 사장 인형 키링 27,000원.",
     "src": "assets/gallery/d02-expo-shop.webp",
     "source": "https://bushiroad.com/2026bushiroadexpo_korea_booth_kr",
-    "original": "https://s3-ap-northeast-1.amazonaws.com/bushiroad-com/414a1d71-61c7-4bfc-be9c-d24949e11803.jpg"
+    "original": "https://s3-ap-northeast-1.amazonaws.com/bushiroad-com/414a1d71-61c7-4bfc-be9c-d24949e11803.jpg",
+    "days": null
   },
   {
     "booth": "D02",
@@ -415,7 +2389,8 @@
     "condition": "티켓형 카드 1팩 6,500원. 아워 노트 아크릴 스탠드 21,000원, 아크릴 패널 32,500원.",
     "src": "assets/gallery/d02-bangdream-goods.webp",
     "source": "https://bushiroad.com/2026bushiroadexpo_korea_booth_kr",
-    "original": "https://s3-ap-northeast-1.amazonaws.com/bushiroad-com/2f562f1e-f2f7-4e14-8719-b7fecfb033ba.jpg"
+    "original": "https://s3-ap-northeast-1.amazonaws.com/bushiroad-com/2f562f1e-f2f7-4e14-8719-b7fecfb033ba.jpg",
+    "days": null
   },
   {
     "booth": "D02",
@@ -424,7 +2399,8 @@
     "condition": "부스에서 상품을 결제하면 1회 결제당 1개 증정.",
     "src": "assets/gallery/d02-shopper.webp",
     "source": "https://bushiroad.com/2026bushiroadexpo_korea_booth_kr",
-    "original": "https://s3-ap-northeast-1.amazonaws.com/bushiroad-com/8bf652b2-4ecb-47cf-a8ad-58317d8332f4.jpg"
+    "original": "https://s3-ap-northeast-1.amazonaws.com/bushiroad-com/8bf652b2-4ecb-47cf-a8ad-58317d8332f4.jpg",
+    "days": null
   },
   {
     "booth": "D02",
@@ -433,7 +2409,8 @@
     "condition": "한 번에 40,000원 이상 구매 시 랜덤 증정. 1회 결제당 최대 2개.",
     "src": "assets/gallery/d02-acrylic-coasters.webp",
     "source": "https://bushiroad.com/2026bushiroadexpo_korea_booth_kr",
-    "original": "https://s3-ap-northeast-1.amazonaws.com/bushiroad-com/b8f8c971-6a53-461b-96f1-9d08b49ee74e.jpg"
+    "original": "https://s3-ap-northeast-1.amazonaws.com/bushiroad-com/b8f8c971-6a53-461b-96f1-9d08b49ee74e.jpg",
+    "days": null
   },
   {
     "booth": "D02",
@@ -442,7 +2419,11 @@
     "condition": "부스 사진을 찍어 SNS에 게시하면 랜덤 1개. 당일 준비 수량 소진 시 종료.",
     "src": "assets/gallery/d02-sns-keyrings.webp",
     "source": "https://bushiroad.com/2026bushiroadexpo_korea_booth_kr",
-    "original": "https://s3-ap-northeast-1.amazonaws.com/bushiroad-com/da19490a-7eaa-4f30-b394-af7ed737f59e.jpg"
+    "original": "https://s3-ap-northeast-1.amazonaws.com/bushiroad-com/da19490a-7eaa-4f30-b394-af7ed737f59e.jpg",
+    "days": [
+      4,
+      6
+    ]
   },
   {
     "booth": "D02",
@@ -451,7 +2432,11 @@
     "condition": "현장 설문에 참여하면 1개. 당일 준비 수량 소진 시 종료.",
     "src": "assets/gallery/d02-survey-frame.webp",
     "source": "https://bushiroad.com/2026bushiroadexpo_korea_booth_kr",
-    "original": "https://s3-ap-northeast-1.amazonaws.com/bushiroad-com/4173fdc2-52b8-459e-acb2-95b284db4e1d.png"
+    "original": "https://s3-ap-northeast-1.amazonaws.com/bushiroad-com/4173fdc2-52b8-459e-acb2-95b284db4e1d.png",
+    "days": [
+      4,
+      6
+    ]
   },
   {
     "booth": "D02",
@@ -460,6 +2445,670 @@
     "condition": "바이스 슈발츠 온라인 현장 시연 또는 Steam 찜 목록 등록 화면 제시 시 증정. 둘 다 참여하면 1인 최대 2장, 소진 시 종료.",
     "src": "assets/gallery/d02-ticket-cards.webp",
     "source": "https://bushiroad.com/2026bushiroadexpo_korea_booth_kr",
-    "original": "https://s3-ap-northeast-1.amazonaws.com/bushiroad-com/b58787fc-cf5a-45ad-9c10-49dc4a193765.jpg"
+    "original": "https://s3-ap-northeast-1.amazonaws.com/bushiroad-com/b58787fc-cf5a-45ad-9c10-49dc4a193765.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D04",
+    "title": "논코드 친필 사인 색지",
+    "kind": "참여 보상",
+    "condition": "희망스피커 굿즈존에서 현장 캠페인 기부 내역 확인 후 제공 · 한정 수량 · 사전 기부 제외",
+    "src": "assets/gallery/new-d04-noncode.webp",
+    "source": "https://x.com/HEEMANG_SPEAKER/status/2124842912135643190",
+    "original": "https://pbs.twimg.com/media/HXz1XcjakAAMV47.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ],
+    "sources": [
+      "https://x.com/HEEMANG_SPEAKER/status/2124771449458360751"
+    ]
+  },
+  {
+    "booth": "D04",
+    "title": "달림 사인 포토카드 2종 세트",
+    "kind": "참여 보상",
+    "condition": "희망스피커 굿즈존에서 현장 캠페인 기부 내역 확인 후 제공 · 한정 수량 · 사전 기부 제외",
+    "src": "assets/gallery/new-d04-dalrim.webp",
+    "source": "https://x.com/HEEMANG_SPEAKER/status/2124833073653232041",
+    "original": "https://pbs.twimg.com/media/HXzsaxpbsAAiWPt.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ],
+    "sources": [
+      "https://x.com/HEEMANG_SPEAKER/status/2124771449458360751"
+    ]
+  },
+  {
+    "booth": "D04",
+    "title": "김가령 캐릭터 스티커 3종 세트",
+    "kind": "참여 보상",
+    "condition": "희망스피커 굿즈존에서 현장 캠페인 기부 내역 확인 후 제공 · 한정 수량 · 사전 기부 제외",
+    "src": "assets/gallery/new-d04-garyeong.webp",
+    "source": "https://x.com/HEEMANG_SPEAKER/status/2124824012169888224",
+    "original": "https://pbs.twimg.com/media/HXzkLQHbgAEuBji.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ],
+    "sources": [
+      "https://x.com/HEEMANG_SPEAKER/status/2124771449458360751"
+    ]
+  },
+  {
+    "booth": "D04",
+    "title": "정의진 손글씨 맨투맨",
+    "kind": "참여 보상",
+    "condition": "희망스피커 굿즈존에서 현장 캠페인 기부 내역 확인 후 제공 · 한정 수량 · 사전 기부 제외",
+    "src": "assets/gallery/new-d04-sweatshirt.webp",
+    "source": "https://x.com/HEEMANG_SPEAKER/status/2124811620660728002",
+    "original": "https://pbs.twimg.com/media/HXzY6B0akAAS5jj.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ],
+    "sources": [
+      "https://x.com/HEEMANG_SPEAKER/status/2124771449458360751"
+    ]
+  },
+  {
+    "booth": "D04",
+    "title": "이슬영웅 핫피",
+    "kind": "참여 보상",
+    "condition": "희망스피커 굿즈존에서 현장 캠페인 기부 내역 확인 후 제공 · 한정 수량 · 사전 기부 제외",
+    "src": "assets/gallery/new-d04-iseul.webp",
+    "source": "https://x.com/HEEMANG_SPEAKER/status/2124794304854114799",
+    "original": "https://pbs.twimg.com/media/HXzJKJnaIAAMhTg.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ],
+    "sources": [
+      "https://x.com/HEEMANG_SPEAKER/status/2124771449458360751"
+    ]
+  },
+  {
+    "booth": "D04",
+    "title": "샘웨 핫피·그립톡",
+    "kind": "참여 보상",
+    "condition": "희망스피커 굿즈존에서 현장 캠페인 기부 내역 확인 후 제공 · 한정 수량 · 사전 기부 제외",
+    "src": "assets/gallery/new-d04-samway.webp",
+    "source": "https://x.com/HEEMANG_SPEAKER/status/2124788790246146085",
+    "original": "https://pbs.twimg.com/media/HXzEJJRasAErTZe.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ],
+    "sources": [
+      "https://x.com/HEEMANG_SPEAKER/status/2124771449458360751"
+    ]
+  },
+  {
+    "booth": "D08",
+    "title": "물에 반응하는 엽서·스티커팩",
+    "kind": "참여 보상",
+    "condition": "부스 방문객에게 엽서 랜덤 1종과 스티커 5종 세트 증정",
+    "src": "assets/gallery/new-d08-visitor.webp",
+    "source": "https://x.com/babechat_kr/status/2127417381911974269",
+    "original": "https://pbs.twimg.com/media/HYX9k4obEAACMgO.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ],
+    "sources": [
+      "https://x.com/babechat_kr/status/2127304602571956511"
+    ]
+  },
+  {
+    "booth": "D08",
+    "title": "베이비즈 아크릴·포토카드 굿즈",
+    "kind": "판매",
+    "condition": "아크릴 스탠드·블록·디오라마·모바일참 등 · 일별 한정 수량 · 일부 성인 인증",
+    "src": "assets/gallery/new-d08-sale.webp",
+    "source": "https://x.com/babechat_kr/status/2127417381911974269",
+    "original": "https://pbs.twimg.com/media/HYX9zF1bQAAndJi.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ],
+    "sources": [
+      "https://x.com/babechat_kr/status/2127304602571956511"
+    ]
+  },
+  {
+    "booth": "D09",
+    "title": "투명 프레임 포토카드",
+    "kind": "참여 보상",
+    "condition": "부스 사진에 #SOOP #AGF2026 #SOOPAGF를 붙여 SNS 인증하거나 로그인 화면을 인증 · 각각 1인 1회 랜덤 1매",
+    "src": "assets/gallery/new-d09-frame.webp",
+    "source": "https://x.com/soopagf/status/2127689160248975436",
+    "original": "https://pbs.twimg.com/media/HYbiHIca0AAflsh.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D09",
+    "title": "신규 회원 랜덤 굿즈 추첨",
+    "kind": "참여 보상",
+    "condition": "12월 4~6일 신규 가입 후 인포메이션에서 방송국 개설일 인증 · 1인 1회 · 일부 경품 배송",
+    "src": "assets/gallery/new-d09-new.webp",
+    "source": "https://x.com/soopagf/status/2127689160248975436",
+    "original": "https://pbs.twimg.com/media/HYbiHIcbUAAP6OZ.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D09",
+    "title": "방문 기념 엽서",
+    "kind": "참여 보상",
+    "condition": "부스 인포메이션에서 방문객에게 증정 · 일별 재고 소진 시 종료",
+    "src": "assets/gallery/new-d09-postcard.webp",
+    "source": "https://x.com/soopagf/status/2127689160248975436",
+    "original": "https://pbs.twimg.com/media/HYbiHIcbUAAP6OZ.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D09",
+    "title": "SOOP 타포린백",
+    "kind": "구매 특전",
+    "condition": "부스 굿즈 구매 시 증정 · 일별 재고 소진 시 종료",
+    "src": "assets/gallery/new-d09-bag.webp",
+    "source": "https://x.com/soopagf/status/2127689160248975436",
+    "original": "https://pbs.twimg.com/media/HYbiHIcbUAAP6OZ.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D09",
+    "title": "이세계아이돌 참여 단체 굿즈",
+    "kind": "판매",
+    "condition": "담요·아크릴 블럭 각 29,000원, 틴케이스 9,900원 · 단체 굿즈 현장 판매",
+    "src": "assets/gallery/new-d09-group.webp",
+    "source": "https://x.com/soopagf/status/2127971485109432493",
+    "original": "https://pbs.twimg.com/media/HYgSPIzaUAASlox.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D11",
+    "title": "파트너즈 PVC 사원증",
+    "kind": "판매",
+    "condition": "8,000원 · 원하는 디자인 선택 구매",
+    "src": "assets/gallery/new-d11-idcard.webp",
+    "source": "https://x.com/creatorbus_/status/2122208044646097205",
+    "original": "https://pbs.twimg.com/media/HXORbjNawAArDtj.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D11",
+    "title": "크버상사 쇼핑백",
+    "kind": "참여 보상",
+    "condition": "파트너즈 X 계정 팔로우 현장 인증 · 1일 1개 · 일별 한정",
+    "src": "assets/gallery/new-d11-shopper.webp",
+    "source": "https://x.com/creatorbus_/status/2122208044646097205",
+    "original": "https://pbs.twimg.com/media/HXORbjNawAArDtj.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D11",
+    "title": "신규 데뷔생 QR 포토카드 3종 세트",
+    "kind": "참여 보상",
+    "condition": "부스 방문 시 헤도·키키모라·루벨린 세트 증정 · 1일 1세트 · 일별 소진 시 종료",
+    "src": "assets/gallery/new-d11-vlup-qr.webp",
+    "source": "https://cafe.naver.com/vlup/41494",
+    "original": "https://cafeptthumb-phinf.pstatic.net/MjAyNjExMTBfNjQg/MDAxNzk0MjgzMjQ4Mjk2.85-m9GqLN2wnTPStEZ1qAQTi7sIR_G1BvwH29MSkl08g.jbEotKyYqVuXj8y7NlftSL3k85kcqrkTf80xu5TVYvEg.PNG/15_AGF_%EC%9D%B4%EB%B2%A4%ED%8A%B8_-_%EB%AC%B4%EB%A3%8C_%EB%B0%B0%ED%8F%AC.png?type=w1600",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D11",
+    "title": "V-LUP 현장 한정 엽서",
+    "kind": "참여 보상",
+    "condition": "소속 멤버 5명의 치지직 채널 팔로우 인증 · 1일 1장 · 일별 소진 시 종료",
+    "src": "assets/gallery/new-d11-vlup-postcard.webp",
+    "source": "https://cafe.naver.com/vlup/41494",
+    "original": "https://cafeptthumb-phinf.pstatic.net/MjAyNjExMTBfMjQ0/MDAxNzk0MjgzMjI3MTIy.Om9NekkeJg58S_KLDugXd-pKEI-P_fzDYbTF9y5XOIIg.26PPMnRPmq5hUe6IwTrwUct-Qk1H_ZzMKcg828NlK9Mg.PNG/14_AGF_%EC%9D%B4%EB%B2%A4%ED%8A%B8_-_%ED%8C%94%EB%A1%9C%EC%9A%B0_%EC%9D%B8%EC%A6%9D.png?type=w1600",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D11",
+    "title": "V-LUP 멤버 랜덤 스티커",
+    "kind": "구매 특전",
+    "condition": "당일 단일 영수증 2만원당 1장 · 10만원 초과 추가분은 중복 가능 · 소진 시 종료",
+    "src": "assets/gallery/new-d11-vlup-stickers.webp",
+    "source": "https://cafe.naver.com/vlup/41494",
+    "original": "https://cafeptthumb-phinf.pstatic.net/MjAyNjExMTBfMjU4/MDAxNzk0MjgzMjE2NjU5.cXxg7_OPhoOWHtoSIw2PYEDpArTk7ljQom-PM1fA9ewg.t__0jOExN-0MXZ1I-LL86KL168Rv8xmOUcSIMKtQhHsg.PNG/13_AGF_%EC%9D%B4%EB%B2%A4%ED%8A%B8_-_%EA%B5%AC%EB%A7%A4_%ED%8A%B9%EC%A0%84.png?type=w1600",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D11",
+    "title": "V-LUP PVC 사원증",
+    "kind": "판매",
+    "condition": "8,000원 · V-LUP 5종 중 랜덤 1종",
+    "src": "assets/gallery/new-d11-vlup-idcard.webp",
+    "source": "https://cafe.naver.com/vlup/41494",
+    "original": "https://cafeptthumb-phinf.pstatic.net/MjAyNjExMDlfMjc0/MDAxNzk0MjI0NDc1NjY5.dWmMXr8rTKIWPge2ng-0sqprcHj_TRsh24oWW2r6KSIg.A2zbT0NiusHRkjZsjLiHt_VuyfRurtaZYwhPHE62q6Qg.PNG/9_AGF_MD_-_%EC%82%AC%EC%9B%90%EC%A6%9D.png?type=w1600",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D11",
+    "title": "V-LUP 키캡 키링",
+    "kind": "판매",
+    "condition": "16,000원 · 5종",
+    "src": "assets/gallery/new-d11-vlup-keycaps.webp",
+    "source": "https://cafe.naver.com/vlup/41494",
+    "original": "https://cafeptthumb-phinf.pstatic.net/MjAyNjExMDlfNTYg/MDAxNzk0MjI0NTUxNTA1.hhMyjFEDGgER20vIufkVgLGHy4_MlDZ61mAANpzzQTwg.Jai1F6WjYcIsuVrbx3KnatICcGdvQ7PheoE3HzAAQjog.PNG/10_AGF_MD_-_%ED%82%A4%EC%BA%A1_%ED%82%A4%EB%A7%81.png?type=w1600",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D11",
+    "title": "V-LUP 장패드",
+    "kind": "판매",
+    "condition": "35,000원",
+    "src": "assets/gallery/new-d11-vlup-mat.webp",
+    "source": "https://cafe.naver.com/vlup/41494",
+    "original": "https://cafeptthumb-phinf.pstatic.net/MjAyNjExMDlfNDQg/MDAxNzk0MjI0NDgyOTE2.EDe470u2yttWNqcLJJgnPpFXXLvbdDMhSnaOyvWzJrAg.YhYT7r0BIZXpE_deVNb50ESFQ3crmwsdXhrLy2v5vgIg.PNG/11_AGF_MD_-_%EC%9E%A5%ED%8C%A8%EB%93%9C.png?type=w1600",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D11",
+    "title": "V-LUP 티셔츠",
+    "kind": "판매",
+    "condition": "39,000원",
+    "src": "assets/gallery/new-d11-vlup-shirt.webp",
+    "source": "https://cafe.naver.com/vlup/41494",
+    "original": "https://cafeptthumb-phinf.pstatic.net/MjAyNjExMDlfNzgg/MDAxNzk0MjI0NDg0OTY5.3n3R96r_6ObQ3u3BzIOyXnr9hGHztV51Ou1SCbZdrXIg.VEyGBJ4rhrUvaLynHsUo0-YFF21P3ntKYil7XRYl_KIg.PNG/12_AGF_MD_-_%ED%8B%B0%EC%85%94%EC%B8%A0.png?type=w1600",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D16",
+    "title": "겨울 상점 MD 뽑기",
+    "kind": "참여 보상",
+    "condition": "하노코·코롯의 치지직·유튜브 총 4개 채널 팔로우 인증 · 토큰 4개로 1인 1회",
+    "src": "assets/gallery/new-d16-gacha.webp",
+    "source": "https://x.com/studio_segno/status/2124071529273299348",
+    "original": "https://pbs.twimg.com/media/HXo1TzzaAAAYjXt.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D16",
+    "title": "세라픽 첫 정규 앨범 《네가있어!》",
+    "kind": "판매",
+    "condition": "겨울 상점 선공개 · 사전 구매자 한정 특전 포함",
+    "src": "assets/gallery/new-d16-album.webp",
+    "source": "https://x.com/studio_segno/status/2124071529273299348",
+    "original": "https://pbs.twimg.com/media/HXo1WHvbYAADvhQ.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D16",
+    "title": "세라픽 겨울 상점 굿즈",
+    "kind": "판매",
+    "condition": "상시·한정 굿즈 · 아크릴 스탠드, 스티커, 배지, 티셔츠 등",
+    "src": "assets/gallery/new-d16-goods.webp",
+    "source": "https://x.com/studio_segno/status/2124071529273299348",
+    "original": "https://pbs.twimg.com/media/HXo3j84bwAAfpAU.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D17",
+    "title": "웨딩·바니걸·메이드 아크릴 스탠드",
+    "kind": "판매",
+    "condition": "그린기린 행사 굿즈 · 온라인 사전 결제분은 12월 4~6일 부스에서 수령",
+    "src": "assets/gallery/new-d17-stands.webp",
+    "source": "https://x.com/greenkirin_co/status/2117424969261224073",
+    "original": "https://pbs.twimg.com/media/HWKax6tbEAARBvp.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D17",
+    "title": "캐릭터 아크릴·인형 키링",
+    "kind": "판매",
+    "condition": "그린기린 행사 굿즈 · 온라인 사전 결제분은 12월 4~6일 부스에서 수령",
+    "src": "assets/gallery/new-d17-keyrings.webp",
+    "source": "https://x.com/greenkirin_co/status/2117424969261224073",
+    "original": "https://pbs.twimg.com/media/HWKax6tbEAARBvp.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D17",
+    "title": "홀로그램 티켓·카드 스티커",
+    "kind": "판매",
+    "condition": "그린기린 행사 굿즈 · 온라인 사전 결제분은 12월 4~6일 부스에서 수령",
+    "src": "assets/gallery/new-d17-paper.webp",
+    "source": "https://x.com/greenkirin_co/status/2117424969261224073",
+    "original": "https://pbs.twimg.com/media/HWKax6tbEAARBvp.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D19",
+    "title": "AGF 기념 포토카드",
+    "kind": "참여 보상",
+    "condition": "D19에서 VO6 체험회 플레이 · 행사 기간 1인 1회",
+    "src": "assets/gallery/new-d19-play.webp",
+    "source": "https://x.com/vo6tcg/status/2126968565760934335",
+    "original": "https://pbs.twimg.com/media/HYSB4gUaYAA4xC5.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D19",
+    "title": "종이 플레이매트",
+    "kind": "참여 보상",
+    "condition": "VO6 플레이 후 설문 작성",
+    "src": "assets/gallery/new-d19-survey.webp",
+    "source": "https://x.com/vo6tcg/status/2126968565760934335",
+    "original": "https://pbs.twimg.com/media/HYSB4gUaYAA4xC5.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D19",
+    "title": "참여 버튜버 포토카드",
+    "kind": "참여 보상",
+    "condition": "플레이 인증을 #VO6 #VO6TCG #AGF2026 태그로 올리고 스태프에게 제시 · 랜덤 지급",
+    "src": "assets/gallery/new-d19-sns.webp",
+    "source": "https://x.com/vo6tcg/status/2126968565760934335",
+    "original": "https://pbs.twimg.com/media/HYSB4gUaYAA4xC5.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D19",
+    "title": "블루스테이지 퀴즈 경품",
+    "kind": "참여 보상",
+    "condition": "12월 4일 11:45~12:30 블루스테이지 퀴즈 · 플레이매트·아크릴 코롯토",
+    "src": "assets/gallery/new-d19-stage.webp",
+    "source": "https://x.com/vo6tcg/status/2126968565760934335",
+    "original": "https://pbs.twimg.com/media/HYSB4gUaYAA4xC5.jpg?name=orig",
+    "days": [
+      4
+    ]
+  },
+  {
+    "booth": "D19",
+    "title": "AGF 한정 플레이매트 4종",
+    "kind": "판매",
+    "condition": "큐랑·니야·이와 에고·만디 각 30,000원 · 1인 디자인별 1장씩 최대 4장",
+    "src": "assets/gallery/new-d19-playmats.webp",
+    "source": "https://x.com/vo6tcg/status/2123722027437826455",
+    "original": "https://pbs.twimg.com/media/HXj5JdNWEAAejpd.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D20",
+    "title": "코스어 보딩 패스",
+    "kind": "참여 보상",
+    "condition": "미스틱뮤즈 공식 X 팔로우 · 매일 선착순 · 7종 중 랜덤 1종",
+    "src": "assets/gallery/new-d20-boarding.webp",
+    "source": "https://x.com/mymu_cos/status/2127730117413876062",
+    "original": "https://pbs.twimg.com/media/HYc0d7gaEAAwxPz.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D20",
+    "title": "스타세이비어 한정 핫팩",
+    "kind": "참여 보상",
+    "condition": "공식 X 팔로우 · 매일 선착순",
+    "src": "assets/gallery/new-d20-handwarmer.webp",
+    "source": "https://x.com/mymu_cos/status/2127730117413876062",
+    "original": "https://pbs.twimg.com/media/HYc0elCbAAAtsik.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D20",
+    "title": "미스틱뮤즈 한정 키링",
+    "kind": "참여 보상",
+    "condition": "공식 X 팔로우 · 매일 선착순 30명",
+    "src": "assets/gallery/new-d20-keyring.webp",
+    "source": "https://x.com/mymu_cos/status/2127730117413876062",
+    "original": "https://pbs.twimg.com/media/HYc0elCbAAAtsik.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D20",
+    "title": "미스틱뮤즈 핫피",
+    "kind": "참여 보상",
+    "condition": "공식 X 팔로우 후 디스코드 입장 및 이벤트 역할 획득 · 12월 4~9일 응모 · 행사 후 3명 추첨",
+    "src": "assets/gallery/new-d20-happi.webp",
+    "source": "https://x.com/mymu_cos/status/2127730117413876062",
+    "original": "https://pbs.twimg.com/media/HYc2Sq9aoAA_N4G.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D21",
+    "title": "로로 캐릭터 카드 슬리브",
+    "kind": "판매",
+    "condition": "민화 × 일러스트레이터 한정 슬리브 · D21 현장 첫 판매",
+    "src": "assets/gallery/new-d21-roro.webp",
+    "source": "https://x.com/minhwa_sleeve/status/2121849329896083813",
+    "original": "https://minhwa.design/assets/products/roro.webp?v=79cbff09",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D21",
+    "title": "월향 캐릭터 카드 슬리브",
+    "kind": "판매",
+    "condition": "민화 × 일러스트레이터 한정 슬리브 · D21 현장 첫 판매",
+    "src": "assets/gallery/new-d21-wolhyang.webp",
+    "source": "https://x.com/minhwa_sleeve/status/2126904754156806223",
+    "original": "https://minhwa.design/assets/products/wolhyang.webp?v=541c3f43",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "D21",
+    "title": "여루 캐릭터 카드 슬리브",
+    "kind": "판매",
+    "condition": "민화 × 일러스트레이터 한정 슬리브 · D21 현장 첫 판매",
+    "src": "assets/gallery/new-d21-yeoru.webp",
+    "source": "https://x.com/minhwa_sleeve/status/2124045577185006049",
+    "original": "https://minhwa.design/assets/products/yeoru.webp?v=62ab3c52",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "E02",
+    "title": "카제나 포토카드",
+    "kind": "구매 특전",
+    "condition": "나이트메어 카니발 드링크 7,000원 주문 시 랜덤 1종(총 7종)",
+    "src": "assets/gallery/new-e02-czn-drink.webp",
+    "source": "https://x.com/ANIPLUS_SHOP/status/2123702890392891448",
+    "original": "https://pbs.twimg.com/media/HXiUySsbgAAh6Uy.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "E02",
+    "title": "카제나 스티커",
+    "kind": "구매 특전",
+    "condition": "하이데마리의 악몽제 버거 15,000원 주문 시 랜덤 1종(총 7종)",
+    "src": "assets/gallery/new-e02-czn-food.webp",
+    "source": "https://x.com/ANIPLUS_SHOP/status/2123702890392891448",
+    "original": "https://pbs.twimg.com/media/HXiUySsbgAAh6Uy.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "E02",
+    "title": "리본 히어로 티켓",
+    "kind": "구매 특전",
+    "condition": "다시 태어난 블루 에이드 7,000원 주문 시 랜덤 1종(총 4종)",
+    "src": "assets/gallery/new-e02-ribbon-drink.webp",
+    "source": "https://x.com/ANIPLUS_SHOP/status/2123692824394944581",
+    "original": "https://pbs.twimg.com/media/HXiLLyNa8AEtZAG.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "E02",
+    "title": "리본 히어로 포스터",
+    "kind": "구매 특전",
+    "condition": "파인의 샌드위치 15,000원 주문 시 키비주얼 포스터 1종",
+    "src": "assets/gallery/new-e02-ribbon-food.webp",
+    "source": "https://x.com/ANIPLUS_SHOP/status/2123692824394944581",
+    "original": "https://pbs.twimg.com/media/HXiLLyNa8AEtZAG.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "E02",
+    "title": "마도카☆마기카 티켓",
+    "kind": "구매 특전",
+    "condition": "발푸르기스의 밤 스파클링 에이드 7,000원 주문 시 랜덤 1종(총 6종)",
+    "src": "assets/gallery/new-e02-madoka-drink.webp",
+    "source": "https://x.com/ANIPLUS_SHOP/status/2123687802256646443",
+    "original": "https://pbs.twimg.com/media/HXegWUzbcAA8HtM.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "E02",
+    "title": "마도카☆마기카 홀로그램 A4 포스터",
+    "kind": "구매 특전",
+    "condition": "큐베의 화이트트러플 프라이와 팝콘치킨 15,000원 주문 시 포스터 1종",
+    "src": "assets/gallery/new-e02-madoka-food.webp",
+    "source": "https://x.com/ANIPLUS_SHOP/status/2123687802256646443",
+    "original": "https://pbs.twimg.com/media/HXegWUzbcAA8HtM.jpg?name=orig",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "R01",
+    "title": "갤럭시 Z 폴드8·갤럭시 스토어 기프트카드",
+    "kind": "참여 보상",
+    "condition": "갤럭시 스토어 리프레시존 연계 프로모션 참여 경품 · 이벤트별 조건 적용",
+    "src": "assets/gallery/new-r01-galaxy.webp",
+    "source": "https://community.samsung.com/kr/conversations/galaxy-store/agf-2026/6b07bcc34bc9bc1753a2585a",
+    "original": "https://gmp.samsungapps.com/resources/20261110063958/Activated/html/Main/gmp_changed_file/gmp-ed69fc30-d3f7-4ea6-ba0b-db79cf8512a0/Main.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "R02",
+    "title": "갤럭시 Z 폴드8·갤럭시 스토어 기프트카드",
+    "kind": "참여 보상",
+    "condition": "갤럭시 스토어 리프레시존 연계 프로모션 참여 경품 · 이벤트별 조건 적용",
+    "src": "assets/gallery/new-r01-galaxy.webp",
+    "source": "https://community.samsung.com/kr/conversations/galaxy-store/agf-2026/6b07bcc34bc9bc1753a2585a",
+    "original": "https://gmp.samsungapps.com/resources/20261110063958/Activated/html/Main/gmp_changed_file/gmp-ed69fc30-d3f7-4ea6-ba0b-db79cf8512a0/Main.jpg",
+    "days": [
+      4,
+      6
+    ]
+  },
+  {
+    "booth": "R03",
+    "title": "갤럭시 Z 폴드8·갤럭시 스토어 기프트카드",
+    "kind": "참여 보상",
+    "condition": "갤럭시 스토어 리프레시존 연계 프로모션 참여 경품 · 이벤트별 조건 적용",
+    "src": "assets/gallery/new-r01-galaxy.webp",
+    "source": "https://community.samsung.com/kr/conversations/galaxy-store/agf-2026/6b07bcc34bc9bc1753a2585a",
+    "original": "https://gmp.samsungapps.com/resources/20261110063958/Activated/html/Main/gmp_changed_file/gmp-ed69fc30-d3f7-4ea6-ba0b-db79cf8512a0/Main.jpg",
+    "days": [
+      4,
+      6
+    ]
   }
 ]

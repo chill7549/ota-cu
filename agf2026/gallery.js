@@ -3,6 +3,16 @@ import {booths} from './booths.js';
 const boothNames = new Map(booths.map(b => [b.id, b.name]));
 const kinds = ['판매', '참여 보상', '구매 특전'];
 const order = { '참여 보상': 0, '구매 특전': 1, '판매': 2 };
+const gallerySelection = {booth: '', kind: '전체'};
+export function dayStatus(item, day) {
+  if (!item.days?.length) return 'unknown';
+  if (!item.days.includes(day)) return 'other';
+  return item.days.includes(4) && item.days.includes(6) ? 'both' : 'selected';
+}
+function dateLabel(item) {
+  if (!item.days?.length) return '요일 미확인';
+  return item.days.filter(d => [4,6].includes(d)).map(d => d===4?'12.04 금':'12.06 일').join(' · ');
+}
 let catalog;
 export function loadCatalog() {
   if (!catalog) catalog = fetch('./assets/gallery/catalog.json').then(r => {
@@ -43,10 +53,13 @@ function showPhoto(item, opener) {
   };
   const footer = element('div', 'photoFoot');
   footer.append(zoom, link('공식 안내 ↗', item.source, true));
+  const notices = [...new Set(item.sources || [])].filter(url => url !== item.source);
+  notices.forEach((url,index) => footer.append(link(
+    notices.length > 1 ? '추가 공지 ' + (index+1) + ' ↗' : '추가 공지 ↗', url, true)));
   const originals = item.originals?.length ? item.originals : [item.original];
   originals.forEach((url,index) => footer.append(link(
     originals.length > 1 ? '원본 ' + (index+1) + ' ↗' : '원본 이미지 ↗', url, true)));
-  dialog.append(bar, viewer, element('p', 'photoCondition', item.condition), footer);
+  dialog.append(bar, viewer, element('b', 'photoDay', dateLabel(item)), element('p', 'photoCondition', item.condition), footer);
   document.body.append(dialog);
   dialog.addEventListener('close', () => { dialog.remove(); opener.focus(); }, {once: true});
   dialog.showModal();
@@ -64,13 +77,53 @@ function card(item, showBooth) {
   const figure = element('figure', 'photoCard');
   figure.append(photoButton(item));
   const caption = element('figcaption');
-  caption.append(element('span','photoKind',item.kind), element('h3','',item.title),
+  caption.append(element('span','photoKind',item.kind), element('span','photoDay',dateLabel(item)), element('h3','',item.title),
     element('p','photoCondition',item.condition));
   const links = element('div', 'photoLinks');
-  if (showBooth) links.append(link(item.booth + ' · ' + boothNames.get(item.booth), '#booth/' + item.booth));
+  if (showBooth) {
+    for (const id of item.locations || [item.booth]) {
+      links.append(link(id + ' · ' + boothNames.get(id), '#booth/' + id));
+    }
+  }
   links.append(link('공식 안내 ↗', item.source, true));
   caption.append(links); figure.append(caption);
   return figure;
+}
+
+function displayPhotos(host, list, day, showBooth) {
+  host.replaceChildren();
+  const groups = [
+    ['selected', day === 4 ? '금요일 보상·상품' : '일요일 보상·상품'],
+    ['both','금·일 공통'],
+    ['unknown','요일 미확인']
+  ];
+  for (const [status, title] of groups) {
+    const matching = list.filter(item => dayStatus(item, day) === status);
+    if (!matching.length) continue;
+    const section = element('section', 'photoGroup');
+    section.append(element('h3','photoGroupTitle', title));
+    if (status==='unknown') section.append(element('p','minor','공식 자료에서 이날 받을 수 있는지 확인되지 않았어요.'));
+    const grid = element('div','photoGrid');
+    const limit = showBooth ? matching.length : 2;
+    grid.append(...matching.slice(0,limit).map(i => card(i,showBooth)));
+    section.append(grid);
+    if (matching.length > limit) {
+      const details = element('details','help');
+      const more = element('div','photoGrid');
+      details.append(element('summary','','사진 ' + (matching.length-limit) + '장 더 보기'),more);
+      details.ontoggle = () => {
+        if (details.open && !more.children.length) more.append(...matching.slice(limit).map(i => card(i,showBooth)));
+      };
+      section.append(details);
+    }
+    host.append(section);
+  }
+  if (!host.children.length) {
+    const otherDay = day === 4 ? '일요일' : '금요일';
+    host.append(element('p','empty', list.length
+      ? '이 조건의 사진은 '+otherDay+'에 있어요. 위에서 방문 날짜를 바꿔 확인하세요.'
+      : '선택한 조건에 해당하는 이미지가 없어요.'));
+  }
 }
 
 class OfficialGallery extends HTMLElement {
@@ -79,24 +132,16 @@ class OfficialGallery extends HTMLElement {
       const items = await loadCatalog();
       if (!this.isConnected) return;
       const booth = this.getAttribute('booth');
+      const day = Number(this.getAttribute('day')) === 6 ? 6 : 4;
       const entries = booth ? items.filter(i => i.booth === booth) : items;
       if (!entries.length) { this.hidden = true; return; }
-      if (this.hasAttribute('preview')) { this.preview(entries); return; }
-      const grid = element('div', 'photoGrid');
+      if (this.hasAttribute('preview')) { this.preview(entries,day); return; }
+      const grid = element('div');
       if (booth) {
         const section = element('section', 'section');
         section.append(element('h2','','공식 굿즈·참여 보상 이미지'), grid);
         this.replaceChildren(section);
-        grid.append(...entries.slice(0, 2).map(i => card(i, false)));
-        if (entries.length > 2) {
-          const details = element('details', 'help');
-          const more = element('div', 'photoGrid');
-          details.append(element('summary', '', '공식 이미지 ' + (entries.length-2) + '장 더 보기'), more);
-          details.ontoggle = () => {
-            if (details.open && !more.children.length) more.append(...entries.slice(2).map(i => card(i,false)));
-          };
-          section.append(details);
-        }
+        displayPhotos(grid,entries,day,false);
         return;
       }
       const filters = element('div', 'filters');
@@ -107,16 +152,26 @@ class OfficialGallery extends HTMLElement {
         picker.add(new Option(id + ' · ' + boothNames.get(id),id)));
       const count = element('p','minor photoCount');
       count.setAttribute('aria-live','polite');
-      let selected = '전체';
+      picker.value=gallerySelection.booth;
       function update() {
-        const filtered = entries.filter(i => (!picker.value || i.booth === picker.value) && (selected === '전체' || i.kind === selected));
-        filters.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.textContent === selected)));
-        count.textContent = filtered.length ? filtered.length + '개의 공식 이미지' : '이 조합으로 저장된 이미지가 없어요.';
-        grid.replaceChildren(...filtered.map(i => card(i, true)));
+        gallerySelection.booth=picker.value;
+        const matches = entries.filter(i => (!picker.value || i.booth === picker.value) && (gallerySelection.kind === '전체' || i.kind === gallerySelection.kind));
+        const unique = new Map();
+        for (const item of matches) {
+          const key = JSON.stringify([item.src,item.title,item.kind,item.condition,item.days,item.source]);
+          if (!unique.has(key)) unique.set(key,{...item,locations:[]});
+          unique.get(key).locations.push(item.booth);
+        }
+        const filtered = [...unique.values()];
+        filters.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.textContent === gallerySelection.kind)));
+        const available=filtered.filter(i=>i.days?.includes(day)).length;
+        const unknown=filtered.filter(i=>!i.days?.length).length;
+        count.textContent = '방문일 확인 '+available+'건 · 요일 미확인 '+unknown+'건';
+        displayPhotos(grid,filtered,day,true);
       }
       ['전체', ...kinds].forEach(kind => {
         const b = element('button','pill',kind);
-        b.onclick = () => { selected = kind; update(); };
+        b.onclick = () => { gallerySelection.kind = kind; update(); };
         filters.append(b);
       });
       picker.onchange = update;
@@ -129,20 +184,21 @@ class OfficialGallery extends HTMLElement {
       this.replaceChildren(retry);
     }
   }
-  preview(entries) {
+  preview(entries,day) {
     const section = element('section','section');
     const header = element('div','heading');
     header.append(element('h2','','굿즈·참여 보상'),link('모두 보기','#gallery'));
     const rail = element('div','photoRail');
     const distinct = new Set();
-    const featured = entries.slice().sort((a,b) => order[a.kind] - order[b.kind]).filter(i => {
+    const priority={selected:0,both:1,unknown:2};
+    const featured = entries.filter(i=>dayStatus(i,day)!=='other').sort((a,b) => priority[dayStatus(a,day)]-priority[dayStatus(b,day)] || order[a.kind] - order[b.kind]).filter(i => {
       if (distinct.has(i.booth)) return false;
       distinct.add(i.booth); return true;
     }).slice(0,3);
     featured.forEach(i => {
       const tile = link('', '#booth/'+i.booth);
       const img = element('img'); img.src=i.src; img.alt=i.title; img.loading='lazy';
-      tile.append(img, element('small','',i.booth + ' · ' + i.kind),element('strong','',i.title));
+      tile.append(img, element('small','',i.booth + ' · ' + i.kind),element('strong','',i.title),element('small','',dateLabel(i)));
       rail.append(tile);
     });
     section.append(header,rail);

@@ -17,7 +17,8 @@ export const program = {
       "구매 특전 · 현장 증정품은 준비 수량이 소진되면 종료",
     ],
     events: [
-      { text: "스텔라 소라 관람객 참여 이벤트 · 참여 선물은 부스에서 확인", days: [4, 6] },
+      { text: "대왕 주사위 체험 · 금요일 경품은 증명사진 디자인", days: [4] },
+      { text: "대왕 주사위 체험 · 일요일 경품은 티켓 디자인", days: [6] },
     ],
     sources: [{ label: "요스타 · 스텔라 소라 공식 공지", url: "https://game.naver.com/lounge/stellasora/board/detail/8490248" }],
   },
@@ -33,11 +34,13 @@ export const program = {
     sources: [{ label: "넷마블 · 9주년 부스 안내", url: "https://ch.netmarble.com/Games/GameNews/Detail?bbs_code=1005&post_seq=7146" }],
   },
   A08: {
-    goods: ["증정 · 홀로라이브 드림즈 방문객용 한정 특전"],
+    goods: ["증정 · 홀로라이브 드림즈 부스 한정 전단"],
     events: [
       { text: "부스 무대에서 홀로라이브 드림즈 미니게임 체험", days: [4, 6] },
+      { text: "금요일 홀로드리 무대 · 로보코 씨와 AZKi", days: [4] },
+      { text: "일요일 홀로드리 무대 · 오토노세 카나데와 토도로키 하지메", days: [6] },
     ],
-    sources: [{ label: "홀로라이브 프로덕션 · AGF 출전 안내", url: "https://hololive.hololivepro.com/en/news/20261102-01-241/" }],
+    sources: [{ label: "홀로라이브 프로덕션 · 부스 특전과 일자별 출연자", url: "https://hololive.hololivepro.com/news/20261127-01-425/" }],
   },
   A07: exhibitor([], ["발매 전 신작 국내 첫 시연"]),
   A09: exhibitor([], ["고양이와 스프 및 신작 ‘마법의 레시피’를 소개하는 고양이 테마 부스"]),
@@ -113,6 +116,15 @@ export const program = {
     sources: [{ label: "AMNIBUS · 애니플러스 부스 판매 공지", url: "https://prtimes.jp/main/html/rd/p/000009893.000016064.html" }],
   },
   B06: exhibitor([], ["무한성편 장면을 재현한 포토존에서 사진 촬영"]),
+  B03: {
+    goods: ["학산 도서·팬시·웹툰 굿즈·퍼즐은 영수증 1건의 금액에 따라 특전을 증정합니다. 게임 굿즈에는 별도 특전이 적용됩니다."],
+    events: [
+      { text: "학산 금액별 구매 특전 · 2만 원 이상부터 캔배지 랜덤 증정", days: [4] },
+      { text: "학산 금액별 구매 특전 · 2만 원 이상부터 캔배지와 PVC 카드를 섞어 랜덤 증정", days: [6] },
+      { text: "학산 1만 원 이상 구매 시 쇼핑백과 아크릴 키링 증정 · 선착순 소진 시 종료", days: [4, 6] },
+    ],
+    sources: [{ label: "학산문화사 · 윈터 페스타 금액별 특전", url: "https://x.com/haksan_comic/status/2123335174859718956" }],
+  },
   B09: {
     goods: ["애니플렉스 한정 기념품"],
     events: [
@@ -163,13 +175,25 @@ export const program = {
   },
   D03: exhibitor(["Play Points 다이아몬드 회원용 VIP 선물"], ["구글플레이 아지트 · Play Points 다이아몬드 회원 대상 라운지"]),
   D04: exhibitor([], ["희망스튜디오 기부 체험 · 게임 플레이존과 굿즈존 운영"]),
-  D05: exhibitor(
-    ["이벤트 특전 · 룰렛으로 세 팀 중 한 팀의 랜덤 기념품"],
-    ["3SKM·VOLTACTION·RhyZyGy 전시", "부스에서 3SKM·VOLTACTION 특별 영상 상영"],
-  ),
+  D05: {
+    goods: ["무료 룰렛 경품 · 3SKM 클리어파일 또는 3SKM·VOLTACTION·RhyZyGy 엽서 중 랜덤. 재고 소진 시 종료"],
+    events: [
+      {text:"부스 룰렛은 1인 하루 1회. 설문 응답 시 1회 더 도전할 수 있어요.", days:[4,6]},
+      {text:"3SKM·VOLTACTION·RhyZyGy 전시와 3SKM·VOLTACTION 특별 영상 상영", days:[4,6]},
+    ],
+    sources:[directory,{label:"ANYCOLOR · 니지산지 부스 특전",url:"https://www.anycolor.co.jp/news/vyrr62oge"}],
+  },
   D07: exhibitor([], ["Lenovo Legion 게이밍 기기와 게임 체험"]),
   D08: exhibitor(["AGF 한정 베이비챗 굿즈"], ["비비와 채팅 체험 · 럭키드로우"]),
-  D10: exhibitor(["마법소녀 콘셉트 MW:MEU 멤버 굿즈"], ["캐릭터 쿠지 뽑기"]),
+  D10: {
+    goods:["마법소녀 콘셉트 MW:MEU 멤버 굿즈"],
+    events:[
+      {text:"캐릭터 쿠지 뽑기",days:[4,6]},
+      {text:"공식 SNS 구독 인증 시 생수와 사탕 증정",days:[4,6]},
+      {text:"MW:MEU 능력 시험에 도전하면 경품 증정. 품목·수량은 미공개",days:[6]},
+    ],
+    sources:[directory,{label:"MW:MEU · AGF 현장 이벤트",url:"https://x.com/mwmeu_bereo/status/2119701527686242689"}],
+  },
   D14: exhibitor([], ["휴대폰으로 굿즈를 스캔해 AR 콘텐츠와 게임 체험"]),
   D17: exhibitor(["그린기린 작품 공식 굿즈 판매"], ["참여형 퀴즈와 무료 코스프레 포토 타임"]),
   D19: exhibitor(["버튜버 TCG 한정 상품 판매"], ["카드·굿즈 전시와 초보자용 게임 체험"]),

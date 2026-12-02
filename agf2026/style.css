@@ -17,3 +17,4 @@ official-gallery{display:block}official-gallery[hidden]{display:none}
 .photoViewport img{width:100%;display:block;max-height:57vh;object-fit:contain}.photoViewport.zoomed img{width:max(100%,900px);max-height:none}
 .photoFoot a{color:#542cc8}.photoBar strong{flex:1}.photoDialog .secondary{background:#eae0ff}
 @media(max-width:490px){.photoGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.photoCard figcaption{padding:9px}.photoButton img{height:128px}.photoCard h3{font-size:15px}.photoCondition{font-size:13px}}
+.photoDay{display:inline-block;margin:3px 0 3px 5px;border-radius:4px;padding:2px 5px;color:#482691;background:#ede6f8;font-size:12px;font-weight:750}.photoGroup{margin:16px 0}.photoGroupTitle{font-size:17px}.photoGroup>p{margin:4px 0}.photoDialog>.photoDay{margin-left:0}

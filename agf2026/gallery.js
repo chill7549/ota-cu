@@ -134,6 +134,33 @@ class OfficialGallery extends HTMLElement {
       const booth = this.getAttribute('booth');
       const day = Number(this.getAttribute('day')) === 6 ? 6 : 4;
       const entries = booth ? items.filter(i => i.booth === booth) : items;
+      if (this.hasAttribute('field')) {
+        const today=entries.filter(i=>dayStatus(i,day)!=='other');
+        this.replaceChildren();
+        for (const [title,items] of [
+          ['참여 보상',today.filter(i=>i.kind==='참여 보상')],
+          ['굿즈·구매 특전',today.filter(i=>i.kind!=='참여 보상')]
+        ]) {
+          const section=element('section','fieldItems');
+          const heading=element('h3','',title);
+          if(items.length)heading.append(element('small','',String(items.length)));
+          section.append(heading);
+          if(items.length){
+            const rail=element('div','fieldRail');
+            for(const item of items){
+              const tile=element('figure');
+              const caption=element('figcaption');
+              caption.append(element('strong','',item.title),
+                element('small','',item.kind==='참여 보상'?dateLabel(item):item.kind+' · '+dateLabel(item)),
+                element('p','',item.condition));
+              tile.append(photoButton(item),caption);rail.append(tile);
+            }
+            section.append(rail);
+          }else section.append(element('p','fieldEmpty','이 방문일에 확인된 '+title+' 사진이 없어요.'));
+          this.append(section);
+        }
+        return;
+      }
       if (!entries.length) { this.hidden = true; return; }
       if (this.hasAttribute('preview')) { this.preview(entries,day); return; }
       const grid = element('div');

@@ -78,7 +78,16 @@ function boothPage(b){
  const d=info(b.id),events=activeEvents(b.id),isFav=visit().fav.includes(b.id);
  return '<a class="back" href="#map">‹ 부스 지도</a><div class="metaLine"><p class="eyebrow">킨텍스 제1전시장 / '+b.id+'</p><button class="tagBtn" data-fav="'+b.id+'" aria-pressed="'+isFav+'">'+(isFav?'♥ 찜 해제':'♡ 찜하기')+'</button></div><h1 class="articleTitle">'+esc(b.name)+'</h1>'+days()+'<div class="actions"><a class="primary" href="#route/'+b.id+'">'+icon('pin')+'이 부스로 길찾기</a></div><official-gallery day="'+day+'" booth="'+b.id+'"></official-gallery><section class="section"><h2>굿즈</h2>'+(d.goods.length?d.goods.map(s=>'<div class="infoRow">'+esc(s)+'</div>').join(''):'<p class="empty">'+(hasPhoto(b.id)?'판매·증정 조건은 위 공식 이미지에서 확인하세요.':'저장된 굿즈 안내가 없어요.')+'</p>')+'</section><section class="section"><div class="heading"><h2>현장 이벤트</h2><small>'+dayLabel()+'</small></div>'+(events.length?events.map(e=>'<div class="infoRow">'+esc(e.text)+'</div>').join(''):'<p class="empty">'+(hasPhoto(b.id,'참여 보상')?'참여 보상 조건은 위 공식 이미지에서 확인하세요.':'이날로 확인해 저장한 이벤트가 없어요.')+'</p>')+'</section><div class="sources links">'+d.sources.map(s=>external(s.url,esc(s.label))).join('')+external('https://www.agfkorea.com/event?idx=3','AGF 공식 배치도')+'</div><p class="note">12월 2일 확인 · 재고와 대기 상황은 현장에서 확인해 주세요.</p>';
 }
-function selectedCard(b){return '<div class="metaLine"><b class="code">'+b.id+'</b><strong>'+esc(b.name)+'</strong></div><div class="actions"><a class="secondary" href="#booth/'+b.id+'">상세 보기</a><a class="primary" href="#route/'+b.id+'">길찾기</a></div>'}
+function selectedCard(b){
+ const d=info(b.id),events=activeEvents(b.id);
+ const notes=(items)=>items.map(s=>'<li>'+esc(s)+'</li>').join('');
+ return '<header class="fieldHeader"><span class="fieldId">'+b.id+'</span><h2>'+esc(b.name)+'</h2><a class="fieldRoute" href="#route/'+b.id+'">'+icon('pin')+'길찾기</a></header>'+
+   '<p class="fieldIntro">'+esc(b.intro)+'</p>'+
+   '<official-gallery field booth="'+b.id+'" day="'+day+'"></official-gallery>'+
+   '<details class="fieldNotes" '+(!hasPhoto(b.id)&&(events.length||d.goods.length)?'open':'')+'><summary>현장 안내 · '+dayLabel()+'</summary>'+
+   (d.goods.length||events.length?'<ul>'+notes([...d.goods,...events.map(e=>e.text)])+'</ul>':'<p>이날의 추가 운영 안내는 아직 확인되지 않았어요.</p>')+'</details>'+
+   '<a class="fieldMore" href="#booth/'+b.id+'">부스 상세와 출처 보기 ›</a>';
+}
 const norm=s=>s.toLowerCase().replace(/[\s/:_-]/g,'');
 function results(){
  const matches=booths.filter(b=>norm([b.id,b.name,b.aliases].join(' ')).includes(norm(query))&&(filter==='전체'||filter==='굿즈'&&(info(b.id).goods.length||hasPhoto(b.id))||filter==='이벤트'&&(activeEvents(b.id).length||hasPhoto(b.id,'참여 보상'))||filter==='찜한 부스'&&visit().fav.includes(b.id)));
@@ -90,10 +99,10 @@ function results(){
  document.querySelector('#list').innerHTML=matches.length?matches.map(b=>row(b,b.aliases||'킨텍스 제1전시장')).join(''):'<p class="empty">조건에 맞는 부스가 없어요. 기업명이나 부스 번호를 바꿔 보세요.</p>';
 }
 function mapPage(){
- return '<h1>부스 지도</h1><p class="lede">12월 '+day+'일 '+dayLabel()+' · 킨텍스 제1전시장</p><label class="searchbox">'+icon('search')+'<input id="query" type="search" placeholder="기업명이나 부스 번호 검색" aria-label="기업명이나 부스 번호" value="'+esc(query)+'"></label><div class="filters">'+['전체','굿즈','이벤트','찜한 부스'].map(f=>'<button class="pill" data-filter="'+f+'" aria-pressed="'+(f===filter)+'">'+f+'</button>').join('')+'</div><div id="mapCanvas">'+mapPanel()+'</div><div class="panel mapCard" id="mapCard">'+selectedCard(byId.get(selectedId))+'</div><details class="help"><summary>공식 원본 지도와 참가사 명단</summary><div class="links">'+[['floor_1_1','전체 배치도'],['floor_2','부스 번호 지도'],['floor_3_1','참가사 명단 1'],['floor_4_1','참가사 명단 2'],['floor_5_1','참가사 명단 3']].map(([n,l])=>'<a href="assets/'+n+'.jpg" target="_blank">'+l+' ↗</a>').join('')+'</div><p>AGF 2026 조직위원회 제공 · 12월 2일 저장본</p></details><section class="section"><div class="heading"><h2 id="resultHeading">부스 목록</h2><span id="count"></span></div><div class="list" id="list"></div></section>';
+ return '<div class="fieldTop"><div><h1>부스 지도</h1><p>킨텍스 제1전시장 · 1–5홀</p></div>'+days()+'</div><label class="searchbox">'+icon('search')+'<input id="query" type="search" placeholder="기업명이나 부스 번호 검색" aria-label="기업명이나 부스 번호" value="'+esc(query)+'"></label><div class="filters">'+['전체','굿즈','이벤트','찜한 부스'].map(f=>'<button class="pill" data-filter="'+f+'" aria-pressed="'+(f===filter)+'">'+f+'</button>').join('')+'</div><div id="mapCanvas">'+mapPanel()+'</div><div class="mapCard" id="mapCard">'+selectedCard(byId.get(selectedId))+'</div><details class="help"><summary>공식 원본 지도와 참가사 명단</summary><div class="links">'+[['floor_1_1','전체 배치도'],['floor_2','부스 번호 지도'],['floor_3_1','참가사 명단 1'],['floor_4_1','참가사 명단 2'],['floor_5_1','참가사 명단 3']].map(([n,l])=>'<a href="assets/'+n+'.jpg" target="_blank">'+l+' ↗</a>').join('')+'</div><p>AGF 2026 조직위원회 제공 · 12월 2일 저장본</p></details><section class="section"><div class="heading"><h2 id="resultHeading">부스 목록</h2><span id="count"></span></div><div class="list" id="list"></div></section>';
 }
 function routePage(b){
- return '<a class="back" href="#booth/'+b.id+'">‹ 부스 상세</a><h1>부스 길찾기</h1><p class="eyebrow">12월 '+day+'일 '+dayLabel()+'</p><div class="panel"><div class="infoRow"><b>출발</b><span id="origin">'+(visit().start?'지도에서 찍은 위치':'지도에서 선택')+'</span></div><div class="infoRow"><b>도착</b><strong>'+b.id+' · '+esc(b.name)+'</strong></div></div><p class="routeInfo" id="routeText" role="status">지도를 확대하고 지금 서 있는 흰색 통로를 누르세요.</p><div id="mapCanvas">'+mapPanel()+'</div><p class="note">주최측 도면의 빈 통로를 따라 부스 가장자리까지 안내해요. 현장 대기줄과 임시 통제선은 현장 안내를 따라주세요.</p><div class="actions"><button class="secondary" id="resetStart">출발점 지우기</button><a class="secondary" href="#map">다른 부스 찾기</a></div>';
+ return '<a class="back" href="#booth/'+b.id+'">‹ 부스 상세</a><h1>부스 길찾기</h1><p class="eyebrow">12월 '+day+'일 '+dayLabel()+'</p><div class="panel"><div class="infoRow"><b>출발</b><span id="origin">'+(visit().start?'지도에서 찍은 위치':'지도에서 선택')+'</span></div><div class="infoRow"><b>도착</b><strong>'+b.id+' · '+esc(b.name)+'</strong></div></div><p class="routeInfo" id="routeText" role="status">지도를 확대하고 지금 서 있는 흰색 통로를 누르세요.</p><div id="mapCanvas">'+mapPanel(true)+'</div><p class="note">주최측 도면의 빈 통로를 따라 부스 가장자리까지 안내해요. 현장 대기줄과 임시 통제선은 현장 안내를 따라주세요.</p><div class="actions"><button class="secondary" id="resetStart">출발점 지우기</button><a class="secondary" href="#map">다른 부스 찾기</a></div>';
 }
 function render(){
  const [raw,id]=location.hash.slice(1).split('/');
@@ -116,7 +125,11 @@ function render(){
  document.title=(app.querySelector('h1')?.textContent||'나의 AGF')+' · 오타큐';
  if(page==='map'){
   results();
-  mountMap(document.querySelector('#mapCanvas'),{booth:byId.get(selectedId),notify,onBooth:b=>{selectedId=b.id;document.querySelector('#mapCard').innerHTML=selectedCard(b)}});
+  mountMap(document.querySelector('#mapCanvas'),{booth:byId.get(selectedId),notify,onBooth:b=>{selectedId=b.id;
+    const panel=document.querySelector('#mapCard');
+    panel.innerHTML=selectedCard(b);
+    const excess=panel.getBoundingClientRect().top-(window.innerHeight-320);
+    if(excess>0)window.scrollBy(0,excess);}});
   document.querySelector('#query').oninput=e=>{query=e.target.value;results()};
   document.querySelector('#query').onkeydown=e=>{if(e.key==='Enter'){e.target.blur();document.querySelector('#resultHeading').scrollIntoView()}};
  }
@@ -146,6 +159,6 @@ loadCatalog().then(items=>{
     if(!boothPhotos.has(item.booth))boothPhotos.set(item.booth,[]);
     boothPhotos.get(item.booth).push(item);
   }
-  if(page==='map')results();
+  if(page==='map'){results();document.querySelector('#mapCard').innerHTML=selectedCard(byId.get(selectedId));}
   if(page==='booth')render();
 }).catch(()=>{});

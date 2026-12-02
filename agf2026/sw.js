@@ -1,6 +1,6 @@
 const scope = self.registration.scope;
 const prefix = 'ota-cu:' + new URL(scope).pathname + ':';
-const current = prefix + 'agf-2026-12-02-trickcal-1';
+const current = prefix + 'agf-2026-12-02-booth-areas-1';
 const catalogUrl = new URL('assets/gallery/catalog.json',scope).href;
 const galleryRoot = new URL('assets/gallery/',scope).href;
 const paths = [

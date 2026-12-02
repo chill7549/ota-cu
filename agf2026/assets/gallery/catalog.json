@@ -1,0 +1,465 @@
+[
+  {
+    "booth": "A33",
+    "title": "키링 랜덤 1종",
+    "kind": "참여 보상",
+    "condition": "스탬프 4개 이상 · 누적 지급",
+    "src": "assets/gallery/a33-keyrings.webp",
+    "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-keyring1.webp",
+    "originals": [
+      "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-keyring1.webp",
+      "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-keyring2.webp",
+      "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-keyring3.webp"
+    ]
+  },
+  {
+    "booth": "A33",
+    "title": "렌티큘러 카드 랜덤 1종",
+    "kind": "참여 보상",
+    "condition": "스탬프 4개 이상 · 누적 지급",
+    "src": "assets/gallery/a33-lenticular.webp",
+    "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-lenticular.webp"
+  },
+  {
+    "booth": "A33",
+    "title": "스트링 백",
+    "kind": "참여 보상",
+    "condition": "스탬프 4개 이상 · 누적 지급",
+    "src": "assets/gallery/a33-stringbag.webp",
+    "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-stringbag.webp"
+  },
+  {
+    "booth": "A33",
+    "title": "인형 키링",
+    "kind": "참여 보상",
+    "condition": "스탬프 4개 이상 · 누적 지급",
+    "src": "assets/gallery/a33-doll-keyring.webp",
+    "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-keyring4.webp"
+  },
+  {
+    "booth": "A33",
+    "title": "특구청 명함 케이스",
+    "kind": "참여 보상",
+    "condition": "스탬프 5개 이상 · 누적 지급",
+    "src": "assets/gallery/a33-cardcase.webp",
+    "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-cardcase.webp"
+  },
+  {
+    "booth": "A33",
+    "title": "영지관리회 폴딩 카트",
+    "kind": "참여 보상",
+    "condition": "스탬프 6개 이상 · 스티커 포함 · 누적 지급",
+    "src": "assets/gallery/a33-foldingcart.webp",
+    "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-foldingcart.webp"
+  },
+  {
+    "booth": "A33",
+    "title": "티저아트북",
+    "kind": "판매",
+    "condition": "25,000원 · 품목별 1인 최대 2개",
+    "src": "assets/gallery/a33-artbook.webp",
+    "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-artbook.webp"
+  },
+  {
+    "booth": "A33",
+    "title": "2027 캘린더",
+    "kind": "판매",
+    "condition": "20,000원 · 품목별 1인 최대 2개",
+    "src": "assets/gallery/a33-calendar.webp",
+    "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-calendar.webp"
+  },
+  {
+    "booth": "A33",
+    "title": "아크릴 액자",
+    "kind": "판매",
+    "condition": "28,000원 · 품목별 1인 최대 2개",
+    "src": "assets/gallery/a33-acrylframe.webp",
+    "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-acrylframe.webp"
+  },
+  {
+    "booth": "A33",
+    "title": "데스크 매트",
+    "kind": "판매",
+    "condition": "25,000원 · 품목별 1인 최대 2개",
+    "src": "assets/gallery/a33-deskmat.webp",
+    "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-deskmat.webp"
+  },
+  {
+    "booth": "A33",
+    "title": "캐릭터 캔 뱃지 2종",
+    "kind": "판매",
+    "condition": "각 6,000원 · 품목별 1인 최대 2개",
+    "src": "assets/gallery/a33-canbadge.webp",
+    "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-canbadge.webp"
+  },
+  {
+    "booth": "A33",
+    "title": "하프컷 스티커 2종",
+    "kind": "판매",
+    "condition": "각 3,000원 · 2개 세트 5,000원(같은 종류 선택 가능) · 품목별 1인 최대 2개",
+    "src": "assets/gallery/a33-stickers.webp",
+    "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-sticker1.webp",
+    "originals": [
+      "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-sticker1.webp",
+      "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-sticker2.webp"
+    ]
+  },
+  {
+    "booth": "A33",
+    "title": "미니 아크릴 블록",
+    "kind": "판매",
+    "condition": "6,000원 · 품목별 1인 최대 2개",
+    "src": "assets/gallery/a33-acrylblock.webp",
+    "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-acrylblock.webp"
+  },
+  {
+    "booth": "A33",
+    "title": "타포린 백",
+    "kind": "구매 특전",
+    "condition": "굿즈 구매 시 1인 1장",
+    "src": "assets/gallery/a33-tarp.webp",
+    "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-tarp-front.webp",
+    "originals": [
+      "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-tarp-front.webp",
+      "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-tarp-back.webp"
+    ]
+  },
+  {
+    "booth": "A33",
+    "title": "특제 클리어 파일 백",
+    "kind": "구매 특전",
+    "condition": "티저아트북 1권당 1매",
+    "src": "assets/gallery/a33-clearfile.webp",
+    "source": "https://astraeoratio.plaync.com/ko-kr/conts/agf2026",
+    "original": "https://assets.playnccdn.com/res/astra/update/2026/agf2026/pc/img/agf-goods-clearfile.webp"
+  },
+  {
+    "booth": "A04",
+    "title": "크리스마스 리스 키링·스티커·여권 케이스·아크릴 장식",
+    "kind": "판매",
+    "condition": "신규 굿즈는 옵션별 1인 최대 3개까지 구매할 수 있어요.",
+    "src": "assets/gallery/a04-shop.webp",
+    "source": "https://game.naver.com/lounge/stellasora/board/detail/8490248",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfODQg/MDAxNzk1MDcyNDIzMDU5.mq8uhTWgL2VMZQ7dzH77HEpfJiqRLhmb_ppCBaMnTyQg.AsOfslhkQMxNqP6B-tWt7jHS51qN1SqwhdNajCnt0qQg.JPEG/%E5%B1%95%E5%8C%BA%E5%86%85%E5%AE%B9%E4%B8%80%E8%A7%882.jpg?type=w1678"
+  },
+  {
+    "booth": "A04",
+    "title": "기념 엽서와 포토카드",
+    "kind": "구매 특전",
+    "condition": "1만 원 이상 구매하면 기념 엽서 1장, 3만 원 이상 구매하면 포토카드 2종 중 무작위 1장을 증정해요.",
+    "src": "assets/gallery/a04-bonus.webp",
+    "source": "https://game.naver.com/lounge/stellasora/board/detail/8490248",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfODQg/MDAxNzk1MDcyNDIzMDU5.mq8uhTWgL2VMZQ7dzH77HEpfJiqRLhmb_ppCBaMnTyQg.AsOfslhkQMxNqP6B-tWt7jHS51qN1SqwhdNajCnt0qQg.JPEG/%E5%B1%95%E5%8C%BA%E5%86%85%E5%AE%B9%E4%B8%80%E8%A7%882.jpg?type=w1678"
+  },
+  {
+    "booth": "A04",
+    "title": "왕쇼핑백·날짜별 주사위 경품·왕부채",
+    "kind": "참여 보상",
+    "condition": "레벨 40 이상을 인증하면 왕쇼핑백을 받을 기회가 있어요. 주사위 경품은 날짜별로 달라지며 스탬프 랠리 미션을 완료하면 왕부채를 받아요.",
+    "src": "assets/gallery/a04-missions.webp",
+    "source": "https://game.naver.com/lounge/stellasora/board/detail/8490248",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfMTQ3/MDAxNzk1MDcyNDIzMTk1.hrbRkZAIaWWp5FLhomBCk3ck8YWErLqsx9txg0EQ7S0g.NRZbq-6uzReKvfKUQLq7_bt_T_TtSkG7vWwTGAU6Xiwg.PNG/%E5%B1%95%E5%8C%BA%E5%86%85%E5%AE%B9%E4%B8%80%E8%A7%881(%E6%94%B9).png?type=w1678"
+  },
+  {
+    "booth": "A06",
+    "title": "9주년 웰컴 굿즈",
+    "kind": "참여 보상",
+    "condition": "부스 방문 기념품은 통로 쪽 교환소에서 수령해요. 한복 일러스트 홀로그램 포토카드는 7종 중 무작위 1종이에요.",
+    "src": "assets/gallery/a06-welcome.webp",
+    "source": "https://ch.netmarble.com/Games/GameNews/Detail?bbs_code=1005&post_seq=7146",
+    "original": "https://channeln.gcdn.netmarble.com/channeln/Upload/f3da4764-5b71-4c31-8b23-f58e4bfb3528.jpg"
+  },
+  {
+    "booth": "A06",
+    "title": "한복 일러스트 스티커 세트·아크릴 키링",
+    "kind": "참여 보상",
+    "condition": "스탬프 3개는 스티커 세트, 5개는 아크릴 키링 7종 중 무작위 1종으로 교환해요.",
+    "src": "assets/gallery/a06-stamp.webp",
+    "source": "https://ch.netmarble.com/Games/GameNews/Detail?bbs_code=1005&post_seq=7146",
+    "original": "https://channeln.gcdn.netmarble.com/channeln/Upload/f3da4764-5b71-4c31-8b23-f58e4bfb3528.jpg"
+  },
+  {
+    "booth": "A06",
+    "title": "BB 두바이 골드카드·톤투 캔배지·성정석 손난로",
+    "kind": "참여 보상",
+    "condition": "부스 미니게임 경품이에요. 게임별 수령 조건은 현장 안내를 확인하세요.",
+    "src": "assets/gallery/a06-minigames.webp",
+    "source": "https://ch.netmarble.com/Games/GameNews/Detail?bbs_code=1005&post_seq=7146",
+    "original": "https://channeln.gcdn.netmarble.com/channeln/Upload/f3da4764-5b71-4c31-8b23-f58e4bfb3528.jpg"
+  },
+  {
+    "booth": "A06",
+    "title": "라이선스 카드·슬로건 타올·안경 클리너",
+    "kind": "참여 보상",
+    "condition": "대미지 트라이얼 순위에 따라 라이선스 카드를 지급해요. 타올과 안경 클리너는 무대 이벤트 참여 경품이에요.",
+    "src": "assets/gallery/a06-stage.webp",
+    "source": "https://ch.netmarble.com/Games/GameNews/Detail?bbs_code=1005&post_seq=7146",
+    "original": "https://channeln.gcdn.netmarble.com/channeln/Upload/f3da4764-5b71-4c31-8b23-f58e4bfb3528.jpg"
+  },
+  {
+    "booth": "A06",
+    "title": "커맨드 카드 볼캡 (버스터·퀵·아츠)",
+    "kind": "판매",
+    "condition": "공식 가격 28,000원. 사전 판매 후 잔여 수량이 있는 품목만 현장에서 판매해요.",
+    "src": "assets/gallery/a06-18854.webp",
+    "source": "https://fgo.netmarble.com/9thanniversary/goods",
+    "original": "https://sgimage.netmarble.com/images/netmarble/fgok/20261026/rdjh1792996868375.jpg"
+  },
+  {
+    "booth": "A06",
+    "title": "커맨드 카드 키캡 세트",
+    "kind": "판매",
+    "condition": "공식 가격 15,000원. 사전 판매 후 잔여 수량이 있는 품목만 현장에서 판매해요.",
+    "src": "assets/gallery/a06-18855.webp",
+    "source": "https://fgo.netmarble.com/9thanniversary/goods",
+    "original": "https://sgimage.netmarble.com/images/netmarble/fgok/20261026/ym7c1792996895796.jpg"
+  },
+  {
+    "booth": "A06",
+    "title": "9주년 기념 축전 일러스트 아크릴 피규어",
+    "kind": "판매",
+    "condition": "공식 가격 19,000원. 사전 판매 후 잔여 수량이 있는 품목만 현장에서 판매해요.",
+    "src": "assets/gallery/a06-18858.webp",
+    "source": "https://fgo.netmarble.com/9thanniversary/goods",
+    "original": "https://sgimage.netmarble.com/images/netmarble/fgok/20261026/f9wn1792997021380.jpg"
+  },
+  {
+    "booth": "A06",
+    "title": "9주년 기념 축전 일러스트 태피스트리 포스터",
+    "kind": "판매",
+    "condition": "공식 가격 25,000원. 사전 판매 후 잔여 수량이 있는 품목만 현장에서 판매해요.",
+    "src": "assets/gallery/a06-18856.webp",
+    "source": "https://fgo.netmarble.com/9thanniversary/goods",
+    "original": "https://sgimage.netmarble.com/images/netmarble/fgok/20261026/icm41792996970625.jpg"
+  },
+  {
+    "booth": "A06",
+    "title": "9주년 기념 한복 일러스트 아크릴 블록",
+    "kind": "판매",
+    "condition": "공식 가격 15,000원. 사전 판매 후 잔여 수량이 있는 품목만 현장에서 판매해요.",
+    "src": "assets/gallery/a06-18859.webp",
+    "source": "https://fgo.netmarble.com/9thanniversary/goods",
+    "original": "https://sgimage.netmarble.com/images/netmarble/fgok/20261026/9ape1792997219997.jpg"
+  },
+  {
+    "booth": "A06",
+    "title": "9주년 기념 한복 일러스트 구절판 디오라마",
+    "kind": "판매",
+    "condition": "공식 가격 55,000원. 사전 판매 후 잔여 수량이 있는 품목만 현장에서 판매해요.",
+    "src": "assets/gallery/a06-18860.webp",
+    "source": "https://fgo.netmarble.com/9thanniversary/goods",
+    "original": "https://sgimage.netmarble.com/images/netmarble/fgok/20261026/swgm1792997278098.jpg"
+  },
+  {
+    "booth": "A11",
+    "title": "응원봉·랜덤 포토카드팩·아크릴 스탠드·장패드",
+    "kind": "판매",
+    "condition": "응원봉 32,000원, 포토카드 5장 한 팩 7,000원, 아크릴 스탠드 18,000원, 장패드 28,000원이에요.",
+    "src": "assets/gallery/a11-shop.webp",
+    "source": "https://x.com/CZN_Official_KR/status/2126195723758874964",
+    "original": "https://pbs.twimg.com/media/HYFwmTebQAAQx_w.jpg"
+  },
+  {
+    "booth": "A11",
+    "title": "카제나 쇼핑백·하트 캔배지·응원 타올",
+    "kind": "구매 특전",
+    "condition": "구매 금액 3만 원 이상은 쇼핑백, 5만 원 이상은 무작위 하트 캔배지 1종, 10만 원 이상은 응원 타올을 증정해요.",
+    "src": "assets/gallery/a11-purchase.webp",
+    "source": "https://x.com/CZN_Official_KR/status/2126195723758874964",
+    "original": "https://pbs.twimg.com/media/HYFwmTebQAAQx_w.jpg"
+  },
+  {
+    "booth": "A17",
+    "title": "니케 공식 굿즈 가격표",
+    "kind": "판매",
+    "condition": "AGF 굿즈샵 현장 판매 상품이에요. 일일 준비 수량이 소진되면 판매가 조기 종료될 수 있어요.",
+    "src": "assets/gallery/a17-catalog.webp",
+    "source": "https://game.naver.com/lounge/nikke/board/detail/8516232",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMjg5/MDAxNzk1NzYzMjgzMTU3.6xn60hMy4N6sS01-OeDEeF1XoQ2SjcXK8p9nfMrZsdgg.lPsZNIOFFrS4oj2Eqor3zEhFZVoIQsI4UtZVI2rUt8wg.PNG/19._AGF2026_%EA%B5%BF%EC%A6%88_%EB%9D%BC%EC%9D%B8%EC%97%85.png?type=w1678"
+  },
+  {
+    "booth": "A17",
+    "title": "캔배지·아크릴 스탠드·4주년 금속 메달",
+    "kind": "참여 보상",
+    "condition": "앱 설치, 공식 채널 구독·팔로우·가입 중 한 가지, 부스 현장 SNS 인증으로 스탬프 3개를 모으면 돌림판 결과에 따라 1가지를 받아요. 1인 하루 1회예요.",
+    "src": "assets/gallery/a17-stamps.webp",
+    "source": "https://game.naver.com/lounge/nikke/board/detail/8516232",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfNSAg/MDAxNzk1NzYzNjY1NjYy.w2fviwSR8TXVhnl8nb1yPK_ZF-bU6h4jERZQ_KRQY2gg.465nIz3qQrYvxc6jSd9RA3uiWLwOma7O0mhrJJGKUngg.JPEG/6._AGF2026_%EC%8A%A4%ED%83%AC%ED%94%84_%EB%AF%B8%EC%85%98_%EB%B3%B4%EC%83%81_%EC%95%88%EB%82%B4(%EB%A6%AC%EC%82%AC%EC%9D%B4%EC%A7%95).jpg?type=w1678"
+  },
+  {
+    "booth": "A17",
+    "title": "퀴즈 쇼 아크릴 스탠드 3종",
+    "kind": "참여 보상",
+    "condition": "매일 오전 11시부터 11시 50분까지 열리는 무대 퀴즈 쇼에서 정답을 맞히면 3종을 모두 받아요.",
+    "src": "assets/gallery/a17-quiz.webp",
+    "source": "https://game.naver.com/lounge/nikke/board/detail/8516232",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMjU0/MDAxNzk1NzYzOTIwNzYz.ZOOgjq8bHVdWHbv071SqL4fDuu6WnFp77iz3CwiZgE0g.SA3Ql3M4SOA_dC9w71wV9lw7QDVnrrrRBKgq_E5kUpkg.JPEG/15._AGF2026_%ED%80%B4%EC%A6%88%EC%87%BC_rs.jpg?type=w1678"
+  },
+  {
+    "booth": "C19",
+    "title": "ReGLOSS 배지·스티커·아크릴 스탠드 등 7개 품목",
+    "kind": "판매",
+    "condition": "이스타에그 부스에서 선판매해요. 품목별 가격과 디자인은 공식 가격표에서 확인할 수 있어요.",
+    "src": "assets/gallery/c19-regloss-shop.webp",
+    "source": "https://x.com/E_staregg/status/2126224643396939960",
+    "original": "https://pbs.twimg.com/media/HYHawFpagAAydpJ.jpg"
+  },
+  {
+    "booth": "C19",
+    "title": "ReGLOSS 일러스트 카드와 A3 포스터",
+    "kind": "구매 특전",
+    "condition": "굿즈 구매 금액 3만 원당 일러스트 카드 1장, 5만 원당 A3 포스터 1장을 증정해요. 각각 8종 중 무작위예요.",
+    "src": "assets/gallery/c19-regloss-bonus.webp",
+    "source": "https://x.com/E_staregg/status/2126224643396939960",
+    "original": "https://pbs.twimg.com/media/HYHawqqawAAXrsE.jpg"
+  },
+  {
+    "booth": "B02",
+    "title": "그 비스크 돌은 사랑을 한다 · 별하늘 메이드 랜덤 굿즈",
+    "kind": "판매",
+    "condition": "글리터 캔 배지 7,000원, 브로마이드·일러스트 카드 각 3,000원. 단품 기준.",
+    "src": "assets/gallery/b02-marin-card-goods.webp",
+    "source": "https://prtimes.jp/main/html/rd/p/000009893.000016064.html",
+    "original": "https://prcdn.freetls.fastly.net/release_image/16064/9893/16064-9893-b8c93d59369c81b4de2dbb9acbfc8eed-1909x2700.png"
+  },
+  {
+    "booth": "B02",
+    "title": "별하늘 메이드 아크릴 스탠드·데스크 매트",
+    "kind": "판매",
+    "condition": "아크릴 스탠드는 BIG 22,000원·특대 36,000원. 데스크 매트는 44,000원.",
+    "src": "assets/gallery/b02-marin-stands.webp",
+    "source": "https://prtimes.jp/main/html/rd/p/000009893.000016064.html",
+    "original": "https://prcdn.freetls.fastly.net/release_image/16064/9893/16064-9893-0165b1c0bc6c981294ca568d09ecc55e-1909x2700.png"
+  },
+  {
+    "booth": "B02",
+    "title": "별하늘 메이드 특전 포스트카드 7종",
+    "kind": "구매 특전",
+    "condition": "한 번에 비스크 돌 상품 20,000원 구매할 때마다 랜덤 1장. 영수증 합산 불가, 소진 시 종료.",
+    "src": "assets/gallery/b02-marin-postcards.webp",
+    "source": "https://prtimes.jp/main/html/rd/p/000009893.000016064.html",
+    "original": "https://prcdn.freetls.fastly.net/release_image/16064/9893/16064-9893-3b334c0e5c2bf3463fc99d6a7f40f82a-1909x2700.png"
+  },
+  {
+    "booth": "B08",
+    "title": "리제로 10주년 반짝이 캔 배지",
+    "kind": "판매",
+    "condition": "랜덤 1팩 7,500원.",
+    "src": "assets/gallery/b08-rezero-badges.webp",
+    "source": "https://prtimes.jp/main/html/rd/p/000020749.000007006.html",
+    "original": "https://prcdn.freetls.fastly.net/release_image/7006/20749/7006-20749-108f9ed0fac6e592e80843aa9ed973fd-2000x2000.png"
+  },
+  {
+    "booth": "B08",
+    "title": "코노스바 Cheerful 반짝이 캔 배지",
+    "kind": "판매",
+    "condition": "랜덤 1팩 7,500원.",
+    "src": "assets/gallery/b08-konosuba-badges.webp",
+    "source": "https://prtimes.jp/main/html/rd/p/000020749.000007006.html",
+    "original": "https://prcdn.freetls.fastly.net/release_image/7006/20749/7006-20749-9e276cd5cb73d93c139d3ddfd91b0409-2000x2000.png"
+  },
+  {
+    "booth": "B08",
+    "title": "문호 스트레이독스 · 나카지마 아츠시 아크릴 스탠드",
+    "kind": "판매",
+    "condition": "AGF 2026 버전 20,500원.",
+    "src": "assets/gallery/b08-atsushi-stand.webp",
+    "source": "https://prtimes.jp/main/html/rd/p/000020749.000007006.html",
+    "original": "https://prcdn.freetls.fastly.net/release_image/7006/20749/7006-20749-98cad368f6863c2c62659ed42ed09a9f-1000x1000.jpg"
+  },
+  {
+    "booth": "B08",
+    "title": "최애의 아이 · 하고이타를 든 아쿠아 아크릴 스탠드",
+    "kind": "판매",
+    "condition": "AGF 한국 선행 판매. 24,000원.",
+    "src": "assets/gallery/b08-aqua-stand.webp",
+    "source": "https://prtimes.jp/main/html/rd/p/000020749.000007006.html",
+    "original": "https://prcdn.freetls.fastly.net/release_image/7006/20749/7006-20749-2f12d1f0bfb2e56784e0241f5048d4a5-2000x2000.jpg"
+  },
+  {
+    "booth": "B08",
+    "title": "리제로·코노스바·문호 스트레이독스 캐릭터 카드",
+    "kind": "구매 특전",
+    "condition": "같은 작품 상품 20,000원당 랜덤 1장. 피규어·프라모델은 제외하며 소진 시 종료.",
+    "src": "assets/gallery/b08-bonus-cards.webp",
+    "source": "https://prtimes.jp/main/html/rd/p/000020749.000007006.html",
+    "original": "https://prcdn.freetls.fastly.net/release_image/7006/20749/7006-20749-c75b1a218cd335a609db97f58dafd59c-1550x1619.png"
+  },
+  {
+    "booth": "D02",
+    "title": "부시로드 엑스포 · 뱅드림과 키다니 사장 굿즈",
+    "kind": "판매",
+    "condition": "뱅드림 클리어파일 6,500원, 파우치 26,000원. 키다니 사장 인형 키링 27,000원.",
+    "src": "assets/gallery/d02-expo-shop.webp",
+    "source": "https://bushiroad.com/2026bushiroadexpo_korea_booth_kr",
+    "original": "https://s3-ap-northeast-1.amazonaws.com/bushiroad-com/414a1d71-61c7-4bfc-be9c-d24949e11803.jpg"
+  },
+  {
+    "booth": "D02",
+    "title": "뱅드림 배지·티켓형 카드와 아워 노트 굿즈",
+    "kind": "판매",
+    "condition": "티켓형 카드 1팩 6,500원. 아워 노트 아크릴 스탠드 21,000원, 아크릴 패널 32,500원.",
+    "src": "assets/gallery/d02-bangdream-goods.webp",
+    "source": "https://bushiroad.com/2026bushiroadexpo_korea_booth_kr",
+    "original": "https://s3-ap-northeast-1.amazonaws.com/bushiroad-com/2f562f1e-f2f7-4e14-8719-b7fecfb033ba.jpg"
+  },
+  {
+    "booth": "D02",
+    "title": "부시로드 엑스포 특제 쇼핑백",
+    "kind": "구매 특전",
+    "condition": "부스에서 상품을 결제하면 1회 결제당 1개 증정.",
+    "src": "assets/gallery/d02-shopper.webp",
+    "source": "https://bushiroad.com/2026bushiroadexpo_korea_booth_kr",
+    "original": "https://s3-ap-northeast-1.amazonaws.com/bushiroad-com/8bf652b2-4ecb-47cf-a8ad-58317d8332f4.jpg"
+  },
+  {
+    "booth": "D02",
+    "title": "뱅드림 특제 아크릴 코스터 5종",
+    "kind": "구매 특전",
+    "condition": "한 번에 40,000원 이상 구매 시 랜덤 증정. 1회 결제당 최대 2개.",
+    "src": "assets/gallery/d02-acrylic-coasters.webp",
+    "source": "https://bushiroad.com/2026bushiroadexpo_korea_booth_kr",
+    "original": "https://s3-ap-northeast-1.amazonaws.com/bushiroad-com/b8f8c971-6a53-461b-96f1-9d08b49ee74e.jpg"
+  },
+  {
+    "booth": "D02",
+    "title": "SNS 캠페인 특제 아크릴 키링",
+    "kind": "참여 보상",
+    "condition": "부스 사진을 찍어 SNS에 게시하면 랜덤 1개. 당일 준비 수량 소진 시 종료.",
+    "src": "assets/gallery/d02-sns-keyrings.webp",
+    "source": "https://bushiroad.com/2026bushiroadexpo_korea_booth_kr",
+    "original": "https://s3-ap-northeast-1.amazonaws.com/bushiroad-com/da19490a-7eaa-4f30-b394-af7ed737f59e.jpg"
+  },
+  {
+    "booth": "D02",
+    "title": "뱅드림! 아워 노트 특제 페이퍼 프레임",
+    "kind": "참여 보상",
+    "condition": "현장 설문에 참여하면 1개. 당일 준비 수량 소진 시 종료.",
+    "src": "assets/gallery/d02-survey-frame.webp",
+    "source": "https://bushiroad.com/2026bushiroadexpo_korea_booth_kr",
+    "original": "https://s3-ap-northeast-1.amazonaws.com/bushiroad-com/4173fdc2-52b8-459e-acb2-95b284db4e1d.png"
+  },
+  {
+    "booth": "D02",
+    "title": "MyGO!!!!!·Ave Mujica 티켓형 카드",
+    "kind": "참여 보상",
+    "condition": "바이스 슈발츠 온라인 현장 시연 또는 Steam 찜 목록 등록 화면 제시 시 증정. 둘 다 참여하면 1인 최대 2장, 소진 시 종료.",
+    "src": "assets/gallery/d02-ticket-cards.webp",
+    "source": "https://bushiroad.com/2026bushiroadexpo_korea_booth_kr",
+    "original": "https://s3-ap-northeast-1.amazonaws.com/bushiroad-com/b58787fc-cf5a-45ad-9c10-49dc4a193765.jpg"
+  }
+]

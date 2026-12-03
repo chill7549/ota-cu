@@ -62,6 +62,16 @@ function boothLayer(layer,picking){
   }
   return blocks;
 }
+// Hall-level labels sit beneath the printed hall numbers, away from selectable booths.
+function gateLabels(svg){
+  const layer=svgNode('g',{'class':'gateLabels','pointer-events':'none'});
+  for(const [x,label,color] of [[139,'1홀 · 패스트 입장','#245641'],[449,'2홀 · 출구','#633b79']]){
+    const group=svgNode('g',{transform:'translate('+x+' 881)'});
+    group.append(svgNode('rect',{x:-88,y:-15,width:176,height:30,rx:7,fill:color}),svgNode('text',{'text-anchor':'middle',y:6,fill:'white','font-size':20,'font-weight':700},label));
+    layer.append(group);
+  }
+  svg.append(layer);
+}
 export function mapPanel(picking=false,tour=false){
   const legend=picking?'<div class="mapLegend"><i>● 출발</i><b>'+(tour?'숫자 · 방문 순서':'◆ 목적 부스')+'</b><span>보라색 선 · 추천 통로</span></div>':'';
   const hallPicker=picking?'<strong>전시장 배치도</strong>':'<label class="hallPicker">홀 이동 <select aria-label="지도에서 이동할 홀"><option value="">선택</option>'+[1,2,3,4,5].map(n=>'<option value="'+n+'">'+n+'홀</option>').join('')+'</select></label>';
@@ -70,6 +80,7 @@ export function mapPanel(picking=false,tour=false){
 export async function mountMap(root,{booth,start=null,picking=false,onPick,onBooth,notify,onRoute,tourIds,fixedOrder=false,onTour}){
   const svg=root.querySelector('svg'),port=root.querySelector('.mapport'),overlay=root.querySelector('.overlay');
   const blocks=boothLayer(svg.querySelector('.boothLayer'),picking);
+  gateLabels(svg);
   let marked;
   let zoom=1,origin=start,chosen=booth,points=[],router;
   let plan=null,activeLeg=-1;
@@ -112,20 +123,67 @@ export async function mountMap(root,{booth,start=null,picking=false,onPick,onBoo
     const cx=(port.scrollLeft+port.clientWidth/2)/oldWidth,cy=(port.scrollTop+port.clientHeight/2)/(oldWidth*H/W);
     if(action==='initial')zoom=picking?1:Math.max(1,Math.min(6,W*.90/port.clientWidth));
     else if(action==='hall')zoom=Math.max(1,W/350);
-    else if(action==='leg' && target)zoom=target.zoom;
+    else if(action==='leg'||action==='pinch')zoom=target.zoom;
     else if(action==='fit')zoom=1;
     else if(action==='in')zoom=Math.min(32,zoom*2);
     else if(action==='out')zoom=Math.max(1,zoom/2);
     const w=port.clientWidth*zoom;
     svg.style.width=w+'px';svg.style.height=(w*H/W)+'px';
-    draw();
+    if(action!=='pinch')draw();
     port.style.height=Math.min(w*H/W+2,Math.min(445,Math.max(250,window.innerHeight*.41)))+'px';
+    if(action==='pinch'){
+      port.scrollTo(target.mapX*w-target.x,target.mapY*w*H/W-target.y);
+      return;
+    }
     if(zoom===1){port.scrollTo(0,0);return}
     const selectedVisible=chosen && Math.abs(chosen.x/W-cx)*oldWidth<port.clientWidth/2 && Math.abs(chosen.y/H-cy)*oldWidth*H/W<port.clientHeight/2;
     const focus=target || (action==='initial'||(action==='in'&&selectedVisible)?chosen:null);
     port.scrollTo((focus?focus.x/W:cx)*w-port.clientWidth/2,(focus?focus.y/H:cy)*w*H/W-port.clientHeight/2);
   }
   size('initial');
+  // Keep the same map coordinate under the midpoint, including when both fingers move.
+  const touches=new Map();
+  let pinch=null,dragged=false,lastFinger=null;
+  function fingerPair(){
+    const [a,b]=touches.values(),rect=port.getBoundingClientRect();
+    return {x:(a.x+b.x)/2-rect.left-port.clientLeft,y:(a.y+b.y)/2-rect.top-port.clientTop,
+      distance:Math.max(1,Math.hypot(a.x-b.x,a.y-b.y))};
+  }
+  function beginPinch(){
+    const p=fingerPair();
+    pinch={zoom,distance:p.distance,mapX:(port.scrollLeft+p.x)/svg.clientWidth,mapY:(port.scrollTop+p.y)/svg.clientHeight};
+  }
+  port.addEventListener('pointerdown',e=>{
+    if(e.pointerType!=='touch'){dragged=false;return}
+    if(!touches.size){dragged=false;lastFinger={x:e.clientX,y:e.clientY}}
+    touches.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if(touches.size===2){dragged=true;beginPinch()}
+  });
+  port.addEventListener('pointermove',e=>{
+    if(!touches.has(e.pointerId))return;
+    const here={x:e.clientX,y:e.clientY};
+    touches.set(e.pointerId,here);
+    if(touches.size>=2){
+      const p=fingerPair();
+      size('pinch',{...p,mapX:pinch.mapX,mapY:pinch.mapY,zoom:Math.max(1,Math.min(32,pinch.zoom*p.distance/pinch.distance))});
+    }else if(lastFinger){
+      const dx=lastFinger.x-here.x,dy=lastFinger.y-here.y;
+      if(!dragged && Math.hypot(dx,dy)<5)return;
+      dragged=true;lastFinger=here;
+      const top=port.scrollTop;
+      port.scrollBy(dx,dy);
+      if(Math.abs(dy)>Math.abs(dx))window.scrollBy(0,dy-(port.scrollTop-top));
+    }
+  });
+  function endTouch(e){
+    if(!touches.delete(e.pointerId))return;
+    if(touches.size>=2){beginPinch();return}
+    if(pinch){pinch=null;draw()}
+    lastFinger=touches.values().next().value||null;
+  }
+  port.addEventListener('pointerup',endTouch);
+  port.addEventListener('pointercancel',endTouch);
+  port.addEventListener('lostpointercapture',endTouch);
   function showLeg(idx){
     activeLeg=idx;
     if(idx<0){size('fit');return}
@@ -171,6 +229,7 @@ export async function mountMap(root,{booth,start=null,picking=false,onPick,onBoo
   }
   svg.onkeydown=e=>{if(!picking&&(e.key==='Enter'||e.key===' ')&&e.target.hasAttribute('data-booth')){e.preventDefault();select(e.target)}};
   svg.onclick=e=>{
+    if(dragged && e.detail!==0)return;
     const rect=svg.getBoundingClientRect(),x=(e.clientX-rect.left)*W/rect.width,y=(e.clientY-rect.top)*H/rect.height;
     if(picking){
       if(!router){notify('통로 지도를 준비하고 있어요. 잠시 후 다시 눌러주세요.');return}

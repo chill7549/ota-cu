@@ -4,7 +4,7 @@ import {program} from './program.js';
 import {mapPanel,mountMap,unmountMap} from './map.js';
 import {openOrderEditor} from './order-editor.js';
 import {stagePage,paintCalendar,checkReminders} from './stages.js';
-import {entryPage,foodPage,restaurantPage,food,flavors,external} from './guide.js';
+import {entryPage,foodPage,restaurantPage,food,flavors,external,gateGuide} from './guide.js';
 const app=document.querySelector('#app'),byId=new Map(booths.map(b=>[b.id,b]));
 const key='ota-cu.agf26.visits.v1';
 let state={};try{state=JSON.parse(localStorage.getItem(key))||{}}catch{}
@@ -190,6 +190,8 @@ function render(){
  default:page='home';html=home();
  }
  app.innerHTML=html;
+ const mapCanvas=app.querySelector('#mapCanvas');
+ if(mapCanvas)mapCanvas.insertAdjacentHTML('beforeend','<p class="mapHint">두 손가락으로 확대·축소 · 한 손가락으로 이동</p><details class="help mapGates"><summary>'+dayLabel()+' 출입구 · 패스트 1홀 / 출구 2홀</summary>'+gateGuide(day,visit().ticket)+'<a class="bare" href="#entry">권종별 입장 안내 ›</a></details>');
  const active=['booth','route','tour'].includes(page)?'map':['entry','gallery','stage'].includes(page)?'home':page;
  document.querySelector('#tabs').innerHTML=[['home','내 방문'],['map','부스 지도'],['food','주변 식당']].map(([p,t])=>'<a href="#'+p+'" '+(p===active?'aria-current="page"':'')+'>'+icon(p)+t+'</a>').join('');
  document.title=(app.querySelector('h1')?.textContent||'나의 AGF')+' · 오타큐';

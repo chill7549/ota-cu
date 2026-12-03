@@ -3,6 +3,7 @@ import {booths} from './booths.js';
 import {program} from './program.js';
 import {mapPanel,mountMap,unmountMap} from './map.js';
 import {openOrderEditor} from './order-editor.js';
+import {stagePage,paintCalendar,checkReminders} from './stages.js';
 import {entryPage,foodPage,restaurantPage,food,flavors,external} from './guide.js';
 const app=document.querySelector('#app'),byId=new Map(booths.map(b=>[b.id,b]));
 const key='ota-cu.agf26.visits.v1';
@@ -18,6 +19,8 @@ for(const d of [4,6]){
  const old=visits[d]||{};
  visits[d]={fav:Array.isArray(old.fav)?old.fav.filter(id=>byId.has(id)):[],ticket:flavors[old.ticket]&&(d===6||old.ticket!=='reentry')?old.ticket:'normal',minutes:[30,60,90].includes(old.minutes)?old.minutes:30,start:old.start&&Number.isFinite(old.start.x)&&Number.isFinite(old.start.y)?old.start:null};
  visits[d].order=reconcileOrder(old.order,visits[d].fav);
+ visits[d].shows=Array.isArray(old.shows)?old.shows:[];
+ visits[d].notified=Array.isArray(old.notified)?old.notified:[];
 }
 const visit=()=>visits[day];
 function persist(){try{localStorage.setItem(key,JSON.stringify({day,visits}))}catch{notify('기기 저장 공간을 확인해 주세요. 방문 설정은 이번 실행에만 유지돼요.')}}
@@ -182,14 +185,19 @@ function render(){
  case 'gallery':html='<a class="back" href="#home">‹ 내 방문</a><h1 class="articleTitle">굿즈·참여 보상</h1><p class="lede">방문할 날짜를 선택하고 사진을 눌러 수령 조건을 확인하세요.</p>'+days()+'<official-gallery day="'+day+'"></official-gallery>';break;
  case 'booth':selectedId=id;html=boothPage(b);break;
  case 'route':selectedId=id;html=routePage(b);break;
- case 'food':html=f?restaurantPage(f):foodPage(area);break;
+ case 'stage':html=stagePage(day,visit().shows,days());break;
+ case 'food':if(id==='hall')area='in';html=f?restaurantPage(f):foodPage(area);break;
  default:page='home';html=home();
  }
  app.innerHTML=html;
- const active=['booth','route','tour'].includes(page)?'map':['entry','gallery'].includes(page)?'home':page;
+ const active=['booth','route','tour'].includes(page)?'map':['entry','gallery','stage'].includes(page)?'home':page;
  document.querySelector('#tabs').innerHTML=[['home','내 방문'],['map','부스 지도'],['food','주변 식당']].map(([p,t])=>'<a href="#'+p+'" '+(p===active?'aria-current="page"':'')+'>'+icon(p)+t+'</a>').join('');
  document.title=(app.querySelector('h1')?.textContent||'나의 AGF')+' · 오타큐';
- if(page==='home')app.querySelector('.homeGrid .list').insertAdjacentHTML('beforebegin',tourLink());
+ if(page==='stage')paintCalendar(day,visit().shows);
+ if(page==='home'){
+  app.querySelector('.homeGrid .list').insertAdjacentHTML('beforebegin',tourLink());
+  app.querySelector('official-gallery').insertAdjacentHTML('beforebegin','<div class="fieldLinks"><a class="secondary" href="#stage">스테이지 시간표 · 알림</a><a class="secondary" href="#food/hall">전시장 안 먹거리</a></div>');
+ }
  if(page==='tour'&&visit().fav.length){
   mountMap(app.querySelector('#mapCanvas'),{start:visit().start,picking:true,tourIds:visit().order||visit().fav,fixedOrder:!!visit().order,notify,onPick:p=>{visit().start=p;persist()},onTour:paintTourResult});
  }
@@ -215,7 +223,7 @@ app.addEventListener('click',e=>{
  const a=btn.dataset;
  if(a.day){day=Number(a.day);persist();render()}
  if(a.ticket){visit().ticket=a.ticket;persist();render()}
- if(a.area){area=a.area;render()}
+ if(a.area){area=a.area;const hash=area==='in'?'#food/hall':'#food';if(location.hash===hash)render();else location.hash=hash}
  if(a.fav)favorites(btn);
  if(a.filter){filter=a.filter;app.querySelectorAll('[data-filter]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.filter===filter));results()}
  if(btn.id==='savePack')prepare('SAVE');
@@ -225,6 +233,16 @@ app.addEventListener('click',e=>{
 });
 app.addEventListener('change',e=>{if(e.target.id==='buffer'){visit().minutes=Number(e.target.value);persist();render()}});
 window.addEventListener('hashchange',()=>{window.scrollTo(0,0);render()});
+function pollStage(){if(checkReminders(visits))persist()}
+app.addEventListener('change',e=>{
+ const id=e.target.dataset.show;if(!id)return;
+ const v=visit();v.shows=v.shows.filter(s=>s!==id);
+ if(e.target.checked)v.shows.push(id);
+ persist();paintCalendar(day,v.shows);pollStage();
+});
+setInterval(pollStage,15000);
+document.addEventListener('visibilitychange',pollStage);
+window.addEventListener('pageshow',pollStage);
 window.addEventListener('online',()=>{if(!saved)prepare()});
 render();prepare();
 loadCatalog().then(items=>{

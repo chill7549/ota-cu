@@ -1,11 +1,14 @@
+importScripts('./stage-data.js');
 const scope = self.registration.scope;
 const prefix = 'ota-cu:' + new URL(scope).pathname + ':';
-const current = prefix + 'agf-2026-12-03-order-editor-1';
+const current = prefix + 'agf-2026-12-04-stages-food-1';
 const catalogUrl = new URL('assets/gallery/catalog.json',scope).href;
 const galleryRoot = new URL('assets/gallery/',scope).href;
 const paths = [
   'index.html','style.css','manifest.webmanifest','app.js','map.js','routing.js','tour.js','tour-worker.js','order-editor.js',
   'program.js','booths.js','doors.js','guide.js','gallery.js','assets/aisles.bin',
+  'stage-data.js','stages.js',...[18,19,20,21].map(id=>'assets/cafe/'+id+'.jpg'),
+  ...self.agfStageCalendar.performances.map(show=>'assets/stages/'+show.id+'.ics'),
   ...['visitor','entry','noodles','meal'].map(n => 'assets/'+n+'.webp'),
   ...['floor_1_1','floor_2','floor_3_1','floor_4_1','floor_5_1'].map(n => 'assets/'+n+'.jpg'),
   ...[180,192,512].map(n => 'assets/icon-'+n+'.png')
@@ -64,6 +67,13 @@ self.addEventListener('fetch',event=>{
   const req=event.request;
   if(req.method!=='GET')return;
   const at=new URL(req.url);
+  if(at.origin===self.location.origin && at.pathname===new URL('stage-reminders.ics',scope).pathname){
+    const ids=new Set((at.searchParams.get('ids')||'').split(','));
+    const {performances,makeCalendar}=self.agfStageCalendar;
+    const shows=performances.filter(show=>ids.has(show.id));
+    event.respondWith(Promise.resolve(shows.length?new Response(makeCalendar(shows),{headers:{'Content-Type':'text/calendar; charset=utf-8','Content-Disposition':'inline; filename="agf-stage.ics"','Cache-Control':'no-store'}}):new Response('No selected performances',{status:400})));
+    return;
+  }
   let target=req.url;
   if(req.mode==='navigate' && (at.pathname===new URL(scope).pathname || at.pathname===new URL('index.html',scope).pathname)) target=urls[0];
   if(!urls.includes(target) && !(target.startsWith(galleryRoot) && target.endsWith('.webp')))return;

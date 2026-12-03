@@ -40,11 +40,14 @@ official-gallery{display:block}official-gallery[hidden]{display:none}
 .fieldBlock.isSelected rect,.fieldBlock:focus-visible rect{stroke:#442596;stroke-width:3;vector-effect:non-scaling-stroke}
 .fieldBlock:focus-visible rect{stroke:#19151d;stroke-dasharray:4 2}
 .mapCard{margin:12px 0 16px;background:#fffcf6;border:1px solid #d1c9c2;border-top:3px solid #4a3587;border-radius:8px;padding:16px;min-width:0}
-.fieldHeader{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center}
+.fieldHeader{display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:center}
 .fieldId{font:650 15px/1.4 ui-monospace,monospace;color:#483083;background:#f0e9f6;padding:4px 8px;border-radius:4px}
 .fieldHeader h2{font-size:19px;letter-spacing:-.025em;overflow-wrap:anywhere;line-height:1.35}
 .fieldRoute,.fieldMore{font-size:14px;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:44px}
 .fieldRoute{gap:4px;padding:0 8px;border-radius:8px;color:#fff;background:#4a3587;white-space:nowrap}
+.fieldActions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:8px 0}
+.fieldActions .tagBtn{min-height:44px;font-size:14px}
+.tagBtn[data-fav][aria-pressed=true]{background:#492f87;color:white}
 .fieldRoute .ico{width:16px;height:16px}
 .fieldIntro{font-size:15px;line-height:1.5;margin:6px 0 12px;color:#45404a;word-break:keep-all}
 .fieldItems{padding:12px 0;border-top:1px solid #ded8d1;min-width:0}

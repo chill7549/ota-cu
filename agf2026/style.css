@@ -81,3 +81,22 @@ official-gallery{display:block}official-gallery[hidden]{display:none}
 .tourStop small,.tourStop em{color:#59505f;font-size:12px;font-style:normal}
 .tourStop em{white-space:nowrap;margin-left:auto}
 .tourStop[aria-pressed=true]{background:#f0eaf9}
+.visitOrder{margin:22px 0 16px}
+.visitOrder [hidden]{display:none}
+.orderMode{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.plannedStops{padding-left:26px}
+.plannedStops li{padding:4px 0}
+.orderHint{margin:0 0 8px;color:var(--muted);font-size:14px}
+.editStops{list-style:none;margin:0;padding:0}
+.editStops li{display:grid;grid-template-columns:44px minmax(0,1fr) 44px 44px;align-items:center;min-height:62px;border-bottom:1px solid #ded8d1}
+.orderName{padding:6px 5px;overflow-wrap:anywhere}
+.orderName strong,.orderName small{display:block}
+.orderName strong{font-size:15px}
+.orderGrip,.editStops button{min-height:44px;display:grid;place-items:center}
+.orderGrip{touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab;color:#62556e;font-size:25px}
+.editStops button{border:0;background:transparent;color:#492f87;font-size:20px}
+.editStops button:disabled{opacity:.25}
+.editStops li.dragging{background:#eee7f8}
+.dropBefore{box-shadow:inset 0 3px #542cc8}
+.editStops.dropEnd{box-shadow:0 3px #542cc8}
+.orderAnnouncement{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}

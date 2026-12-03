@@ -1,10 +1,10 @@
 const scope = self.registration.scope;
 const prefix = 'ota-cu:' + new URL(scope).pathname + ':';
-const current = prefix + 'agf-2026-12-03-map-favorites-1';
+const current = prefix + 'agf-2026-12-03-order-editor-1';
 const catalogUrl = new URL('assets/gallery/catalog.json',scope).href;
 const galleryRoot = new URL('assets/gallery/',scope).href;
 const paths = [
-  'index.html','style.css','manifest.webmanifest','app.js','map.js','routing.js','tour.js','tour-worker.js',
+  'index.html','style.css','manifest.webmanifest','app.js','map.js','routing.js','tour.js','tour-worker.js','order-editor.js',
   'program.js','booths.js','doors.js','guide.js','gallery.js','assets/aisles.bin',
   ...['visitor','entry','noodles','meal'].map(n => 'assets/'+n+'.webp'),
   ...['floor_1_1','floor_2','floor_3_1','floor_4_1','floor_5_1'].map(n => 'assets/'+n+'.jpg'),

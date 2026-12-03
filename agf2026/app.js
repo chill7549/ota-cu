@@ -2,6 +2,7 @@ import {loadCatalog,dayStatus} from './gallery.js';
 import {booths} from './booths.js';
 import {program} from './program.js';
 import {mapPanel,mountMap,unmountMap} from './map.js';
+import {openOrderEditor} from './order-editor.js';
 import {entryPage,foodPage,restaurantPage,food,flavors,external} from './guide.js';
 const app=document.querySelector('#app'),byId=new Map(booths.map(b=>[b.id,b]));
 const key='ota-cu.agf26.visits.v1';
@@ -9,9 +10,14 @@ let state={};try{state=JSON.parse(localStorage.getItem(key))||{}}catch{}
 const seoulDay=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',day:'numeric'}).format(new Date());
 let day=[4,6].includes(state.day)?state.day:(+seoulDay===6?6:4);
 const visits=state.visits&&typeof state.visits==='object'?state.visits:{};
+function reconcileOrder(order,favorites){
+ if(!Array.isArray(order)||!favorites.length)return null;
+ return [...new Set([...order.filter(id=>favorites.includes(id)),...favorites])];
+}
 for(const d of [4,6]){
  const old=visits[d]||{};
  visits[d]={fav:Array.isArray(old.fav)?old.fav.filter(id=>byId.has(id)):[],ticket:flavors[old.ticket]&&(d===6||old.ticket!=='reentry')?old.ticket:'normal',minutes:[30,60,90].includes(old.minutes)?old.minutes:30,start:old.start&&Number.isFinite(old.start.x)&&Number.isFinite(old.start.y)?old.start:null};
+ visits[d].order=reconcileOrder(old.order,visits[d].fav);
 }
 const visit=()=>visits[day];
 function persist(){try{localStorage.setItem(key,JSON.stringify({day,visits}))}catch{notify('기기 저장 공간을 확인해 주세요. 방문 설정은 이번 실행에만 유지돼요.')}}
@@ -78,6 +84,7 @@ function favoriteButton(id){
 function favorites(button){
  const id=button.dataset.fav;
  const fav=visit().fav,idx=fav.indexOf(id);if(idx>=0)fav.splice(idx,1);else fav.push(id);
+ visit().order=reconcileOrder(visit().order,fav);
  persist();
  const pressed=idx<0;
  button.setAttribute('aria-pressed',String(pressed));
@@ -126,16 +133,30 @@ function tourLink(){
 function tourPage(){
  const top='<a class="back" href="#map">‹ 부스 지도</a><h1>찜한 부스 동선</h1>'+days();
  if(!visit().fav.length)return top+'<p class="empty">'+dayLabel()+'에 찜한 부스가 없어요. 지도에서 원하는 부스를 누른 뒤 ♡ 찜하기를 눌러 주세요.</p><a class="primary" href="#map">부스 고르기</a>';
- return top+'<p class="lede">지도에서 출발할 통로를 누르면 찜한 '+visit().fav.length+'곳의 방문 순서를 계산해요. 마지막 부스에서 동선이 끝나요.</p><p class="routeInfo" id="tourStatus" role="status">'+(visit().start?'저장한 출발점에서 경로를 계산하고 있어요.':'흰색 통로에서 지금 서 있는 위치를 찍어 주세요.')+'</p><div id="mapCanvas">'+mapPanel(true,true)+'</div><div id="tourList"></div><p class="note">지도에 표시된 통로 길이를 기준으로 계산해요. 대기줄과 현장 통제는 반영되지 않아요.</p><div class="actions"><button class="secondary" id="resetStart">출발점 지우기</button><a class="secondary" href="#map">부스 고르기</a></div>';
+ const {fav,order,start}=visit();
+ const controls='<section class="visitOrder"><div class="heading"><h2>방문 순서</h2>'+(fav.length>1?'<button class="secondary" id="editOrder">순서 편집</button>':'')+'</div><div id="orderEditor" hidden></div><div id="orderView">'+(order?'<div class="orderMode"><b>내가 정한 순서</b><button class="bare" id="autoOrder">자동 추천으로 복귀</button></div>':'')+'<div id="tourList">'+(!start&&order?'<ol class="plannedStops">'+order.map(id=>'<li>'+id+' · '+esc(byId.get(id).name)+'</li>').join('')+'</ol>':'')+'</div></div></section>';
+ return top+'<p class="lede">지도에서 출발할 통로를 눌러 찜한 '+fav.length+'곳까지의 경로를 확인하세요.</p><p class="routeInfo" id="tourStatus" role="status">'+(start?'저장한 출발점에서 경로를 계산하고 있어요.':'흰색 통로에서 지금 서 있는 위치를 찍어 주세요.')+'</p><div id="mapCanvas">'+mapPanel(true,true)+'</div>'+controls+'<p class="note">지도에 표시된 통로 길이를 기준으로 계산해요. 대기줄과 현장 통제는 반영되지 않아요.</p><div class="actions"><button class="secondary" id="resetStart">출발점 지우기</button><a class="secondary" href="#map">부스 고르기</a></div>';
+}
+function editVisitOrder(){
+ const editor=app.querySelector('#orderEditor'),view=app.querySelector('#orderView'),edit=app.querySelector('#editOrder');
+ const shown=Array.from(view.querySelectorAll('[data-stop]'),el=>el.dataset.stop);
+ const draft=visit().order||reconcileOrder(shown,visit().fav);
+ view.hidden=true;edit.hidden=true;editor.hidden=false;
+ openOrderEditor(editor,draft,id=>byId.get(id).name,order=>{
+  visit().order=order;persist();render();app.querySelector('#editOrder')?.focus({preventScroll:true});notify(dayLabel()+' 방문 순서를 저장했어요.');
+ },()=>{
+  editor.replaceChildren();editor.hidden=true;view.hidden=false;edit.hidden=false;edit.focus({preventScroll:true});
+ });
+ editor.querySelector('button:not(:disabled)')?.focus({preventScroll:true});
 }
 function paintTourResult({loading,error,plan,showLeg}){
  const status=document.querySelector('#tourStatus'),list=document.querySelector('#tourList');
  list.replaceChildren();
  if(loading||error){status.textContent=error||'찜한 부스 사이의 통로를 계산하고 있어요.';return}
  const {legs,missing,exact}=plan;
- status.textContent=legs.length?legs.length+'곳 · '+(exact?'통로 기준 최단 동선':'추천 동선 · 13곳 이상은 근사 경로'):'이 출발점에서 연결된 부스를 찾지 못했어요.';
+ status.textContent=legs.length?legs.length+'곳 · '+(visit().order?'내가 정한 순서':exact?'통로 기준 최단 동선':'추천 동선 · 13곳 이상은 근사 경로'):'이 출발점에서 연결된 부스를 찾지 못했어요.';
  if(legs.length){
-  list.innerHTML='<div class="heading"><h2>방문 순서</h2><button class="tagBtn" data-leg="-1" aria-pressed="true">전체 경로</button></div><ol class="tourStops">'+legs.map(({id},i)=>'<li><button type="button" class="tourStop" data-leg="'+i+'" aria-pressed="false"><b>'+(i+1)+'</b><span><small>'+(i?legs[i-1].id:'출발점')+' → '+id+'</small><strong>'+esc(byId.get(id).name)+'</strong></span><em>구간 보기</em></button></li>').join('')+'</ol>';
+  list.innerHTML='<button class="tagBtn" data-leg="-1" aria-pressed="true">전체 경로</button><ol class="tourStops">'+legs.map(({id},i)=>'<li data-stop="'+id+'"><button type="button" class="tourStop" data-leg="'+i+'" aria-pressed="false"><b>'+(i+1)+'</b><span><small>'+(i?legs[i-1].id:'출발점')+' → '+id+'</small><strong>'+esc(byId.get(id).name)+'</strong></span><em>구간 보기</em></button></li>').join('')+'</ol>';
   list.onclick=e=>{
    const button=e.target.closest('[data-leg]');if(!button)return;
    list.querySelectorAll('[data-leg]').forEach(el=>el.setAttribute('aria-pressed',String(el===button)));
@@ -170,7 +191,7 @@ function render(){
  document.title=(app.querySelector('h1')?.textContent||'나의 AGF')+' · 오타큐';
  if(page==='home')app.querySelector('.homeGrid .list').insertAdjacentHTML('beforebegin',tourLink());
  if(page==='tour'&&visit().fav.length){
-  mountMap(app.querySelector('#mapCanvas'),{start:visit().start,picking:true,tourIds:visit().fav,notify,onPick:p=>{visit().start=p;persist()},onTour:paintTourResult});
+  mountMap(app.querySelector('#mapCanvas'),{start:visit().start,picking:true,tourIds:visit().order||visit().fav,fixedOrder:!!visit().order,notify,onPick:p=>{visit().start=p;persist()},onTour:paintTourResult});
  }
  if(page==='map'){
   app.querySelector('.filters').insertAdjacentHTML('afterend',tourLink());
@@ -198,6 +219,8 @@ app.addEventListener('click',e=>{
  if(a.fav)favorites(btn);
  if(a.filter){filter=a.filter;app.querySelectorAll('[data-filter]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.filter===filter));results()}
  if(btn.id==='savePack')prepare('SAVE');
+ if(btn.id==='editOrder')editVisitOrder();
+ if(btn.id==='autoOrder'){visit().order=null;persist();render();notify('자동 추천 순서로 돌아왔어요.')}
  if(btn.id==='resetStart'){visit().start=null;persist();render()}
 });
 app.addEventListener('change',e=>{if(e.target.id==='buffer'){visit().minutes=Number(e.target.value);persist();render()}});

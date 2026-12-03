@@ -74,7 +74,11 @@ function recommendedOrder(groups, costs) {
     }
     if (!changed) break;
   }
-  // With the visit order fixed, choose the best continuous sequence of entrances.
+  return chooseEntrances(stops, groups, costs);
+}
+
+// With the visit order fixed, choose the best continuous sequence of entrances.
+function chooseEntrances(stops, groups, costs) {
   let previous = new Map([[0,0]]);
   const parents = [];
   for (const {group} of stops) {
@@ -98,7 +102,7 @@ function recommendedOrder(groups, costs) {
   return stops;
 }
 
-export function planTour(router, start, ids) {
+export function planTour(router, start, ids, fixedOrder = false) {
   const origin = start && router.snap(start.x,start.y);
   if (!origin) throw Error('지도에서 출발할 통로를 다시 선택해 주세요.');
   const originCell = router.indexOf(origin.x,origin.y);
@@ -113,10 +117,12 @@ export function planTour(router, start, ids) {
     if (doors.length) groups.push({id,doors});
     else missing.push(id);
   }
-  const exact = groups.length <= exactLimit;
+  const exact = !fixedOrder && groups.length <= exactLimit;
   if (!groups.length) return {legs:[],missing,exact};
   const costs = cells.map(from => router.costsFrom(from,cells));
-  const stops = exact ? exactOrder(groups,costs) : recommendedOrder(groups,costs);
+  const stops = fixedOrder
+    ? chooseEntrances(groups.map((_, group) => ({group})), groups, costs)
+    : exact ? exactOrder(groups,costs) : recommendedOrder(groups,costs);
   let from = 0;
   const legs = stops.map(({group,door}) => {
     const points = router.leg(cells[from],cells[door]);

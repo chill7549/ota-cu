@@ -67,7 +67,7 @@ export function mapPanel(picking=false,tour=false){
   const hallPicker=picking?'<strong>전시장 배치도</strong>':'<label class="hallPicker">홀 이동 <select aria-label="지도에서 이동할 홀"><option value="">선택</option>'+[1,2,3,4,5].map(n=>'<option value="'+n+'">'+n+'홀</option>').join('')+'</select></label>';
   return '<div class="tools">'+hallPicker+'<div><button data-zoom="out" aria-label="지도 축소">−</button><button data-zoom="in" aria-label="지도 확대">＋</button><button data-zoom="fit" aria-label="전시장 전체 보기">전체</button></div></div><div class="mapport" tabindex="0" aria-label="부스 지도. 확대한 뒤 지도를 밀어 이동할 수 있습니다"><svg xmlns="'+ns+'" viewBox="0 0 1550 914" role="group" aria-label="킨텍스 제1전시장 1~5홀"><image href="assets/floor_2.jpg" width="1550" height="914" preserveAspectRatio="none"/><g class="boothLayer"></g><g class="overlay" pointer-events="none"></g></svg></div>'+legend;
 }
-export async function mountMap(root,{booth,start=null,picking=false,onPick,onBooth,notify,onRoute,tourIds,onTour}){
+export async function mountMap(root,{booth,start=null,picking=false,onPick,onBooth,notify,onRoute,tourIds,fixedOrder=false,onTour}){
   const svg=root.querySelector('svg'),port=root.querySelector('.mapport'),overlay=root.querySelector('.overlay');
   const blocks=boothLayer(svg.querySelector('.boothLayer'),picking);
   let marked;
@@ -149,7 +149,7 @@ export async function mountMap(root,{booth,start=null,picking=false,onPick,onBoo
         plan=data.plan;draw();onTour({plan,showLeg});
       };
       worker.onerror=()=>{if(tourWorker===worker){worker.terminate();tourWorker=null;fail()}};
-      worker.postMessage({start:origin,ids:tourIds});
+      worker.postMessage({start:origin,ids:tourIds,fixedOrder});
     }catch{fail()}
   }
   root.querySelectorAll('[data-zoom]').forEach(b=>b.onclick=()=>size(b.dataset.zoom));

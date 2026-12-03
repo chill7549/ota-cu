@@ -77,6 +77,10 @@ export function makeRouter(bytes, booths) {
       if (distances[id] >= 0 && (end < 0 || distances[id] < distances[end])) end = id;
     }
     if (end < 0) return [];
+    return pathTo(end);
+  }
+
+  function pathTo(end) {
     const turns = [pointOf(end)];
     let direction = 0;
     let current = end;
@@ -91,5 +95,14 @@ export function makeRouter(bytes, booths) {
     return turns.reverse();
   }
 
-  return { snap, route };
+  // Pairwise costs and rendered legs must use the same aisle grid and access points.
+  function costsFrom(cell, cells) {
+    explore(cell);
+    return cells.map(to => distances[to] < 0 ? Infinity : distances[to]);
+  }
+  function leg(from, to) {
+    explore(from);
+    return distances[to] < 0 ? [] : pathTo(to);
+  }
+  return { snap, route, destinations, costsFrom, leg, indexOf };
 }

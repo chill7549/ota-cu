@@ -4,6 +4,12 @@ import {makeRouter} from './routing.js';
 const W=1550,H=914;
 let routerPromise;
 let currentObserver;
+let tourWorker;
+export function unmountMap(){
+  currentObserver?.disconnect();
+  tourWorker?.terminate();
+  tourWorker=null;
+}
 function loadRouter(){
   if(!routerPromise) routerPromise=fetch('./assets/aisles.bin').then(async r=>{
     if(!r.ok)throw Error('통로 지도를 열 수 없어요');
@@ -56,22 +62,41 @@ function boothLayer(layer,picking){
   }
   return blocks;
 }
-export function mapPanel(picking=false){
-  const legend=picking?'<div class="mapLegend"><i>● 출발</i><b>◆ 목적 부스</b><span>보라색 선 · 추천 통로</span></div>':'';
+export function mapPanel(picking=false,tour=false){
+  const legend=picking?'<div class="mapLegend"><i>● 출발</i><b>'+(tour?'숫자 · 방문 순서':'◆ 목적 부스')+'</b><span>보라색 선 · 추천 통로</span></div>':'';
   const hallPicker=picking?'<strong>전시장 배치도</strong>':'<label class="hallPicker">홀 이동 <select aria-label="지도에서 이동할 홀"><option value="">선택</option>'+[1,2,3,4,5].map(n=>'<option value="'+n+'">'+n+'홀</option>').join('')+'</select></label>';
   return '<div class="tools">'+hallPicker+'<div><button data-zoom="out" aria-label="지도 축소">−</button><button data-zoom="in" aria-label="지도 확대">＋</button><button data-zoom="fit" aria-label="전시장 전체 보기">전체</button></div></div><div class="mapport" tabindex="0" aria-label="부스 지도. 확대한 뒤 지도를 밀어 이동할 수 있습니다"><svg xmlns="'+ns+'" viewBox="0 0 1550 914" role="group" aria-label="킨텍스 제1전시장 1~5홀"><image href="assets/floor_2.jpg" width="1550" height="914" preserveAspectRatio="none"/><g class="boothLayer"></g><g class="overlay" pointer-events="none"></g></svg></div>'+legend;
 }
-export async function mountMap(root,{booth,start=null,picking=false,onPick,onBooth,notify,onRoute}){
+export async function mountMap(root,{booth,start=null,picking=false,onPick,onBooth,notify,onRoute,tourIds,onTour}){
   const svg=root.querySelector('svg'),port=root.querySelector('.mapport'),overlay=root.querySelector('.overlay');
   const blocks=boothLayer(svg.querySelector('.boothLayer'),picking);
   let marked;
   let zoom=1,origin=start,chosen=booth,points=[],router;
+  let plan=null,activeLeg=-1;
   const marker=(x,y,color,shape)=>{
     const scale=Math.min(3.5,Math.max(.6,W/(svg.clientWidth||W)));
     const symbol=shape==='start'?'<circle r="5"/>':'<path d="M0 0l-5 -8a6 6 0 1 1 10 0z"/>';
     return '<g transform="translate('+x+' '+y+') scale('+scale+')" fill="'+color+'" stroke="white" stroke-width="1.3">'+symbol+'</g>';
   };
   function draw(){
+    if(tourIds){
+      overlay.replaceChildren();
+      for(const [i,leg] of (plan?.legs||[]).entries()){
+        if(activeLeg!==-1 && activeLeg!==i)continue;
+        overlay.append(svgNode('polyline',{points:leg.points.map(p=>p.x+','+p.y).join(' '),class:'tourLine'}));
+      }
+      const legStart=activeLeg<0?origin:plan.legs[activeLeg].points[0];
+      if(legStart)overlay.insertAdjacentHTML('beforeend',marker(legStart.x,legStart.y,'#ee5131','start'));
+      for(const [i,leg] of (plan?.legs||[]).entries()){
+        if(activeLeg!==-1 && activeLeg!==i)continue;
+        const stop=booths.find(b=>b.id===leg.id);
+        const scale=Math.max(.7,Math.min(4,W/(svg.clientWidth||W)));
+        const pin=svgNode('g',{transform:'translate('+stop.x+' '+stop.y+') scale('+scale+')','class':'tourPin'});
+        pin.append(svgNode('circle',{r:9}),svgNode('text',{y:3.5},String(i+1)));
+        overlay.append(pin);
+      }
+      return;
+    }
     if(marked!==chosen){
       if(marked){const old=blocks.get(marked.id);old.classList.remove('isSelected');if(!picking)old.setAttribute('aria-pressed','false');}
       if(chosen){const next=blocks.get(chosen.id);next.classList.add('isSelected');if(!picking)next.setAttribute('aria-pressed','true');}
@@ -87,6 +112,7 @@ export async function mountMap(root,{booth,start=null,picking=false,onPick,onBoo
     const cx=(port.scrollLeft+port.clientWidth/2)/oldWidth,cy=(port.scrollTop+port.clientHeight/2)/(oldWidth*H/W);
     if(action==='initial')zoom=picking?1:Math.max(1,Math.min(6,W*.90/port.clientWidth));
     else if(action==='hall')zoom=Math.max(1,W/350);
+    else if(action==='leg' && target)zoom=target.zoom;
     else if(action==='fit')zoom=1;
     else if(action==='in')zoom=Math.min(32,zoom*2);
     else if(action==='out')zoom=Math.max(1,zoom/2);
@@ -100,6 +126,32 @@ export async function mountMap(root,{booth,start=null,picking=false,onPick,onBoo
     port.scrollTo((focus?focus.x/W:cx)*w-port.clientWidth/2,(focus?focus.y/H:cy)*w*H/W-port.clientHeight/2);
   }
   size('initial');
+  function showLeg(idx){
+    activeLeg=idx;
+    if(idx<0){size('fit');return}
+    const points=plan.legs[idx].points,stop=booths.find(b=>b.id===plan.legs[idx].id);
+    const xs=[stop.x,...points.map(p=>p.x)],ys=[stop.y,...points.map(p=>p.y)];
+    const left=Math.min(...xs),right=Math.max(...xs),top=Math.min(...ys),bottom=Math.max(...ys);
+    const scale=Math.min((port.clientWidth-32)/Math.max(1,right-left),(Math.min(445,Math.max(250,window.innerHeight*.41))-32)/Math.max(1,bottom-top));
+    size('leg',{x:(left+right)/2,y:(top+bottom)/2,zoom:Math.max(1,Math.min(8,scale*W/port.clientWidth))});
+  }
+  function calculateTour(){
+    if(!tourIds?.length || !origin || !root.isConnected)return;
+    tourWorker?.terminate();plan=null;activeLeg=-1;draw();onTour({loading:true});
+    const fail=()=>onTour({error:'현장 자료 저장 상태를 확인하고 출발점을 다시 찍어 주세요.'});
+    try{
+      const worker=new Worker(new URL('./tour-worker.js',import.meta.url),{type:'module'});
+      tourWorker=worker;
+      worker.onmessage=({data})=>{
+        if(tourWorker!==worker || !root.isConnected)return;
+        worker.terminate();tourWorker=null;
+        if(data.error){onTour(data);return}
+        plan=data.plan;draw();onTour({plan,showLeg});
+      };
+      worker.onerror=()=>{if(tourWorker===worker){worker.terminate();tourWorker=null;fail()}};
+      worker.postMessage({start:origin,ids:tourIds});
+    }catch{fail()}
+  }
   root.querySelectorAll('[data-zoom]').forEach(b=>b.onclick=()=>size(b.dataset.zoom));
   const picker=root.querySelector('.hallPicker select');
   if(picker)picker.onchange=()=>{
@@ -112,7 +164,6 @@ export async function mountMap(root,{booth,start=null,picking=false,onPick,onBoo
     if(Math.abs(svg.clientWidth-width*zoom)>2)size('resize');
     if(!root.isConnected)observer.disconnect();
   }); observer.observe(port);currentObserver=observer;
-  window.addEventListener('hashchange',()=>observer.disconnect(),{once:true});
   function select(target){
     const id=target.closest('[data-booth]')?.dataset.booth;
     if(!id)return;
@@ -125,10 +176,10 @@ export async function mountMap(root,{booth,start=null,picking=false,onPick,onBoo
       if(!router){notify('통로 지도를 준비하고 있어요. 잠시 후 다시 눌러주세요.');return}
       const hit=router.snap(x,y,9);
       if(!hit){notify('부스 사이의 흰색 통로를 눌러주세요. 확대하면 더 정확해요.');return}
-      origin=hit;onPick?.(hit);draw();return;
+      origin=hit;onPick?.(hit);draw();calculateTour();return;
     }
     select(e.target);
   };
-  try{router=await loadRouter();if(root.isConnected)draw()}
-  catch(e){if(root.isConnected)notify(e.message)}
+  try{router=await loadRouter();if(root.isConnected){draw();calculateTour()}}
+  catch(e){if(root.isConnected){if(tourIds)onTour({error:e.message});else notify(e.message)}}
 }

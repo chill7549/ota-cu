@@ -1,7 +1,7 @@
 import {loadCatalog,dayStatus} from './gallery.js';
 import {booths} from './booths.js';
 import {program} from './program.js';
-import {mapPanel,mountMap} from './map.js';
+import {mapPanel,mountMap,unmountMap} from './map.js';
 import {entryPage,foodPage,restaurantPage,food,flavors,external} from './guide.js';
 const app=document.querySelector('#app'),byId=new Map(booths.map(b=>[b.id,b]));
 const key='ota-cu.agf26.visits.v1';
@@ -104,7 +104,35 @@ function mapPage(){
 function routePage(b){
  return '<a class="back" href="#booth/'+b.id+'">‹ 부스 상세</a><h1>부스 길찾기</h1><p class="eyebrow">12월 '+day+'일 '+dayLabel()+'</p><div class="panel"><div class="infoRow"><b>출발</b><span id="origin">'+(visit().start?'지도에서 찍은 위치':'지도에서 선택')+'</span></div><div class="infoRow"><b>도착</b><strong>'+b.id+' · '+esc(b.name)+'</strong></div></div><p class="routeInfo" id="routeText" role="status">지도를 확대하고 지금 서 있는 흰색 통로를 누르세요.</p><div id="mapCanvas">'+mapPanel(true)+'</div><p class="note">주최측 도면의 빈 통로를 따라 부스 가장자리까지 안내해요. 현장 대기줄과 임시 통제선은 현장 안내를 따라주세요.</p><div class="actions"><button class="secondary" id="resetStart">출발점 지우기</button><a class="secondary" href="#map">다른 부스 찾기</a></div>';
 }
+function tourLink(){
+ return '<a class="tourLink" href="#tour">'+icon('map')+'<strong>찜한 부스 동선</strong><span>'+visit().fav.length+'곳 ›</span></a>';
+}
+function tourPage(){
+ const top='<a class="back" href="#map">‹ 부스 지도</a><h1>찜한 부스 동선</h1>'+days();
+ if(!visit().fav.length)return top+'<p class="empty">'+dayLabel()+'에 찜한 부스가 없어요. 부스 상세에서 ♡ 찜하기를 눌러 주세요.</p><a class="primary" href="#map">부스 고르기</a>';
+ return top+'<p class="lede">지도에서 출발할 통로를 누르면 찜한 '+visit().fav.length+'곳의 방문 순서를 계산해요. 마지막 부스에서 동선이 끝나요.</p><p class="routeInfo" id="tourStatus" role="status">'+(visit().start?'저장한 출발점에서 경로를 계산하고 있어요.':'흰색 통로에서 지금 서 있는 위치를 찍어 주세요.')+'</p><div id="mapCanvas">'+mapPanel(true,true)+'</div><div id="tourList"></div><p class="note">지도에 표시된 통로 길이를 기준으로 계산해요. 대기줄과 현장 통제는 반영되지 않아요.</p><div class="actions"><button class="secondary" id="resetStart">출발점 지우기</button><a class="secondary" href="#map">부스 고르기</a></div>';
+}
+function paintTourResult({loading,error,plan,showLeg}){
+ const status=document.querySelector('#tourStatus'),list=document.querySelector('#tourList');
+ list.replaceChildren();
+ if(loading||error){status.textContent=error||'찜한 부스 사이의 통로를 계산하고 있어요.';return}
+ const {legs,missing,exact}=plan;
+ status.textContent=legs.length?legs.length+'곳 · '+(exact?'통로 기준 최단 동선':'추천 동선 · 13곳 이상은 근사 경로'):'이 출발점에서 연결된 부스를 찾지 못했어요.';
+ if(legs.length){
+  list.innerHTML='<div class="heading"><h2>방문 순서</h2><button class="tagBtn" data-leg="-1" aria-pressed="true">전체 경로</button></div><ol class="tourStops">'+legs.map(({id},i)=>'<li><button type="button" class="tourStop" data-leg="'+i+'" aria-pressed="false"><b>'+(i+1)+'</b><span><small>'+(i?legs[i-1].id:'출발점')+' → '+id+'</small><strong>'+esc(byId.get(id).name)+'</strong></span><em>구간 보기</em></button></li>').join('')+'</ol>';
+  list.onclick=e=>{
+   const button=e.target.closest('[data-leg]');if(!button)return;
+   list.querySelectorAll('[data-leg]').forEach(el=>el.setAttribute('aria-pressed',String(el===button)));
+   showLeg(Number(button.dataset.leg));
+   document.querySelector('#mapCanvas').scrollIntoView({block:'center'});
+  };
+ }
+ if(missing.length){
+  const note=document.createElement('p');note.className='note';note.textContent='통로가 연결되지 않아 제외한 부스 · '+missing.map(id=>id+' '+(byId.get(id)?.name||'')).join(', ');list.append(note);
+ }
+}
 function render(){
+ unmountMap();
  const [raw,id]=location.hash.slice(1).split('/');
  page=raw||'home';const b=byId.get(id);
  if((page==='booth'||page==='route')&&!b)page='map';
@@ -113,6 +141,7 @@ function render(){
  switch(page){
  case 'entry':html=entryPage(day,visit().ticket,visit().minutes,days());break;
  case 'map':html=mapPage();break;
+ case 'tour':html=tourPage();break;
  case 'gallery':html='<a class="back" href="#home">‹ 내 방문</a><h1 class="articleTitle">굿즈·참여 보상</h1><p class="lede">방문할 날짜를 선택하고 사진을 눌러 수령 조건을 확인하세요.</p>'+days()+'<official-gallery day="'+day+'"></official-gallery>';break;
  case 'booth':selectedId=id;html=boothPage(b);break;
  case 'route':selectedId=id;html=routePage(b);break;
@@ -120,10 +149,15 @@ function render(){
  default:page='home';html=home();
  }
  app.innerHTML=html;
- const active=['booth','route'].includes(page)?'map':['entry','gallery'].includes(page)?'home':page;
+ const active=['booth','route','tour'].includes(page)?'map':['entry','gallery'].includes(page)?'home':page;
  document.querySelector('#tabs').innerHTML=[['home','내 방문'],['map','부스 지도'],['food','주변 식당']].map(([p,t])=>'<a href="#'+p+'" '+(p===active?'aria-current="page"':'')+'>'+icon(p)+t+'</a>').join('');
  document.title=(app.querySelector('h1')?.textContent||'나의 AGF')+' · 오타큐';
+ if(page==='home')app.querySelector('.homeGrid .list').insertAdjacentHTML('beforebegin',tourLink());
+ if(page==='tour'&&visit().fav.length){
+  mountMap(app.querySelector('#mapCanvas'),{start:visit().start,picking:true,tourIds:visit().fav,notify,onPick:p=>{visit().start=p;persist()},onTour:paintTourResult});
+ }
  if(page==='map'){
+  app.querySelector('.filters').insertAdjacentHTML('afterend',tourLink());
   results();
   mountMap(document.querySelector('#mapCanvas'),{booth:byId.get(selectedId),notify,onBooth:b=>{selectedId=b.id;
     const panel=document.querySelector('#mapCard');

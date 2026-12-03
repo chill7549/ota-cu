@@ -65,3 +65,16 @@ official-gallery{display:block}official-gallery[hidden]{display:none}
 @media(max-width:355px){.fieldTop{flex-wrap:wrap}.fieldTop .days button{padding:4px 12px}}
 .hallPicker{display:flex;align-items:center;gap:8px;color:#504953;font-size:14px}
 .hallPicker select{min-height:44px;padding:0 8px;font-size:16px;background:#fffcf6;border:1px solid #cbc4bf;border-radius:8px}
+.tourLink{display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 14px;margin:10px 0;color:#43297e;background:#f0eaf9;border-radius:8px;text-decoration:none}
+.tourLink span{margin-left:auto;font-size:14px}
+.tourLine{fill:none;stroke:#5025b5;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.tourPin circle{fill:#472590;stroke:white;stroke-width:1.5}
+.tourPin text{text-anchor:middle;fill:white;font:bold 10px sans-serif}
+#tourList:not(:empty){margin:20px 0}
+.tourStops{list-style:none;padding:0;margin:0}
+.tourStop{display:flex;align-items:center;gap:12px;width:100%;min-height:58px;padding:9px 5px;text-align:left;background:transparent;color:inherit;border:0;border-bottom:1px solid #ded8d1}
+.tourStop>b{display:grid;place-items:center;min-width:28px;height:28px;border-radius:50%;background:#472590;color:#fff;font-size:14px}
+.tourStop strong,.tourStop small{display:block}
+.tourStop small,.tourStop em{color:#59505f;font-size:12px;font-style:normal}
+.tourStop em{white-space:nowrap;margin-left:auto}
+.tourStop[aria-pressed=true]{background:#f0eaf9}

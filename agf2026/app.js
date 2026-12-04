@@ -4,6 +4,7 @@ import {program} from './program.js';
 import {fieldTips} from './field-tips.js';
 import {salesFor,salesSearchText} from './sales.js';
 import './contact.js';
+import './reports.js';
 import {mapPanel,mountMap,unmountMap} from './map.js';
 import {diningDestination,diningRoutePage} from './dining-route.js';
 import {openOrderEditor} from './order-editor.js';
@@ -146,16 +147,17 @@ function fieldAdvice(id){
 function foodFromBooth(b){
  return '<button type="button" class="secondary" data-food-from="'+b.id+'">여기서 먹거리 찾기</button>';
 }
+const reportsFor=id=>'<ota-reports day="'+day+'" booth="'+id+'"></ota-reports>';
 function boothPage(b){
  const d=info(b.id),events=activeEvents(b.id);
- return '<a class="back" href="#map">‹ 부스 지도</a><div class="metaLine"><p class="eyebrow">킨텍스 제1전시장 / '+b.id+'</p>'+favoriteButton(b.id)+'</div><h1 class="articleTitle">'+esc(b.name)+'</h1>'+days()+'<div class="actions"><a class="primary" href="#route/'+b.id+'">'+icon('pin')+'이 부스로 길찾기</a>'+foodFromBooth(b)+'</div>'+fieldAdvice(b.id)+'<official-gallery day="'+day+'" booth="'+b.id+'"></official-gallery>'+announcedSales(b.id)+'<section class="section"><h2>굿즈</h2>'+(d.goods.length?d.goods.map(s=>'<div class="infoRow">'+esc(s)+'</div>').join(''):'<p class="empty">'+(hasPhoto(b.id)?'판매·증정 조건은 위 공식 이미지에서 확인하세요.':'저장된 굿즈 안내가 없어요.')+'</p>')+'</section><section class="section"><div class="heading"><h2>현장 이벤트</h2><small>'+dayLabel()+'</small></div>'+(events.length?events.map(e=>'<div class="infoRow">'+esc(e.text)+'</div>').join(''):'<p class="empty">'+(hasPhoto(b.id,'참여 보상')?'참여 보상 조건은 위 공식 이미지에서 확인하세요.':'이날로 확인해 저장한 이벤트가 없어요.')+'</p>')+'</section><div class="sources links">'+d.sources.map(s=>external(s.url,esc(s.label))).join('')+external('https://www.agfkorea.com/event?idx=3','AGF 공식 배치도')+'</div><p class="note">12월 2일 확인 · 재고와 대기 상황은 현장에서 확인해 주세요.</p>';
+ return '<a class="back" href="#map">‹ 부스 지도</a><div class="metaLine"><p class="eyebrow">킨텍스 제1전시장 / '+b.id+'</p>'+favoriteButton(b.id)+'</div><h1 class="articleTitle">'+esc(b.name)+'</h1>'+days()+'<div class="actions"><a class="primary" href="#route/'+b.id+'">'+icon('pin')+'이 부스로 길찾기</a>'+foodFromBooth(b)+'</div>'+reportsFor(b.id)+fieldAdvice(b.id)+'<official-gallery day="'+day+'" booth="'+b.id+'"></official-gallery>'+announcedSales(b.id)+'<section class="section"><h2>굿즈</h2>'+(d.goods.length?d.goods.map(s=>'<div class="infoRow">'+esc(s)+'</div>').join(''):'<p class="empty">'+(hasPhoto(b.id)?'판매·증정 조건은 위 공식 이미지에서 확인하세요.':'저장된 굿즈 안내가 없어요.')+'</p>')+'</section><section class="section"><div class="heading"><h2>현장 이벤트</h2><small>'+dayLabel()+'</small></div>'+(events.length?events.map(e=>'<div class="infoRow">'+esc(e.text)+'</div>').join(''):'<p class="empty">'+(hasPhoto(b.id,'참여 보상')?'참여 보상 조건은 위 공식 이미지에서 확인하세요.':'이날로 확인해 저장한 이벤트가 없어요.')+'</p>')+'</section><div class="sources links">'+d.sources.map(s=>external(s.url,esc(s.label))).join('')+external('https://www.agfkorea.com/event?idx=3','AGF 공식 배치도')+'</div><p class="note">12월 2일 확인 · 재고와 대기 상황은 현장에서 확인해 주세요.</p>';
 }
 function selectedCard(b){
  const d=info(b.id),events=activeEvents(b.id);
  const notes=(items)=>items.map(s=>'<li>'+esc(s)+'</li>').join('');
  return '<header class="fieldHeader"><span class="fieldId">'+b.id+'</span><h2>'+esc(b.name)+'</h2></header>'+
    '<div class="fieldActions">'+favoriteButton(b.id)+'<a class="fieldRoute" href="#route/'+b.id+'">'+icon('pin')+'길찾기</a>'+foodFromBooth(b)+'</div>'+
-   '<p class="fieldIntro">'+esc(b.intro)+'</p>'+fieldAdvice(b.id)+
+   '<p class="fieldIntro">'+esc(b.intro)+'</p>'+reportsFor(b.id)+fieldAdvice(b.id)+
    '<official-gallery field booth="'+b.id+'" day="'+day+'"></official-gallery>'+announcedSales(b.id)+
    '<details class="fieldNotes" '+(!hasPhoto(b.id)&&(events.length||d.goods.length)?'open':'')+'><summary>현장 안내 · '+dayLabel()+'</summary>'+
    (d.goods.length||events.length?'<ul>'+notes([...d.goods,...events.map(e=>e.text)])+'</ul>':'<p>이날의 추가 운영 안내는 아직 확인되지 않았어요.</p>')+'</details>'+
@@ -248,6 +250,9 @@ function render(){
  document.title=(app.querySelector('h1')?.textContent||'나의 AGF')+' · 오타큐';
  if(page==='stage')paintCalendar(day,visit().shows);
  if(page==='home'){
+  const reports=document.createElement('ota-reports');
+  reports.setAttribute('day',day); reports.setAttribute('favorites',visit().fav.join(','));
+  app.querySelector('official-gallery').before(reports);
   const qr=app.querySelector('#webQr');
   app.querySelector('.shareQr').onclick=()=>qr.showModal();
   qr.querySelector('button').onclick=()=>qr.close();
@@ -326,6 +331,6 @@ loadCatalog().then(items=>{
     if(!boothPhotos.has(item.booth))boothPhotos.set(item.booth,[]);
     boothPhotos.get(item.booth).push(item);
   }
-  if(page==='map'){results();document.querySelector('#mapCard').innerHTML=selectedCard(byId.get(selectedId));}
-  if(page==='booth')render();
+  if(page==='map'){results();if(!app.querySelector('ota-reports details[open]'))document.querySelector('#mapCard').innerHTML=selectedCard(byId.get(selectedId));}
+  if(page==='booth'&&!app.querySelector('ota-reports details[open]'))render();
 }).catch(()=>{});

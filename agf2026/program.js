@@ -2,10 +2,10 @@
 const directory = { label: "AGF 공식 참가사 안내", url: "https://www.agfkorea.com/information" };
 
 function exhibitor(goods, activities) {
-  return { goods, events: activities.map(text => ({ text, days: [4, 6] })), sources: [directory] };
+  return { goods, events: activities.map(text => ({ text, days: [4, 5, 6] })), sources: [directory] };
 }
 
-// 금요일(4일)과 일요일(6일)에 볼 수 있는 2026년 12월 2일 기준 참가사 공지.
+// 참가사 공지 기준. 요일별 경품·공연 정보는 대상 날짜를 별도로 표시한다.
 export const program = {
   A03: exhibitor(
     ["체험 특전 · 메타포 ‘검의 시련’ 클리어 기념품"],
@@ -18,6 +18,7 @@ export const program = {
     ],
     events: [
       { text: "대왕 주사위 체험 · 금요일 경품은 증명사진 디자인", days: [4] },
+      { text: "대왕 주사위 체험 · 토요일 경품은 도어 행거", days: [5] },
       { text: "대왕 주사위 체험 · 일요일 경품은 티켓 디자인", days: [6] },
     ],
     sources: [{ label: "요스타 · 스텔라 소라 공식 공지", url: "https://game.naver.com/lounge/stellasora/board/detail/8490248" }],
@@ -28,16 +29,17 @@ export const program = {
       "증정 · 방문 기념품과 스탬프 랠리 경품은 통로 쪽 교환소에서 수령",
     ],
     events: [
-      { text: "체험 · 망치 파워 챌린지, 9초 스톱워치, 떨어지는 성정석 잡기", days: [4, 6] },
-      { text: "전시 · 성도기록실에서 역대 한국 서비스 주년 일러스트 관람", days: [4, 6] },
+      { text: "체험 · 망치 파워 챌린지, 9초 스톱워치, 떨어지는 성정석 잡기", days: [4, 5, 6] },
+      { text: "전시 · 성도기록실에서 역대 한국 서비스 주년 일러스트 관람", days: [4, 5, 6] },
     ],
     sources: [{ label: "넷마블 · 9주년 부스 안내", url: "https://ch.netmarble.com/Games/GameNews/Detail?bbs_code=1005&post_seq=7146" }],
   },
   A08: {
     goods: ["증정 · 홀로라이브 드림즈 부스 한정 전단"],
     events: [
-      { text: "부스 무대에서 홀로라이브 드림즈 미니게임 체험", days: [4, 6] },
+      { text: "부스 무대에서 홀로라이브 드림즈 미니게임 체험", days: [4, 5, 6] },
       { text: "금요일 홀로드리 무대 · 로보코 씨와 AZKi", days: [4] },
+      { text: "토요일 홀로드리 무대 · 시로가네 노엘과 라플라스 다크니스", days: [5] },
       { text: "일요일 홀로드리 무대 · 오토노세 카나데와 토도로키 하지메", days: [6] },
     ],
     sources: [{ label: "홀로라이브 프로덕션 · 부스 특전과 일자별 출연자", url: "https://hololive.hololivepro.com/news/20261127-01-425/" }],
@@ -47,9 +49,9 @@ export const program = {
   A10: {
     goods: ["직원 창작 굿즈는 A존·B존 자판기에서 각각 16개 품목을 판매합니다. 카드로 결제하며 수익금은 전액 기부합니다."],
     events: [
-      {text:"버터 백팩 · 부스 사진을 필수 해시태그와 함께 SNS에 올린 뒤 매직미러에 게시글을 보여 주세요. 1인 1회, 당일 수량 소진 시 종료됩니다.",days:[4,6]},
-      {text:"특특대 우로롱 쿠션 · SNS 인증 참여자 중 매일 17시에 5명 추첨. 부스 전광판과 참여 계정 DM에서 당첨 여부를 확인하세요.",days:[4,6]},
-      {text:"10:00~18:00 매 정각 · 부스 앞 깜짝 타임. 별도 경품 없이 진행되는 현장 프로그램입니다.",days:[4,6]},
+      {text:"버터 백팩 · 부스 사진을 필수 해시태그와 함께 SNS에 올린 뒤 매직미러에 게시글을 보여 주세요. 1인 1회, 당일 수량 소진 시 종료됩니다.",days:[4,5,6]},
+      {text:"특특대 우로롱 쿠션 · SNS 인증 참여자 중 매일 17시에 5명 추첨. 부스 전광판과 참여 계정 DM에서 당첨 여부를 확인하세요.",days:[4,5,6]},
+      {text:"10:00~18:00 매 정각 · 부스 앞 깜짝 타임. 별도 경품 없이 진행되는 현장 프로그램입니다.",days:[4,5,6]},
     ],
     sources: [{label:"트릭컬 공식 라운지 · 굿즈 가격표와 참여 방법",url:"https://game.naver.com/lounge/Trickcal/board/detail/8516317"},
       {label:"트릭컬 공식 X · 현장 품절 안내",url:"https://x.com/Trickcal_Re"}],
@@ -61,16 +63,17 @@ export const program = {
     ],
     events: [
       { text: "카제나 무대 · 마술쇼와 성우 라이브 더빙", days: [4] },
-      { text: "카제나 무대 · 도비비와 CielA의 OST 밴드 공연", days: [6] },
-      { text: "카제나 무대 · ESAI의 DJ 공연과 개발진 소통 행사", days: [4, 6] },
-      { text: "미래시 · 부스 미션 완료 후 선착순으로 코스어와 1분 사인회", days: [4, 6] },
+      { text: "카제나 무대 · 도비비와 CielA의 OST 밴드 공연", days: [5, 6] },
+      { text: "카제나 무대 · Mitsukiyo DJ 공연", days: [5] },
+      { text: "카제나 무대 · ESAI의 DJ 공연과 개발진 소통 행사", days: [4, 5, 6] },
+      { text: "미래시 · 부스 미션 완료 후 선착순으로 코스어와 1분 사인회", days: [4, 5, 6] },
     ],
     sources: [{ label: "스마일게이트 · 현장 프로그램", url: "https://newsroom.smilegate.com/bbs/board.php?bo_table=news&wr_id=2411" }],
   },
   A12: {
     goods: ["브라운더스트2 공식 굿즈 · 품목별 가격은 현장 안내 확인"],
     events: [
-      { text: "3.5주년 크리스마스 타운 테마 부스 운영", days: [4, 6] },
+      { text: "3.5주년 크리스마스 타운 테마 부스 운영", days: [4, 5, 6] },
     ],
     sources: [
       { label: "브라운더스트2 · 크리스마스 타운 공개", url: "https://x.com/BROWNDUST2_KR/status/2123658913665167560" },
@@ -83,10 +86,12 @@ export const program = {
       "이벤트 경품 · 퀴즈 정답자에게 아크릴 스탠드 3종",
     ],
     events: [
-      { text: "11:00–11:50 · 부스 퀴즈 쇼", days: [4, 6] },
-      { text: "12:00–12:30 · 니케 성우 무대", days: [4, 6] },
-      { text: "13:00–13:30 / 16:30–17:00 · 방문 코스플레이어 포토 타임", days: [4, 6] },
-      { text: "승리의 날개호 · 미션 3개 완료 후 럭키드로우 티켓으로 탑승권 추첨", days: [4, 6] },
+      { text: "11:00–11:50 · 부스 퀴즈 쇼", days: [4, 5, 6] },
+      { text: "12:00–12:30 · 니케 성우 무대", days: [4, 5, 6] },
+      { text: "13:00–13:30 · 방문 코스플레이어 포토 타임", days: [4, 5, 6] },
+      { text: "16:30–17:00 · 방문 코스플레이어 추가 포토 타임", days: [4, 6] },
+      { text: "16:30–17:00 · 승리의 날개호 코스프레 미니 퍼레이드", days: [5] },
+      { text: "승리의 날개호 · 미션 3개 완료 후 럭키드로우 티켓으로 탑승권 추첨", days: [4, 5, 6] },
     ],
     sources: [{ label: "승리의 여신: 니케 · 공식 라운지", url: "https://game.naver.com/lounge/nikke/board/detail/8516232" }],
   },
@@ -129,8 +134,9 @@ export const program = {
     goods: ["학산 도서·팬시·웹툰 굿즈·퍼즐은 영수증 1건의 금액에 따라 특전을 증정합니다. 게임 굿즈에는 별도 특전이 적용됩니다."],
     events: [
       { text: "학산 금액별 구매 특전 · 2만 원 이상부터 캔배지 랜덤 증정", days: [4] },
+      { text: "학산 금액별 구매 특전 · 2만 원 이상부터 홀로그램 PVC 카드 랜덤 증정", days: [5] },
       { text: "학산 금액별 구매 특전 · 2만 원 이상부터 캔배지와 PVC 카드를 섞어 랜덤 증정", days: [6] },
-      { text: "학산 1만 원 이상 구매 시 쇼핑백과 아크릴 키링 증정 · 선착순 소진 시 종료", days: [4, 6] },
+      { text: "학산 1만 원 이상 구매 시 쇼핑백과 아크릴 키링 증정 · 선착순 소진 시 종료", days: [4, 5, 6] },
     ],
     sources: [{ label: "학산문화사 · 윈터 페스타 금액별 특전", url: "https://x.com/haksan_comic/status/2123335174859718956" }],
   },
@@ -174,8 +180,10 @@ export const program = {
     ],
     events: [
       { text: "11:00 / 12:30 / 14:30 · 아이바배 주사위 챌린지 예선. 준결승은 16:30", days: [4] },
+      { text: "14:15 · 꿈의 결창 특별 무대 (5A홀 블루 스테이지)", days: [5] },
+      { text: "15:30 · 아이바 아이나 카드 개봉 챌린지 (부스 내, 사전 추첨 당첨자)", days: [5] },
       { text: "12:30 · 아이바 아이나 주사위 챌린지 결승. 참가 시 결승 참가권 필요", days: [6] },
-      { text: "상시 · 카드게임 강습, 뱅드림 공연 의상 전시. 무료 오리지널 카드 만들기는 매일 선착순", days: [4, 6] },
+      { text: "상시 · 카드게임 강습, 뱅드림 공연 의상 전시. 무료 오리지널 카드 만들기는 매일 선착순", days: [4, 5, 6] },
     ],
     sources: [
       { label: "부시로드 · 부스 프로그램", url: "https://bushiroad.com/2026bushiroadexpo_korea_booth_kr" },
@@ -187,8 +195,8 @@ export const program = {
   D05: {
     goods: ["무료 룰렛 경품 · 3SKM 클리어파일 또는 3SKM·VOLTACTION·RhyZyGy 엽서 중 랜덤. 재고 소진 시 종료"],
     events: [
-      {text:"부스 룰렛은 1인 하루 1회. 설문 응답 시 1회 더 도전할 수 있어요.", days:[4,6]},
-      {text:"3SKM·VOLTACTION·RhyZyGy 전시와 3SKM·VOLTACTION 특별 영상 상영", days:[4,6]},
+      {text:"부스 룰렛은 1인 하루 1회. 설문 응답 시 1회 더 도전할 수 있어요.", days:[4,5,6]},
+      {text:"3SKM·VOLTACTION·RhyZyGy 전시와 3SKM·VOLTACTION 특별 영상 상영", days:[4,5,6]},
     ],
     sources:[directory,{label:"ANYCOLOR · 니지산지 부스 특전",url:"https://www.anycolor.co.jp/news/vyrr62oge"}],
   },

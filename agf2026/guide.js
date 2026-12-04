@@ -3,7 +3,7 @@ const dineUrl='https://www.ehyundai.com/newPortal/DP/DN/DN000000_V.do?branchCd=B
 export const flavors={
   normal:{label:'일반권',time:'10:00',place:'킨텍스 제1전시장',desc:'일반 입장 대기열의 위치는 당일 현장 표지와 안내요원을 확인하세요.'},
   fast:{label:'패스트권',time:'09:30',place:'1홀 전용 입구',desc:'제1전시장 1홀 전용 입구에서 패스트권 검표 후 입장합니다.'},
-  reentry:{label:'3일권 재입장',time:'11:00',place:'재입장 전용 입구',desc:'금요일에 받은 3일권 팔찌를 착용한 경우, 일요일 11시부터 추가 검표 없이 재입장할 수 있어요.'}
+  reentry:{label:'3일권 재입장',time:'11:00',place:'재입장 전용 입구',desc:'3일권 팔찌를 이미 착용한 경우, 토·일 11시부터 재입장 전용 입구를 이용할 수 있어요.'}
 };
 export const food=[
  {id:'yangsu',name:'양수면옥',area:'out',kind:'한식 · 정식',place:'현대백화점 킨텍스점 8층',address:'고양시 일산서구 호수로 817',items:['청국장 정식 · 16,000원','함흥냉면 · 14,000원'],img:'meal',source:dineUrl},
@@ -18,13 +18,13 @@ export function external(url,label){
  return '<a href="'+href+'" target="_blank" rel="noopener noreferrer">'+label+' ↗</a>';
 }
 export function gateGuide(day,kind){
- const weekday=day===4?'금요일':'일요일';
+ const weekday={4:'금요일',5:'토요일',6:'일요일'}[day];
  const admission={normal:'일반권 · 10:00부터. 일반 입장 대기열 표지를 따라가세요. 공식 안내에는 일반 입장 홀 번호가 명시되지 않았어요.',fast:'패스트권 · 1홀 전용 입구에서 08:00부터 검표, 09:30부터 입장해요.',reentry:'3일권 팔찌 · 11:00부터 재입장 전용 입구를 이용하세요. 공식 안내에는 재입장 홀 번호가 명시되지 않았어요.'};
- return '<section class="gateGuide"><h3>'+weekday+' 입장·퇴장</h3><dl><dt>입장</dt><dd>'+admission[kind]+'</dd><dt>퇴장</dt><dd><strong>2홀 출구</strong> 앞에 공식 설문 부스가 있어요. 당일 열려 있는 출구는 현장 표지를 확인하세요.</dd></dl>'+(day===6?'<p class="note">레드 스테이지 예매자는 공연 시작 30분 전부터 5B홀 전용 입구에서 검표해요.</p>':'')+'</section>';
+ return '<section class="gateGuide"><h3>'+weekday+' 입장·퇴장</h3><dl><dt>입장</dt><dd>'+admission[kind]+'</dd><dt>퇴장</dt><dd><strong>2홀 출구</strong> 앞에 공식 설문 부스가 있어요. 당일 열려 있는 출구는 현장 표지를 확인하세요.</dd></dl>'+(day!==4?'<p class="note">레드 스테이지 예매자는 공연 시작 30분 전부터 5B홀 전용 입구에서 검표해요.</p>':'')+'</section>';
 }
 export function entryPage(day,kind,minutes,dayButtons){
  const t=flavors[kind],base=Number(t.time.slice(0,2))*60+Number(t.time.slice(3))-minutes,goal=String(Math.floor(base/60)).padStart(2,'0')+':'+String(base%60).padStart(2,'0');
- return '<a class="back" href="#home">‹ 내 방문</a><h1>입장 안내</h1>'+dayButtons+'<div class="segments">'+Object.entries(flavors).filter(([k])=>day===6||k!=="reentry").map(([k,v])=>'<button data-ticket="'+k+'" aria-pressed="'+(kind===k)+'">'+v.label+'</button>').join('')+'</div><p class="eyebrow">12월 '+day+'일 · '+t.label+'</p><h2>'+t.place+'</h2><p class="note">'+t.desc+'</p>'+gateGuide(day,kind)+'<details class="help"><summary>공식 입구 안내도 보기</summary><img class="menuPoster" src="assets/entry-gates.jpg" alt="AGF 공식 입구 안내도. 패스트 1홀, 레드 스테이지 5B홀, 3일권 재입장 운영 시간."></details><a class="bare" href="#map">부스 지도에서 홀 위치 보기 ›</a><section class="section"><div class="heading"><h2>도착 계획</h2><label class="minor">여유 <select id="buffer">'+[30,60,90].map(n=>'<option value="'+n+'" '+(n===minutes?'selected':'')+'>'+n+'분</option>').join('')+'</select></label></div>'+(kind==='fast'?'<div class="infoRow"><b>패스트권 검표 시작</b><time>08:00</time></div>':'')+'<div class="infoRow target"><b>나의 도착 목표</b><time>'+goal+'</time></div><div class="infoRow"><b>'+t.label+' 입장 시작</b><time>'+t.time+'</time></div><p class="note">도착 목표는 선택한 여유 시간을 뺀 개인 계획입니다. 현장 대기 인원에 따라 검표 시간이 달라질 수 있어요.</p></section><div class="links">'+external(ticketUrl,'공식 티켓 안내')+external('https://x.com/AGF_Korea/status/2124774957393576217','패스트 입구 공지')+external('https://x.com/AGF_Korea/status/2127281474982601050','2홀 출구 안내 근거')+external('https://maps.apple.com/?dirflg=w&daddr='+encodeURIComponent('킨텍스 제1전시장, 고양시 일산서구 킨텍스로 217-60'),'현재 위치에서 전시장까지')+'</div>';
+ return '<a class="back" href="#home">‹ 내 방문</a><h1>입장 안내</h1>'+dayButtons+'<div class="segments">'+Object.entries(flavors).filter(([k])=>day!==4||k!=="reentry").map(([k,v])=>'<button data-ticket="'+k+'" aria-pressed="'+(kind===k)+'">'+v.label+'</button>').join('')+'</div><p class="eyebrow">12월 '+day+'일 · '+t.label+'</p><h2>'+t.place+'</h2><p class="note">'+t.desc+'</p>'+gateGuide(day,kind)+'<details class="help"><summary>공식 입구 안내도 보기</summary><img class="menuPoster" src="assets/entry-gates.jpg" alt="AGF 공식 입구 안내도. 패스트 1홀, 레드 스테이지 5B홀, 3일권 재입장 운영 시간."></details><a class="bare" href="#map">부스 지도에서 홀 위치 보기 ›</a><section class="section"><div class="heading"><h2>도착 계획</h2><label class="minor">여유 <select id="buffer">'+[30,60,90].map(n=>'<option value="'+n+'" '+(n===minutes?'selected':'')+'>'+n+'분</option>').join('')+'</select></label></div>'+(kind==='fast'?'<div class="infoRow"><b>패스트권 검표 시작</b><time>08:00</time></div>':'')+'<div class="infoRow target"><b>나의 도착 목표</b><time>'+goal+'</time></div><div class="infoRow"><b>'+t.label+' 입장 시작</b><time>'+t.time+'</time></div><p class="note">도착 목표는 선택한 여유 시간을 뺀 개인 계획입니다. 현장 대기 인원에 따라 검표 시간이 달라질 수 있어요.</p></section><div class="links">'+external(ticketUrl,'공식 티켓 안내')+external('https://x.com/AGF_Korea/status/2124774957393576217','패스트 입구 공지')+external('https://x.com/AGF_Korea/status/2127281474982601050','2홀 출구 안내 근거')+external('https://maps.apple.com/?dirflg=w&daddr='+encodeURIComponent('킨텍스 제1전시장, 고양시 일산서구 킨텍스로 217-60'),'현재 위치에서 전시장까지')+'</div>';
 }
 export function foodPage(area){
  if(area==='in')return hallFood();

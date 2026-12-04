@@ -4,14 +4,15 @@ const boothNames = new Map(booths.map(b => [b.id, b.name]));
 const kinds = ['판매', '참여 보상', '구매 특전'];
 const order = { '참여 보상': 0, '구매 특전': 1, '판매': 2 };
 const gallerySelection = {booth: '', kind: '전체'};
+const eventDays=[4,5,6], weekdays={4:'금',5:'토',6:'일'};
 export function dayStatus(item, day) {
   if (!item.days?.length) return 'unknown';
   if (!item.days.includes(day)) return 'other';
-  return item.days.includes(4) && item.days.includes(6) ? 'both' : 'selected';
+  return eventDays.every(d => item.days.includes(d)) ? 'both' : 'selected';
 }
 function dateLabel(item) {
   if (!item.days?.length) return '요일 미확인';
-  return item.days.filter(d => [4,6].includes(d)).map(d => d===4?'12.04 금':'12.06 일').join(' · ');
+  return eventDays.filter(d => item.days.includes(d)).map(d => '12.0'+d+' '+weekdays[d]).join(' · ');
 }
 let catalog;
 export function loadCatalog() {
@@ -102,8 +103,8 @@ function card(item, showBooth) {
 function displayPhotos(host, list, day, showBooth) {
   host.replaceChildren();
   const groups = [
-    ['selected', day === 4 ? '금요일 보상·상품' : '일요일 보상·상품'],
-    ['both','금·일 공통'],
+    ['selected', weekdays[day]+'요일 보상·상품'],
+    ['both','금·토·일 공통'],
     ['unknown','요일 미확인']
   ];
   for (const [status, title] of groups) {
@@ -128,9 +129,8 @@ function displayPhotos(host, list, day, showBooth) {
     host.append(section);
   }
   if (!host.children.length) {
-    const otherDay = day === 4 ? '일요일' : '금요일';
     host.append(element('p','empty', list.length
-      ? '이 조건의 사진은 '+otherDay+'에 있어요. 위에서 방문 날짜를 바꿔 확인하세요.'
+      ? '이 조건의 사진은 다른 날짜에 있어요. 위에서 방문 날짜를 바꿔 확인하세요.'
       : '선택한 조건에 해당하는 이미지가 없어요.'));
   }
 }
@@ -141,7 +141,8 @@ class OfficialGallery extends HTMLElement {
       const items = await loadCatalog();
       if (!this.isConnected) return;
       const booth = this.getAttribute('booth');
-      const day = Number(this.getAttribute('day')) === 6 ? 6 : 4;
+      const selected = Number(this.getAttribute('day'));
+      const day = eventDays.includes(selected) ? selected : 4;
       const entries = booth ? items.filter(i => i.booth === booth) : items;
       if (this.hasAttribute('field')) {
         const today=entries.filter(i=>dayStatus(i,day)!=='other');

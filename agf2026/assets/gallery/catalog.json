@@ -196,7 +196,11 @@
     "src": "assets/gallery/a04-shop.webp",
     "source": "https://game.naver.com/lounge/stellasora/board/detail/8490248",
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfODQg/MDAxNzk1MDcyNDIzMDU5.mq8uhTWgL2VMZQ7dzH77HEpfJiqRLhmb_ppCBaMnTyQg.AsOfslhkQMxNqP6B-tWt7jHS51qN1SqwhdNajCnt0qQg.JPEG/%E5%B1%95%E5%8C%BA%E5%86%85%E5%AE%B9%E4%B8%80%E8%A7%882.jpg?type=w1678",
-    "days": null
+    "days": [
+      4,
+      5,
+      6
+    ]
   },
   {
     "booth": "A04",
@@ -206,7 +210,11 @@
     "src": "assets/gallery/a04-bonus.webp",
     "source": "https://game.naver.com/lounge/stellasora/board/detail/8490248",
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfODQg/MDAxNzk1MDcyNDIzMDU5.mq8uhTWgL2VMZQ7dzH77HEpfJiqRLhmb_ppCBaMnTyQg.AsOfslhkQMxNqP6B-tWt7jHS51qN1SqwhdNajCnt0qQg.JPEG/%E5%B1%95%E5%8C%BA%E5%86%85%E5%AE%B9%E4%B8%80%E8%A7%882.jpg?type=w1678",
-    "days": null
+    "days": [
+      4,
+      5,
+      6
+    ]
   },
   {
     "booth": "A04",
@@ -218,6 +226,18 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfMTQ3/MDAxNzk1MDcyNDIzMTk1.hrbRkZAIaWWp5FLhomBCk3ck8YWErLqsx9txg0EQ7S0g.NRZbq-6uzReKvfKUQLq7_bt_T_TtSkG7vWwTGAU6Xiwg.PNG/%E5%B1%95%E5%8C%BA%E5%86%85%E5%AE%B9%E4%B8%80%E8%A7%881(%E6%94%B9).png?type=w1678",
     "days": [
       4
+    ]
+  },
+  {
+    "booth": "A04",
+    "title": "대왕 주사위 · 도어 행거 경품",
+    "kind": "참여 보상",
+    "condition": "12월 5일 주사위 체험 경품. 일일 준비 수량이 소진되면 조기 종료될 수 있어요.",
+    "src": "assets/gallery/new-a04-saturday.webp",
+    "source": "https://game.naver.com/lounge/stellasora/board/detail/8490248",
+    "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfMTQ3/MDAxNzk1MDcyNDIzMTk1.hrbRkZAIaWWp5FLhomBCk3ck8YWErLqsx9txg0EQ7S0g.NRZbq-6uzReKvfKUQLq7_bt_T_TtSkG7vWwTGAU6Xiwg.PNG/%E5%B1%95%E5%8C%BA%E5%86%85%E5%AE%B9%E4%B8%80%E8%A7%881(%E6%94%B9).png?type=w1678",
+    "days": [
+      5
     ]
   },
   {
@@ -240,7 +260,11 @@
     "src": "assets/gallery/new-a04-bag.webp",
     "source": "https://game.naver.com/lounge/stellasora/board/detail/8490248",
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfMTQ3/MDAxNzk1MDcyNDIzMTk1.hrbRkZAIaWWp5FLhomBCk3ck8YWErLqsx9txg0EQ7S0g.NRZbq-6uzReKvfKUQLq7_bt_T_TtSkG7vWwTGAU6Xiwg.PNG/%E5%B1%95%E5%8C%BA%E5%86%85%E5%AE%B9%E4%B8%80%E8%A7%881(%E6%94%B9).png?type=w1678",
-    "days": null
+    "days": [
+      4,
+      5,
+      6
+    ]
   },
   {
     "booth": "A04",
@@ -250,7 +274,11 @@
     "src": "assets/gallery/new-a04-fan.webp",
     "source": "https://game.naver.com/lounge/stellasora/board/detail/8490248",
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMTlfMTQ3/MDAxNzk1MDcyNDIzMTk1.hrbRkZAIaWWp5FLhomBCk3ck8YWErLqsx9txg0EQ7S0g.NRZbq-6uzReKvfKUQLq7_bt_T_TtSkG7vWwTGAU6Xiwg.PNG/%E5%B1%95%E5%8C%BA%E5%86%85%E5%AE%B9%E4%B8%80%E8%A7%881(%E6%94%B9).png?type=w1678",
-    "days": null
+    "days": [
+      4,
+      5,
+      6
+    ]
   },
   {
     "booth": "A05",
@@ -440,6 +468,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMjE5/MDAxNzk1NzY4MzU3NDI4.ToVmLQWw2jC03_Jkxg2xA6Leqc1ldRcVJnUkYfYZsfAg.xyDsfervZsxr3fiK5G_qvGtqIOmo85E-A6M0gz3guYEg.PNG/4.png?type=w1678",
     "days": [
       4,
+      5,
       6
     ]
   },
@@ -453,6 +482,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMjUw/MDAxNzk1NzY4MzYxMTcw.K1BvTfvsz0wVlB-jJayentKInilgJDeQUwDa7hXD18Mg.iURCScyDQiKWLXTlbu5-J512MISdRMf6HFnj1hc5Ocsg.PNG/5.png?type=w1678",
     "days": [
       4,
+      5,
       6
     ]
   },
@@ -466,6 +496,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "A"
@@ -480,6 +511,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "A"
@@ -494,6 +526,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "A"
@@ -508,6 +541,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "A"
@@ -522,6 +556,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "A"
@@ -536,6 +571,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "A"
@@ -550,6 +586,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "A"
@@ -564,6 +601,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "A"
@@ -578,6 +616,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "A"
@@ -592,6 +631,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "A"
@@ -606,6 +646,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "A"
@@ -620,6 +661,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "A"
@@ -634,6 +676,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "A"
@@ -648,6 +691,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "A"
@@ -662,6 +706,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "A"
@@ -676,6 +721,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "A"
@@ -690,6 +736,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "B"
@@ -704,6 +751,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "B"
@@ -718,6 +766,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "B"
@@ -732,6 +781,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "B"
@@ -746,6 +796,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "B"
@@ -760,6 +811,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "B"
@@ -774,6 +826,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "B"
@@ -788,6 +841,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "B"
@@ -802,6 +856,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "B"
@@ -816,6 +871,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "B"
@@ -830,6 +886,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "B"
@@ -844,6 +901,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "B"
@@ -858,6 +916,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "B"
@@ -872,6 +931,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "B"
@@ -886,6 +946,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "B"
@@ -900,6 +961,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTky/MDAxNzk1NzY4MzQ2ODgx.jl75SMYKaFEQdvmAPqr9xC74CQaqK1ZFCwZnDe_9_K8g.F2YWCwJ4A-cIfJv-hUJhUGgN2GOEPl-A35gcwoO4ydUg.PNG/3.png",
     "days": [
       4,
+      5,
       6
     ],
     "zone": "B"
@@ -1144,6 +1206,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMjg5/MDAxNzk1NzYzMjgzMTU3.6xn60hMy4N6sS01-OeDEeF1XoQ2SjcXK8p9nfMrZsdgg.lPsZNIOFFrS4oj2Eqor3zEhFZVoIQsI4UtZVI2rUt8wg.PNG/19._AGF2026_%EA%B5%BF%EC%A6%88_%EB%9D%BC%EC%9D%B8%EC%97%85.png?type=w1678",
     "days": [
       4,
+      5,
       6
     ]
   },
@@ -1157,6 +1220,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfNSAg/MDAxNzk1NzYzNjY1NjYy.w2fviwSR8TXVhnl8nb1yPK_ZF-bU6h4jERZQ_KRQY2gg.465nIz3qQrYvxc6jSd9RA3uiWLwOma7O0mhrJJGKUngg.JPEG/6._AGF2026_%EC%8A%A4%ED%83%AC%ED%94%84_%EB%AF%B8%EC%85%98_%EB%B3%B4%EC%83%81_%EC%95%88%EB%82%B4(%EB%A6%AC%EC%82%AC%EC%9D%B4%EC%A7%95).jpg?type=w1678",
     "days": [
       4,
+      5,
       6
     ]
   },
@@ -1170,6 +1234,7 @@
     "original": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMjU0/MDAxNzk1NzYzOTIwNzYz.ZOOgjq8bHVdWHbv071SqL4fDuu6WnFp77iz3CwiZgE0g.SA3Ql3M4SOA_dC9w71wV9lw7QDVnrrrRBKgq_E5kUpkg.JPEG/15._AGF2026_%ED%80%B4%EC%A6%88%EC%87%BC_rs.jpg?type=w1678",
     "days": [
       4,
+      5,
       6
     ]
   },
@@ -1182,6 +1247,7 @@
     "source": "https://x.com/Team_Tetrapod/status/2127342859460461037",
     "original": "https://pbs.twimg.com/media/HX4JD84b0AAYy9K.jpg",
     "days": [
+      5,
       6
     ]
   },
@@ -1195,6 +1261,7 @@
     "original": "https://pbs.twimg.com/media/HX4JD84b0AAYy9K.jpg",
     "days": [
       4,
+      5,
       6
     ]
   },
@@ -1793,6 +1860,24 @@
   },
   {
     "booth": "B03",
+    "title": "학산 윈터 페스타 · 홀로그램 PVC 카드",
+    "kind": "구매 특전",
+    "condition": "토요일은 PVC 카드를 랜덤으로 증정. 학산 도서·팬시·웹툰 굿즈·퍼즐 대상. 영수증 1건 기준 2만 원 1종, 5만 원 3종, 9만 원 5종, 13만 원 7종, 18만 원 10종, 20만 원 12종. 선착순 소진 시 종료. 게임 굿즈는 별도 특전.",
+    "src": "assets/gallery/new-b03-haksan-5.webp",
+    "source": "https://x.com/haksan_comic/status/2123335174859718956",
+    "original": "https://pbs.twimg.com/media/HXeZ7S0a4AAjS-l.jpg?name=orig",
+    "originals": [
+      "https://pbs.twimg.com/media/HXeZ7SybsAAPikz.jpg?name=orig",
+      "https://pbs.twimg.com/media/HXeZ7S0a4AAjS-l.jpg?name=orig",
+      "https://pbs.twimg.com/media/HXeZ7QLa4AATZVA.jpg?name=orig",
+      "https://pbs.twimg.com/media/HXeZ7SyagAAwerG.jpg?name=orig"
+    ],
+    "days": [
+      5
+    ]
+  },
+  {
+    "booth": "B03",
     "title": "학산 윈터 페스타 · 캔배지 또는 PVC 카드",
     "kind": "구매 특전",
     "condition": "캔배지와 PVC 카드를 섞어 랜덤으로 증정. 학산 도서·팬시·웹툰 굿즈·퍼즐 대상. 영수증 1건 기준 2만 원 1종, 5만 원 3종, 9만 원 5종, 13만 원 7종, 18만 원 10종, 20만 원 12종. 선착순 소진 시 종료. 게임 굿즈는 별도 특전.",
@@ -1819,6 +1904,7 @@
     "original": "https://pbs.twimg.com/media/HYcYkD2a4AAlqPp.jpg?name=orig",
     "days": [
       4,
+      5,
       6
     ]
   },
@@ -1832,6 +1918,7 @@
     "original": "https://pbs.twimg.com/media/HYcYkD3aQAAuVHL.jpg?name=orig",
     "days": [
       4,
+      5,
       6
     ]
   },
@@ -3245,6 +3332,7 @@
     "original": "https://pbs.twimg.com/media/HWKax6tbEAARBvp.jpg?name=orig",
     "days": [
       4,
+      5,
       6
     ]
   },
@@ -3258,6 +3346,7 @@
     "original": "https://pbs.twimg.com/media/HWKax6tbEAARBvp.jpg?name=orig",
     "days": [
       4,
+      5,
       6
     ]
   },
@@ -3271,6 +3360,7 @@
     "original": "https://pbs.twimg.com/media/HWKax6tbEAARBvp.jpg?name=orig",
     "days": [
       4,
+      5,
       6
     ]
   },

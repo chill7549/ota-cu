@@ -10,16 +10,18 @@ import {entryPage,foodPage,restaurantPage,food,flavors,external,gateGuide} from 
 const app=document.querySelector('#app'),byId=new Map(booths.map(b=>[b.id,b]));
 const key='ota-cu.agf26.visits.v1';
 let state={};try{state=JSON.parse(localStorage.getItem(key))||{}}catch{}
-const seoulDay=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',day:'numeric'}).format(new Date());
-let day=[4,6].includes(state.day)?state.day:(+seoulDay===6?6:4);
+const eventDays=[4,5,6], weekdays={4:'금',5:'토',6:'일'}, weekdaysEn={4:'FRI',5:'SAT',6:'SUN'};
+const dateParts=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'numeric',day:'numeric'}).formatToParts(new Date()).map(({type,value})=>[type,Number(value)]));
+const seoulDay=dateParts.year===2026&&dateParts.month===12?dateParts.day:0;
+let day=eventDays.includes(state.day)?state.day:(eventDays.includes(seoulDay)?seoulDay:4);
 const visits=state.visits&&typeof state.visits==='object'?state.visits:{};
 function reconcileOrder(order,favorites){
  if(!Array.isArray(order)||!favorites.length)return null;
  return [...new Set([...order.filter(id=>favorites.includes(id)),...favorites])];
 }
-for(const d of [4,6]){
+for(const d of eventDays){
  const old=visits[d]||{};
- visits[d]={fav:Array.isArray(old.fav)?old.fav.filter(id=>byId.has(id)):[],ticket:flavors[old.ticket]&&(d===6||old.ticket!=='reentry')?old.ticket:'normal',minutes:[30,60,90].includes(old.minutes)?old.minutes:30,start:old.start&&Number.isFinite(old.start.x)&&Number.isFinite(old.start.y)?old.start:null};
+ visits[d]={fav:Array.isArray(old.fav)?old.fav.filter(id=>byId.has(id)):[],ticket:flavors[old.ticket]&&(d!==4||old.ticket!=='reentry')?old.ticket:'normal',minutes:[30,60,90].includes(old.minutes)?old.minutes:30,start:old.start&&Number.isFinite(old.start.x)&&Number.isFinite(old.start.y)?old.start:null};
  visits[d].order=reconcileOrder(old.order,visits[d].fav);
  visits[d].shows=Array.isArray(old.shows)?old.shows:[];
  visits[d].notified=Array.isArray(old.notified)?old.notified:[];
@@ -34,7 +36,7 @@ function notify(text){
 const paths={home:'<path d="m3 10 9-7 9 7v10h-6v-6H9v6H3z"/>',map:'<path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17m6-14v17"/>',food:'<path d="M4 3v6c0 4 6 4 6 0V3M7 3v18m10 0V3c-5 3-5 10 0 10"/>',pin:'<path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/>',ticket:'<path d="M3 6h18v4a2 2 0 0 0 0 4v4H3v-4a2 2 0 0 0 0-4zM15 7v3m0 4v3"/>',search:'<circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>'};
 const icon=n=>'<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">'+paths[n]+'</svg>';
 const esc=str=>String(str??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const days=()=>'<div class="days" aria-label="방문 날짜">'+[4,6].map(d=>'<button data-day="'+d+'" aria-pressed="'+(day===d)+'">12.0'+d+' '+(d===4?'금':'일')+'</button>').join('')+'</div>';
+const days=()=>'<div class="days" aria-label="방문 날짜">'+eventDays.map(d=>'<button data-day="'+d+'" aria-pressed="'+(day===d)+'">12.0'+d+' '+weekdays[d]+'</button>').join('')+'</div>';
 const boothPhotos=new Map();
 function hasPhoto(id,kind) {
  return (boothPhotos.get(id)||[]).some(item=>dayStatus(item,day)!=='other' && (!kind||item.kind===kind));
@@ -46,11 +48,11 @@ function announcedSales(id){
  return '<section class="section"><h2>판매 안내</h2><p class="minor">참가사 공지 기준 · 당일 재고와 가격은 현장에서 확인해 주세요.</p>'+groups.map(group=>'<div class="saleGroup"><h3>'+esc(group.zone)+'</h3><ul>'+group.items.map(item=>'<li>'+esc(item)+'</li>').join('')+'</ul>'+(group.note?'<p class="minor">'+esc(group.note)+'</p>':'')+external(group.source,'참가사 공지')+'</div>').join('')+'</section>';
 }
 const activeEvents=id=>info(id).events.filter(e=>e.days.includes(day));
-const dayLabel=()=>day===4?'금요일':'일요일';
+const dayLabel=()=>weekdays[day]+'요일';
 const row=(b,sub)=>'<a class="record" href="#booth/'+b.id+'"><b class="code">'+b.id+'</b><span><strong>'+esc(b.name)+'</strong><small>'+esc(sub||b.aliases||'부스 상세 보기')+'</small></span></a>';
 let page,selectedId='A33',query='',filter='전체',area='out',saved=false,saveText='기기 저장 상태 확인 중…',working=false;
 function storageSection(){
- return '<div class="heading"><h2>아이폰에 저장</h2><span class="minor"><i class="statusDot '+(saved?'ready':'')+'"></i>'+(saved?'준비 완료':'현장 자료')+'</span></div><div class="panel"><h3>금·일 오프라인 팩</h3><p class="saveLine">공식 지도 · 107개 부스 · 굿즈와 보상 이미지 · 도보 통로</p><p class="saveState" role="status">'+esc(saveText)+'</p><button class="secondary wide" id="savePack" '+(working?'disabled':'')+'>'+(working?'준비 중…':saved?'저장 상태 다시 확인':'현장 자료 저장')+'</button></div><details class="help"><summary>아이폰 홈 화면에 추가하는 방법</summary><p>Safari에서 이 주소를 연 뒤 공유 → 홈 화면에 추가를 선택하세요. 홈 화면의 오타큐를 온라인에서 한 번 열고 ‘오프라인 사용 가능’을 확인해 주세요.</p></details>';
+ return '<div class="heading"><h2>아이폰에 저장</h2><span class="minor"><i class="statusDot '+(saved?'ready':'')+'"></i>'+(saved?'준비 완료':'현장 자료')+'</span></div><div class="panel"><h3>금·토·일 오프라인 팩</h3><p class="saveLine">공식 지도 · 107개 부스 · 굿즈와 보상 이미지 · 도보 통로</p><p class="saveState" role="status">'+esc(saveText)+'</p><button class="secondary wide" id="savePack" '+(working?'disabled':'')+'>'+(working?'준비 중…':saved?'저장 상태 다시 확인':'현장 자료 저장')+'</button></div><details class="help"><summary>아이폰 홈 화면에 추가하는 방법</summary><p>Safari에서 이 주소를 연 뒤 공유 → 홈 화면에 추가를 선택하세요. 홈 화면의 오타큐를 온라인에서 한 번 열고 ‘오프라인 사용 가능’을 확인해 주세요.</p></details>';
 }
 function paintStorage(){
  const el=document.querySelector('#offline');if(el){const open=el.querySelector('details')?.open;el.innerHTML=storageSection();el.querySelector('details').open=!!open}
@@ -84,7 +86,7 @@ async function prepare(command='STATUS'){
 }
 function home(){
  const v=visit(),t=flavors[v.ticket];
- return '<h1>나의 AGF</h1>'+days()+'<section class="ticket"><div class="copy"><strong>AGF<span>2026</span></strong><b>킨텍스 제1전시장 · 1–5홀</b></div><img alt="" src="assets/visitor.webp"><div class="stub">12.0'+day+' / '+(day===4?'FRI':'SUN')+'</div></section><a class="rowlink" href="#entry"><span class="iconTile">'+icon('ticket')+'</span><span><strong>입장 안내</strong><small>'+t.label+' · '+t.time+' 입장</small></span><b class="push">›</b></a><official-gallery preview day="'+day+'"></official-gallery><div class="homeGrid"><section class="section"><div class="heading"><h2>찜한 부스</h2><span class="minor">'+dayLabel()+' · '+v.fav.length+'곳</span></div><div class="list">'+(v.fav.length?v.fav.map(id=>row(byId.get(id),'상세 정보와 길찾기')).join(''):'<p class="empty">가고 싶은 부스에서 ‘찜하기’를 누르면 여기에 모여요.</p>')+'</div><a class="primary wide subtitle" href="#map">'+icon('map')+'부스 지도 열기</a></section><section id="offline" class="section">'+storageSection()+'</section></div>';
+ return '<h1>나의 AGF</h1>'+days()+'<section class="ticket"><div class="copy"><strong>AGF<span>2026</span></strong><b>킨텍스 제1전시장 · 1–5홀</b></div><img alt="" src="assets/visitor.webp"><div class="stub">12.0'+day+' / '+weekdaysEn[day]+'</div></section><a class="rowlink" href="#entry"><span class="iconTile">'+icon('ticket')+'</span><span><strong>입장 안내</strong><small>'+t.label+' · '+t.time+' 입장</small></span><b class="push">›</b></a><official-gallery preview day="'+day+'"></official-gallery><div class="homeGrid"><section class="section"><div class="heading"><h2>찜한 부스</h2><span class="minor">'+dayLabel()+' · '+v.fav.length+'곳</span></div><div class="list">'+(v.fav.length?v.fav.map(id=>row(byId.get(id),'상세 정보와 길찾기')).join(''):'<p class="empty">가고 싶은 부스에서 ‘찜하기’를 누르면 여기에 모여요.</p>')+'</div><a class="primary wide subtitle" href="#map">'+icon('map')+'부스 지도 열기</a></section><section id="offline" class="section">'+storageSection()+'</section></div>';
 }
 const favoriteLabel=pressed=>pressed?'♥ 찜 해제':'♡ 찜하기';
 function favoriteButton(id){
@@ -231,7 +233,7 @@ function render(){
 app.addEventListener('click',e=>{
  const btn=e.target.closest('button');if(!btn)return;
  const a=btn.dataset;
- if(a.day){day=Number(a.day);persist();render()}
+ if(eventDays.includes(Number(a.day))){day=Number(a.day);persist();render()}
  if(a.ticket){visit().ticket=a.ticket;persist();render()}
  if(a.area){area=a.area;const hash=area==='in'?'#food/hall':'#food';if(location.hash===hash)render();else location.hash=hash}
  if(a.fav)favorites(btn);

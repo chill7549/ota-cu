@@ -3,7 +3,7 @@ import { program } from './program.js';
 import { salesFor } from './sales.js';
 
 export const boothNames = new Map(booths.map(b => [b.id,b.name]));
-export const kinds = {wait:'대기 시간', stock:'굿즈 품절', event:'이벤트 접수 마감'};
+export const kinds = {wait:'대기 시간', stock:'굿즈 품절', event:'이벤트 접수 마감', note:'자유 입력'};
 export function eventDay(time) {
   const iso = new Date(time + 9 * 3600000).toISOString().slice(0,10);
   return ['2026-12-04','2026-12-05','2026-12-06'].includes(iso) ? Number(iso.slice(-2)) : 0;

@@ -8,12 +8,18 @@ function element(tag,text,className){
   if(className)el.className=className;
   return el;
 }
-function selectField(form,label,name,options){
-  const field=element('label',label),select=document.createElement('select');
-  select.name=name;
-  for(const [value,text] of options)select.add(new Option(text,value));
-  field.append(select);form.append(field);
-  return select;
+function choices(parent, caption, options, select, className){
+  const field=element('fieldset',undefined,className);
+  field.append(element('legend',caption));
+  const group=element('div',undefined,'reportChoices');
+  const buttons=options.map(([value,label])=>{
+    const button=element('button',label,'reportChoice');
+    button.type='button';button.value=String(value);button.setAttribute('aria-pressed','false');
+    button.onclick=()=>{mark(value);select(value)};
+    group.append(button);return button;
+  });
+  function mark(value){for(const b of buttons)b.setAttribute('aria-pressed',String(b.value===String(value)))}
+  field.append(group);parent.append(field);return mark;
 }
 function cache(day){try{return JSON.parse(localStorage.getItem(cacheKey(day)))}catch{return null}}
 async function request(day,report){
@@ -72,7 +78,7 @@ class Reports extends HTMLElement{
     this.list.replaceChildren();
     for(const r of this.data?.recent||[]){
       if(!this.ids.has(r.booth)||!Object.hasOwn(kinds,r.kind)||r.last<=now-3600000||eventDay(r.last)!==this.day)continue;
-      const name=targets(r.booth,this.day,r.kind)[r.target];
+      const name=r.kind==='note'?r.text:targets(r.booth,this.day,r.kind)[r.target];
       if(!name)continue;
       const li=element('li'),head=element('strong',r.kind==='wait'?'대기 '+r.value+'분':kinds[r.kind]);
       if(!this.booth){const a=element('a',r.booth+' '+boothNames.get(r.booth));a.href='#booth/'+r.booth;li.append(a);}
@@ -80,36 +86,74 @@ class Reports extends HTMLElement{
       this.list.append(li);
     }
     if(this.ids.size&&!this.list.children.length)this.list.append(element('li',this.data?'최근 1시간에 표시할 제보가 없어요.':online&&reportsUrl&&!this.failed?'제보를 불러오는 중…':'받아 둔 제보가 없어요.','reportEmpty'));
-    if(this.send)this.send.disabled=this.sending||!online||!reportsUrl||eventDay(now)!==this.day;
-    if(this.hint)this.hint.textContent=eventDay(now)!==this.day?'선택한 날짜의 행사 당일에 제보할 수 있어요.':!online?'인터넷에 연결하면 제보할 수 있어요.':'지금 현장에서 확인한 내용을 선택해 주세요.';
+    if(this.send)this.send.disabled=!this.valid?.()||this.sending||!online||!reportsUrl||eventDay(now)!==this.day;
+    if(this.hint)this.hint.textContent=eventDay(now)!==this.day?'선택한 날짜의 행사 당일에 제보할 수 있어요.':!online?'인터넷에 연결하면 제보할 수 있어요.':'';
   }
   makeForm(){
-    const details=document.createElement('details'),form=document.createElement('form');
-    details.append(element('summary','현장 상황 제보하기'),form);
-    this.hint=element('p','','minor');form.append(this.hint);
-    const type=selectField(form,'제보 유형','kind',Object.entries(kinds));
-    const target=selectField(form,'대상','target',[]);
-    const value=selectField(form,'대기 시간','value',Array.from({length:73},(_,i)=>[i*5,i*5+'분']));
-    const change=()=>{
-      target.replaceChildren(...targets(this.booth,this.day,type.value).map((t,i)=>new Option(t,i)));
-      value.parentElement.hidden=type.value!=='wait';value.value='15';this.ticket=null;
-    };
-    change();type.onchange=change;form.oninput=()=>{this.ticket=null;};
+    const form=element('form'),fields=element('fieldset'),body=element('div',undefined,'reportBody');
+    const actions=element('div',undefined,'reportActions'),result=element('p','','minor');
+    const state={kind:null,target:0,minutes:15,text:''};
+    let input;
+    this.hint=element('p','','minor');
     this.send=element('button','제보 등록','primary');this.send.type='submit';
-    const result=element('p','','minor');result.setAttribute('role','status');
-    form.append(this.send,result);this.append(details);
+    result.setAttribute('role','status');
+    actions.append(this.send);body.hidden=actions.hidden=true;
+    const redrawValidity=()=>{
+      this.ticket=null;
+      this.paint();
+    };
+    this.valid=()=>Boolean(state.kind) && (state.kind==='note'?Boolean(state.text.trim()):
+      state.kind==='wait'?Boolean(input?.value)&&input.validity.valid:true);
+    const chooseType=(kind,focus=true)=>{
+      state.kind=kind;state.target=0;this.setAttribute('data-editing','');
+      result.textContent='';body.replaceChildren();body.hidden=actions.hidden=false;
+      if(kind==='note'){
+        const label=element('label','현장 상황');
+        input=element('textarea');input.name='text';input.maxLength=120;input.rows=3;input.required=true;
+        input.placeholder='예: 시연 대기 줄이 부스 오른쪽으로 옮겨졌어요.';
+        input.value=state.text;
+        const meta=element('div',undefined,'reportTextMeta');
+        const count=element('span',state.text.length+' / 120');
+        meta.append(element('span','다른 방문자에게 공개됩니다.'),count);
+        input.oninput=()=>{state.text=input.value;count.textContent=state.text.length+' / 120';redrawValidity()};
+        label.append(input);body.append(label,meta);if(focus)input.focus({preventScroll:true});
+      }else{
+        const options=targets(this.booth,this.day,kind);
+        const caption={wait:'대기 줄',stock:'품절된 굿즈',event:'마감된 이벤트'}[kind];
+        const mark=choices(body,caption,options.map((text,i)=>[i,text]),value=>{state.target=value;redrawValidity()},'reportTargets');
+        mark(0);
+        if(kind==='wait'){
+          const label=element('label','대기 시간 (분)');
+          input=element('input');input.type='number';input.name='minutes';input.min='0';input.max='360';input.step='5';
+          input.required=true;input.inputMode='numeric';input.value=String(state.minutes);label.append(input);
+          const markTime=choices(body,'빠른 시간 선택',[0,15,30,60].map(v=>[v,v+'분']),v=>{
+            state.minutes=v;input.value=String(v);redrawValidity();
+          },'reportTimes');
+          input.oninput=()=>{state.minutes=input.value;markTime(input.value);redrawValidity()};
+          markTime(input.value);body.append(label);
+        }
+      }
+      redrawValidity();
+    };
+    choices(fields,'현장 상황 제보하기',Object.entries(kinds),chooseType,'reportKinds');
+    fields.append(body,actions);form.append(fields,this.hint,result);this.append(form);
     form.onsubmit=async e=>{
       e.preventDefault();
       if(this.send.disabled)return;
-      if(!this.ticket)this.ticket={id:crypto.randomUUID(),booth:this.booth,day:this.day,kind:type.value,target:Number(target.value),value:type.value==='wait'?Number(value.value):0};
-      this.sending=true;this.paint();type.disabled=target.disabled=value.disabled=true;
+      if(!this.ticket){
+        this.ticket={id:crypto.randomUUID(),booth:this.booth,day:this.day,kind:state.kind,target:state.target,value:state.kind==='wait'?Number(state.minutes):0};
+        if(state.kind==='note')this.ticket.text=state.text.trim();
+      }
+      this.sending=true;fields.disabled=true;this.paint();
       result.textContent='제보를 보내고 있어요…';
       try{
         await request(this.day,this.ticket);
-        this.ticket=null;result.textContent='제보를 등록했어요.';
+        this.ticket=null;
+        if(state.kind==='note'){state.text='';chooseType('note',false);}
+        result.textContent='제보를 등록했어요.';
         await this.refresh();
-      }catch{result.textContent='등록 확인을 받지 못했어요. 연결을 확인하고 다시 눌러 주세요.';}
-      finally{this.sending=false;type.disabled=target.disabled=value.disabled=false;this.paint();}
+      }catch(err){result.textContent=err.message==='busy'?'제보가 몰리고 있어요. 잠시 후 다시 눌러 주세요.':'등록 확인을 받지 못했어요. 연결을 확인하고 다시 눌러 주세요.';}
+      finally{this.sending=false;fields.disabled=false;this.paint();}
     };
   }
 }

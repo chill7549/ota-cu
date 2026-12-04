@@ -331,6 +331,6 @@ loadCatalog().then(items=>{
     if(!boothPhotos.has(item.booth))boothPhotos.set(item.booth,[]);
     boothPhotos.get(item.booth).push(item);
   }
-  if(page==='map'){results();if(!app.querySelector('ota-reports details[open]'))document.querySelector('#mapCard').innerHTML=selectedCard(byId.get(selectedId));}
-  if(page==='booth'&&!app.querySelector('ota-reports details[open]'))render();
+  if(page==='map'){results();if(!app.querySelector('ota-reports[data-editing]'))document.querySelector('#mapCard').innerHTML=selectedCard(byId.get(selectedId));}
+  if(page==='booth'&&!app.querySelector('ota-reports[data-editing]'))render();
 }).catch(()=>{});

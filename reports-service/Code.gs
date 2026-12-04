@@ -1,6 +1,6 @@
 /** @OnlyCurrentDoc */
 const HOUR = 3600000, MINUTE = 60000;
-const KINDS = {wait:'대기 시간',stock:'굿즈 품절',event:'이벤트 접수 마감'};
+const KINDS = {wait:'대기 시간',stock:'굿즈 품절',event:'이벤트 접수 마감',note:'자유 입력'};
 const DAYS = ['12-04 금','12-05 토','12-06 일'];
 
 function setup() {
@@ -26,17 +26,19 @@ function dayAt(ms){
 }
 function json(value){return ContentService.createTextOutput(JSON.stringify(value)).setMimeType(ContentService.MimeType.JSON);}
 function readBins(props) {
-  return Object.entries(props).filter(([key])=>key.startsWith('bin/')).map(([key,raw])=>{
+  return Object.entries(props).filter(([key])=>key.startsWith('bin/')).flatMap(([key,raw])=>{
     const [,slot,booth,kind,target]=key.split('/');
+    if(kind==='note')return JSON.parse(raw).map(entry=>({key,slot:Number(slot),booth,kind,target:0,text:entry.text,hist:{0:1}}));
     return {key,slot:Number(slot),booth,kind,target:Number(target),hist:JSON.parse(raw)};
   });
 }
 function summary(bins) {
   const groups=new Map();
   for(const b of bins){
-    const key=[b.booth,b.kind,b.target].join('/');
+    const key=JSON.stringify([b.booth,b.kind,b.target,b.text]);
     const g=groups.get(key)||{booth:b.booth,kind:b.kind,target:b.target,last:0,count:0,hist:{}};
     g.last=Math.max(g.last,b.slot);
+    if(b.kind==='note')g.text=b.text;
     for(const [v,n] of Object.entries(b.hist)){g.count+=n;g.hist[v]=(g.hist[v]||0)+n;}
     groups.set(key,g);
   }
@@ -78,7 +80,13 @@ function doPost(e){
     d.value>360 || d.value%5!==0 || (d.kind!=='wait'&&d.value!==0))return json({error:'invalid'});
   const p=PropertiesService.getScriptProperties(), cache=CacheService.getScriptCache();
   const allowed=JSON.parse(p.getProperty('options/'+d.day+'/'+d.booth)||'{}');
-  if(!p.getProperty('ready')||!(d.target<allowed[d.kind]))return json({error:'invalid'});
+  const note=d.kind==='note';
+  if(!p.getProperty('ready') || (note ? !allowed.wait || d.target!==0 : !(d.target<allowed[d.kind])))return json({error:'invalid'});
+  if(note){
+    if(typeof d.text!=='string'||d.text.length>120)return json({error:'invalid'});
+    d.text=d.text.replace(/\s+/g,' ').trim();
+    if(!d.text || /[\u0000-\u001f\u007f]/.test(d.text))return json({error:'invalid'});
+  }
   const lock=LockService.getScriptLock();
   if(!lock.tryLock(4000))return json({error:'busy'});
   try{
@@ -86,9 +94,15 @@ function doPost(e){
     if(dayAt(accepted)!==d.day)return json({error:'invalid'});
     const key=['bin',Math.floor(accepted/MINUTE)*MINUTE,d.booth,d.kind,d.target].join('/');
     if(cache.get('ack/'+d.id))return json({ok:true});
-    const bin=JSON.parse(p.getProperty(key)||'{}');
-    if(Object.values(bin).reduce((a,b)=>a+b,0)>=60)return json({error:'busy'});
-    bin[d.value]=(bin[d.value]||0)+1;
+    const bin=JSON.parse(p.getProperty(key)||(note?'[]':'{}'));
+    if(note){
+      if(bin.some(entry=>entry.id===d.id))return json({ok:true});
+      if(bin.length>=16)return json({error:'busy'});
+      bin.push({id:d.id,text:d.text});
+    }else{
+      if(Object.values(bin).reduce((a,b)=>a+b,0)>=60)return json({error:'busy'});
+      bin[d.value]=(bin[d.value]||0)+1;
+    }
     p.setProperty(key,JSON.stringify(bin));
     cache.put('ack/'+d.id,'1',3600);
     cache.remove('view/'+d.day);
@@ -133,15 +147,17 @@ function backupHourly(){
           if(!prior || prior.count<g.count)busiest.set(g.booth,g);
         }
         const rows=groups.filter(g=>g.kind!=='wait'||busiest.get(g.booth)===g).map(g=>{
-          const opt=dict.get([day,g.booth,g.kind,g.target].join('/'));
-          return [dateKey,hr,g.booth,opt.name,KINDS[g.kind],opt.label,g.value===undefined?'':g.value,g.count];
+          const note=g.kind==='note';
+          const opt=dict.get([day,g.booth,note?'wait':g.kind,g.target].join('/'));
+          const label=note?(/^[=+@'-]/.test(g.text)?"'"+g.text:g.text):opt.label;
+          return [dateKey,hr,g.booth,opt.name,KINDS[g.kind],label,g.value===undefined?'':g.value,g.count];
         });
         const first=master.getLastRow()+1;
         master.getRange(first,1,rows.length,1).setNumberFormat('@');
         master.getRange(first,1,rows.length,8).setValues(rows);
         SpreadsheetApp.flush();
       }
-      for(const b of hourly)if(b.slot<=now-HOUR)store.deleteProperty(b.key);
+      for(const key of new Set(hourly.filter(b=>b.slot<=now-HOUR).map(b=>b.key)))store.deleteProperty(key);
     }
   }finally{lock.releaseLock();}
 }

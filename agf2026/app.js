@@ -1,6 +1,7 @@
 import {loadCatalog,dayStatus} from './gallery.js';
 import {booths} from './booths.js';
 import {program} from './program.js';
+import {fieldTips} from './field-tips.js';
 import {salesFor,salesSearchText} from './sales.js';
 import './contact.js';
 import {mapPanel,mountMap,unmountMap} from './map.js';
@@ -107,16 +108,31 @@ function favorites(button){
  }
  notify(dayLabel()+(pressed?' 방문 목록에 담았어요.':' 목록에서 뺐어요.'));
 }
+function fieldAdvice(id){
+ const data=fieldTips[id];
+ if(!data)return '';
+ const sourceLinks=sources=>sources?.length?'<div class="fieldTipSources">'+sources.map(([label,url])=>external(url,esc(label))).join('')+'</div>':'';
+ const block=(item,label,kind)=>'<div class="fieldTip '+kind+'"><h3>'+esc(label)+'</h3><p>'+esc(item.text)+'</p>'+sourceLinks(item.sources)+'</div>';
+ const dayTip=data.days?.[day];
+ const upcoming=day===4?Object.entries(data.days||{}):dayTip?[[day,dayTip]]:[];
+ return '<section class="fieldAdvice" aria-label="첫날 현장 기록과 주말 방문 팁">'+
+  '<h2>2·3일차 방문 팁</h2>'+
+  block(data.weekend,'토·일 공통','tipPlan')+
+  upcoming.map(([date,item])=>block(item,'12/'+date+' '+weekdays[date]+'요일','tipPlan')).join('')+
+  '<details class="tipHistory" open><summary>1일차 현장 기록 · 12/4 금요일</summary>'+
+  data.reports.map(item=>block(item,item.kind,'tipReport')).join('')+'</details>'+
+  '<p class="minor">첫날 기록은 실시간 재고·대기 정보가 아니에요.</p></section>';
+}
 function boothPage(b){
  const d=info(b.id),events=activeEvents(b.id);
- return '<a class="back" href="#map">‹ 부스 지도</a><div class="metaLine"><p class="eyebrow">킨텍스 제1전시장 / '+b.id+'</p>'+favoriteButton(b.id)+'</div><h1 class="articleTitle">'+esc(b.name)+'</h1>'+days()+'<div class="actions"><a class="primary" href="#route/'+b.id+'">'+icon('pin')+'이 부스로 길찾기</a></div><official-gallery day="'+day+'" booth="'+b.id+'"></official-gallery>'+announcedSales(b.id)+'<section class="section"><h2>굿즈</h2>'+(d.goods.length?d.goods.map(s=>'<div class="infoRow">'+esc(s)+'</div>').join(''):'<p class="empty">'+(hasPhoto(b.id)?'판매·증정 조건은 위 공식 이미지에서 확인하세요.':'저장된 굿즈 안내가 없어요.')+'</p>')+'</section><section class="section"><div class="heading"><h2>현장 이벤트</h2><small>'+dayLabel()+'</small></div>'+(events.length?events.map(e=>'<div class="infoRow">'+esc(e.text)+'</div>').join(''):'<p class="empty">'+(hasPhoto(b.id,'참여 보상')?'참여 보상 조건은 위 공식 이미지에서 확인하세요.':'이날로 확인해 저장한 이벤트가 없어요.')+'</p>')+'</section><div class="sources links">'+d.sources.map(s=>external(s.url,esc(s.label))).join('')+external('https://www.agfkorea.com/event?idx=3','AGF 공식 배치도')+'</div><p class="note">12월 2일 확인 · 재고와 대기 상황은 현장에서 확인해 주세요.</p>';
+ return '<a class="back" href="#map">‹ 부스 지도</a><div class="metaLine"><p class="eyebrow">킨텍스 제1전시장 / '+b.id+'</p>'+favoriteButton(b.id)+'</div><h1 class="articleTitle">'+esc(b.name)+'</h1>'+days()+'<div class="actions"><a class="primary" href="#route/'+b.id+'">'+icon('pin')+'이 부스로 길찾기</a></div>'+fieldAdvice(b.id)+'<official-gallery day="'+day+'" booth="'+b.id+'"></official-gallery>'+announcedSales(b.id)+'<section class="section"><h2>굿즈</h2>'+(d.goods.length?d.goods.map(s=>'<div class="infoRow">'+esc(s)+'</div>').join(''):'<p class="empty">'+(hasPhoto(b.id)?'판매·증정 조건은 위 공식 이미지에서 확인하세요.':'저장된 굿즈 안내가 없어요.')+'</p>')+'</section><section class="section"><div class="heading"><h2>현장 이벤트</h2><small>'+dayLabel()+'</small></div>'+(events.length?events.map(e=>'<div class="infoRow">'+esc(e.text)+'</div>').join(''):'<p class="empty">'+(hasPhoto(b.id,'참여 보상')?'참여 보상 조건은 위 공식 이미지에서 확인하세요.':'이날로 확인해 저장한 이벤트가 없어요.')+'</p>')+'</section><div class="sources links">'+d.sources.map(s=>external(s.url,esc(s.label))).join('')+external('https://www.agfkorea.com/event?idx=3','AGF 공식 배치도')+'</div><p class="note">12월 2일 확인 · 재고와 대기 상황은 현장에서 확인해 주세요.</p>';
 }
 function selectedCard(b){
  const d=info(b.id),events=activeEvents(b.id);
  const notes=(items)=>items.map(s=>'<li>'+esc(s)+'</li>').join('');
  return '<header class="fieldHeader"><span class="fieldId">'+b.id+'</span><h2>'+esc(b.name)+'</h2></header>'+
    '<div class="fieldActions">'+favoriteButton(b.id)+'<a class="fieldRoute" href="#route/'+b.id+'">'+icon('pin')+'길찾기</a></div>'+
-   '<p class="fieldIntro">'+esc(b.intro)+'</p>'+
+   '<p class="fieldIntro">'+esc(b.intro)+'</p>'+fieldAdvice(b.id)+
    '<official-gallery field booth="'+b.id+'" day="'+day+'"></official-gallery>'+announcedSales(b.id)+
    '<details class="fieldNotes" '+(!hasPhoto(b.id)&&(events.length||d.goods.length)?'open':'')+'><summary>현장 안내 · '+dayLabel()+'</summary>'+
    (d.goods.length||events.length?'<ul>'+notes([...d.goods,...events.map(e=>e.text)])+'</ul>':'<p>이날의 추가 운영 안내는 아직 확인되지 않았어요.</p>')+'</details>'+

@@ -38,7 +38,7 @@ export const booths = [
   { id: "A35", name: "지니뮤직 / 아우터플레인", x: 912, y: 83, aliases: "GENIE MUSIC OUTERPLANE", bounds: [898.15, 54.81, 27.6, 56.94], label: "지니뮤직·아우터플레인", intro: "게임 음반을 선보이는 지니뮤직과 아우터플레인의 공동 부스." },
   { id: "B01", name: "네이버웹툰", x: 527, y: 720, aliases: "NAVER WEBTOON", bounds: [476.89, 683.69, 99.79, 72.24], label: "네이버웹툰", intro: "웹툰에서 애니메이션·게임·캐릭터 상품으로 이어지는 작품을 소개한다." },
   { id: "B02", name: "애니플러스샵", x: 1395, y: 720, aliases: "ANIPLUS SHOP", bounds: [1352.11, 683.69, 85.36, 72.24], label: "애니플러스샵", intro: "그 비스크 돌은 사랑을 한다 등 애니메이션 캐릭터 굿즈를 판매한다." },
-  { id: "B03", name: "대원미디어 그룹", x: 694, y: 566, aliases: "DAEWON MEDIA GROUP", bounds: [623.82, 494.61, 140.99, 143.62], label: "대원미디어 그룹", intro: "대원미디어 그룹 공동 부스. 학산문화사 도서와 작품별 구매 특전이 있다." },
+  { id: "B03", name: "대원미디어 그룹", x: 694, y: 566, aliases: "DAEWON MEDIA GROUP 대원씨아이 대원방송 학산문화사 학산 HAKSAN 코믹팝 COMICPOP 니벨아레나 NivelArena", bounds: [623.82, 494.61, 140.99, 143.62], label: "대원미디어 그룹", intro: "대원미디어 그룹 공동 부스. 학산문화사 도서와 작품별 구매 특전이 있다." },
   { id: "B04", name: "애니메이트", x: 847, y: 618, aliases: "animate", bounds: [811.1, 596.16, 71.34, 42.49], label: "애니메이트", intro: "애니메이션 공식 캐릭터 상품과 봇치 더 록! 협업 메뉴를 선보인다." },
   { id: "B05", name: "에스엠지홀딩스", x: 960, y: 604, aliases: "SMG HOLDINGS", bounds: [945.71, 568.97, 28.88, 70.53], label: "에스엠지홀딩스", intro: "애니메이션 참가사 에스엠지홀딩스의 부스." },
   { id: "B06", name: "극장판 귀멸의 칼날: 무한성편 제1장", x: 1247, y: 603, aliases: "Demon Slayer 귀칼", bounds: [1225.56, 568.12, 42.47, 70.11], label: "귀멸의 칼날", intro: "극장판 귀멸의 칼날: 무한성편 제1장의 장면을 재현한 포토존." },

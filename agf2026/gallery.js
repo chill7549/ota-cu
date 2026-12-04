@@ -17,7 +17,11 @@ let catalog;
 export function loadCatalog() {
   if (!catalog) catalog = fetch('./assets/gallery/catalog.json').then(r => {
     if (!r.ok) throw Error('catalog');
-    return r.json();
+    return r.json().then(items => {
+      if (!Array.isArray(items)) throw Error('catalog');
+      return items.filter(item => item && boothNames.has(item.booth) &&
+        typeof item.src === 'string' && /^assets\/gallery\/[A-Za-z0-9_-]+\.webp$/.test(item.src));
+    });
   }).catch(error => { catalog = null; throw error; });
   return catalog;
 }
@@ -30,8 +34,13 @@ function element(tag, className, text) {
 }
 function link(label, url, remote = false) {
   const a = element('a', '', label);
-  a.href = url;
-  if (remote) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+  if (remote) {
+    let dest;
+    try { dest = new URL(url); if (dest.protocol !== 'https:' || dest.username || dest.password) return document.createDocumentFragment(); }
+    catch { return document.createDocumentFragment(); }
+    a.href = dest.href;
+    a.target = '_blank'; a.rel = 'noopener noreferrer';
+  } else { a.href = url; }
   return a;
 }
 function showPhoto(item, opener) {

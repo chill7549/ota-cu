@@ -2,7 +2,7 @@
 
 ## 📌 1. 개요 및 실행 정보
 - **앱 명칭**: Ota-Cu (서브컬처 일러스트 페스티벌 현장 레이드 & 굿즈 스왑 플랫폼)
-- **프로젝트 위치**: `C:\Users\nikor\.gemini\antigravity\scratch\ota-cu`
+- **프로젝트 위치**: 저장소 루트
 - **로컬 실행 주소**: `http://localhost:3000`
 - **원격 저장소**: `https://github.com/chill7549/ota-cu.git`
 - **라이브 배포 주소**: `https://chill7549.github.io/ota-cu/`

@@ -1,12 +1,12 @@
 importScripts('./stage-data.js');
 const scope = self.registration.scope;
 const prefix = 'ota-cu:' + new URL(scope).pathname + ':';
-const current = prefix + 'agf-2026-12-04-gates-pinch-1';
+const current = prefix + 'agf-2026-12-04-saturday-1';
 const catalogUrl = new URL('assets/gallery/catalog.json',scope).href;
 const galleryRoot = new URL('assets/gallery/',scope).href;
 const paths = [
   'index.html','style.css','manifest.webmanifest','app.js','map.js','routing.js','tour.js','tour-worker.js','order-editor.js',
-  'program.js','booths.js','doors.js','guide.js','gallery.js','assets/aisles.bin','assets/entry-gates.jpg',
+  'program.js','sales.js','contact.js','booths.js','doors.js','guide.js','gallery.js','assets/aisles.bin','assets/entry-gates.jpg',
   'stage-data.js','stages.js',...[18,19,20,21].map(id=>'assets/cafe/'+id+'.jpg'),
   ...self.agfStageCalendar.performances.map(show=>'assets/stages/'+show.id+'.ics'),
   ...['visitor','entry','noodles','meal'].map(n => 'assets/'+n+'.webp'),

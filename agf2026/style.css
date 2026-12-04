@@ -121,3 +121,9 @@ official-gallery{display:block}official-gallery[hidden]{display:none}
 .mapGates{margin-top:2px}
 .gateGuide{margin:12px 0;padding:14px;border-left:3px solid #48745d;background:#f0f2e9;border-radius:4px}
 .gateGuide dl{display:grid;grid-template-columns:auto 1fr;gap:7px 12px;margin:8px 0 0;font-size:15px}.gateGuide dt{font-weight:750}.gateGuide dd{margin:0}
+
+.contactRow{display:flex;align-items:flex-start;flex-wrap:wrap;gap:.45rem .75rem;margin:.65rem 0}
+.contactRow small{display:block;flex-basis:100%;line-height:1.45}
+.contactRow button:disabled{opacity:.65;cursor:not-allowed}
+.saleGroup{padding:.6rem 0;border-top:1px solid var(--line,#dedad2)}
+.saleGroup ul{margin:.3rem 0 .55rem;padding-left:1.4rem}

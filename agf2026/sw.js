@@ -1,7 +1,7 @@
 importScripts('./stage-data.js');
 const scope = self.registration.scope;
 const prefix = 'ota-cu:' + new URL(scope).pathname + ':';
-const current = prefix + 'agf-2026-12-04-logo-v2';
+const current = prefix + 'agf-2026-12-04-logo-violet';
 const catalogUrl = new URL('assets/gallery/catalog.json',scope).href;
 const galleryRoot = new URL('assets/gallery/',scope).href;
 const paths = [
@@ -14,7 +14,7 @@ const paths = [
   ...self.agfStageCalendar.performances.map(show=>'assets/stages/'+show.id+'.ics'),
   ...['visitor','entry','noodles','meal'].map(n => 'assets/'+n+'.webp'),
   ...['floor_1_1','floor_2','floor_3_1','floor_4_1','floor_5_1'].map(n => 'assets/'+n+'.jpg'),
-  ...[180,192,512].map(n => 'assets/icon-'+n+'.png'), 'assets/icon-maskable-512.png'
+  ...[32,180,192,512].map(n => 'assets/icon-'+n+'.png?v=violet'), 'assets/icon-maskable-512.png?v=violet'
 ];
 const urls = [...paths.map(p => new URL(p,scope).href), catalogUrl];
 let saving;

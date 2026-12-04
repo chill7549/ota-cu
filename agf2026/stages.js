@@ -16,12 +16,12 @@ export function stagePage(day, ids, days) {
 export function paintCalendar(day, ids) {
   const target=document.querySelector('#calendarActions');
   const shows=selectedShows(day,ids);
-  if(!shows.length){target.innerHTML='<p class="note">잠금 화면 알림을 받으려면 공연을 체크한 뒤 아이폰 캘린더에도 추가하세요.</p>';return}
+  if(!shows.length){target.innerHTML='<p class="note">잠금 화면 알림을 받으려면 공연을 체크한 뒤 핸드폰 캘린더에도 추가하세요.</p>';return}
   const single=s=>'assets/stages/'+s.id+'.ics';
   const href=shows.length===1?single(shows[0]):'./stage-reminders.ics?ids='+encodeURIComponent(shows.map(s=>s.id).join(','));
-  target.innerHTML='<section class="panel"><h3>선택한 공연 '+shows.length+'개</h3><a id="openCalendar" class="primary subtitle" href="'+href+'">아이폰 캘린더에 추가</a><p class="note">캘린더에서 추가를 완료하고 알림이 ‘10분 전’인지 확인하세요. 캘린더 알림을 허용하면 화면이 잠겨도 받을 수 있어요. 이미 추가한 일정은 캘린더에서 수정하거나 삭제하세요.</p><button id="downloadCalendar" class="bare">일정 파일 저장 (.ics)</button></section>';
+  target.innerHTML='<section class="panel"><h3>선택한 공연 '+shows.length+'개</h3><a id="openCalendar" class="primary subtitle" href="'+href+'">캘린더에 추가</a><p class="note">캘린더에서 추가를 완료하고 알림이 ‘10분 전’인지 확인하세요. 캘린더 알림을 허용하면 화면이 잠겨도 받을 수 있어요. 이미 추가한 일정은 캘린더에서 수정하거나 삭제하세요.</p><button id="downloadCalendar" class="bare">일정 파일 저장 (.ics)</button></section>';
   if(shows.length>1)target.querySelector('section').insertAdjacentHTML('beforeend','<details class="help"><summary>공연별로 캘린더에 추가</summary>'+shows.map(s=>'<a class="record" href="'+single(s)+'">'+s.start+' · '+escapeText(s.name)+'</a>').join('')+'</details>');
-  target.querySelector('section').insertAdjacentHTML('beforeend','<details class="help"><summary>캘린더가 열리지 않을 때</summary><p>일정 파일(.ics)을 저장해 본인에게 메일로 보낸 뒤, 아이폰 Mail에서 첨부 파일을 열어 일정을 추가할 수 있어요.</p></details>');
+  target.querySelector('section').insertAdjacentHTML('beforeend','<details class="help"><summary>캘린더가 열리지 않을 때</summary><p>일정 파일(.ics)을 저장한 뒤 가져오기를 지원하는 캘린더에서 여세요. 아이폰에서는 Mail에 첨부된 일정 파일을 열어 추가할 수도 있어요.</p></details>');
   function download() {
     const url=URL.createObjectURL(new Blob([makeCalendar(shows)],{type:'text/calendar;charset=utf-8'}));
     const a=document.createElement('a');a.href=url;a.download='AGF-12-0'+day+'.ics';document.body.append(a);a.click();a.remove();

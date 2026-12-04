@@ -7,6 +7,7 @@ import './contact.js';
 import {mapPanel,mountMap,unmountMap} from './map.js';
 import {diningDestination,diningRoutePage} from './dining-route.js';
 import {openOrderEditor} from './order-editor.js';
+import {backupPanel} from './backup.js';
 import {stagePage,paintCalendar,checkReminders} from './stages.js';
 import {entryPage,foodPage,restaurantPage,food,flavors,external,gateGuide} from './guide.js';
 const app=document.querySelector('#app'),byId=new Map(booths.map(b=>[b.id,b]));
@@ -31,6 +32,17 @@ for(const d of eventDays){
 }
 const visit=()=>visits[day];
 function persist(){try{localStorage.setItem(key,JSON.stringify({day,visits}))}catch{notify('기기 저장 공간을 확인해 주세요. 방문 설정은 이번 실행에만 유지돼요.')}}
+function restoreBackup(backup){
+ const updated={};
+ for(const d of eventDays)updated[d]={...visits[d],...backup.visits[d]};
+ localStorage.setItem(key,JSON.stringify({day:backup.day,visits:updated}));
+ Object.assign(visits,updated);
+ day=backup.day;
+ render();
+ pollStage();
+ document.querySelector('#personalBackup [data-message]').textContent='금·토·일 방문 기록을 이 핸드폰에 복원했어요.';
+ document.querySelector('#personalBackup [data-import]').focus();
+}
 let timer;
 function notify(text){
  const t=document.querySelector('#toast');t.textContent=text;t.classList.add('show');
@@ -55,7 +67,7 @@ const dayLabel=()=>weekdays[day]+'요일';
 const row=(b,sub)=>'<a class="record" href="#booth/'+b.id+'"><b class="code">'+b.id+'</b><span><strong>'+esc(b.name)+'</strong><small>'+esc(sub||b.aliases||'부스 상세 보기')+'</small></span></a>';
 let page,selectedId='A33',query='',filter='전체',saved=false,saveText='기기 저장 상태 확인 중…',working=false;
 function storageSection(){
- return '<div class="heading"><h2>아이폰에 저장</h2><span class="minor"><i class="statusDot '+(saved?'ready':'')+'"></i>'+(saved?'준비 완료':'현장 자료')+'</span></div><div class="panel"><h3>금·토·일 오프라인 팩</h3><p class="saveLine">공식 지도 · 107개 부스 · 굿즈와 보상 이미지 · 도보 통로</p><p class="saveState" role="status">'+esc(saveText)+'</p><button class="secondary wide" id="savePack" '+(working?'disabled':'')+'>'+(working?'준비 중…':saved?'저장 상태 다시 확인':'현장 자료 저장')+'</button></div><details class="help"><summary>아이폰 홈 화면에 추가하는 방법</summary><p>Safari에서 이 주소를 연 뒤 공유 → 홈 화면에 추가를 선택하세요. 홈 화면의 오타큐를 온라인에서 한 번 열고 ‘오프라인 사용 가능’을 확인해 주세요.</p></details>';
+ return '<div class="heading"><h2>핸드폰에 저장</h2><span class="minor"><i class="statusDot '+(saved?'ready':'')+'"></i>'+(saved?'준비 완료':'현장 자료')+'</span></div><div class="panel"><h3>금·토·일 오프라인 팩</h3><p class="saveLine">공식 지도 · 107개 부스 · 굿즈와 보상 이미지 · 도보 통로</p><p class="saveState" role="status">'+esc(saveText)+'</p><button class="secondary wide" id="savePack" '+(working?'disabled':'')+'>'+(working?'준비 중…':saved?'저장 상태 다시 확인':'현장 자료 저장')+'</button></div><details class="help"><summary>아이폰·안드로이드 홈 화면에 추가하는 방법</summary><p><strong>아이폰</strong> · Safari에서 공유 → 홈 화면에 추가 → 추가를 누르세요. ‘웹 앱으로 열기’가 보이면 켜세요.</p><p><strong>안드로이드</strong> · Chrome에서 ⋮ → 설치 및 바로가기 만들기 → 설치를 누르세요. 버전에 따라 ‘앱 설치’ 또는 ‘홈 화면에 추가’로 표시돼요.</p><p>두 기기 모두 홈 화면의 오타큐를 온라인에서 열고 ‘오프라인 사용 가능’을 확인하세요. 다시 설치할 때는 기존 아이콘에서 먼저 내 방문 기록을 백업하세요.</p></details>';
 }
 function paintStorage(){
  const el=document.querySelector('#offline');if(el){const open=el.querySelector('details')?.open;el.innerHTML=storageSection();el.querySelector('details').open=!!open}
@@ -70,7 +82,7 @@ async function prepare(command='STATUS'){
  if(working)return;
  working=true;saved=false;saveText='지도와 현장 자료를 확인하고 있어요…';paintStorage();
  try{
-   if(!isSecureContext||!('serviceWorker' in navigator))throw Error('오프라인 저장은 Safari에서 HTTPS 설치 주소로 열어 주세요.');
+   if(!isSecureContext||!('serviceWorker' in navigator))throw Error('오프라인으로 저장하려면 Safari 또는 Chrome에서 오타큐의 HTTPS 주소를 열어 주세요.');
    reg=await navigator.serviceWorker.getRegistration('./');
    if(reg?.scope!==new URL('./',location.href).href)reg=null;
    if(!reg||!reg.active||navigator.onLine)reg=await navigator.serviceWorker.register('./sw.js',{scope:'./'});
@@ -230,6 +242,7 @@ function render(){
  document.title=(app.querySelector('h1')?.textContent||'나의 AGF')+' · 오타큐';
  if(page==='stage')paintCalendar(day,visit().shows);
  if(page==='home'){
+  app.querySelector('.homeGrid').after(backupPanel(()=>({day,visits}),restoreBackup));
   app.append(document.createElement('ota-contact'));
   app.querySelector('.homeGrid .list').insertAdjacentHTML('beforebegin',tourLink());
   app.querySelector('official-gallery').insertAdjacentHTML('beforebegin','<div class="fieldLinks"><a class="secondary" href="#stage">스테이지 시간표 · 알림</a><a class="secondary" href="#food/hall">전시장 안 먹거리</a></div>');

@@ -2,7 +2,7 @@ const facilities = 'https://www.kintex.com/web/ko/service/facilities.do?gubun=A0
 const dc = id => 'https://www.diningcode.com/profile.php?rid=' + id;
 const yeolmu = 'https://www.tabling.co.kr/place/677cd4c666de5f06988e043f';
 
-const venues = [
+export const venues = [
   {id:274, name:'소담', floor:1, location:'1홀 옆', photo:'수제돈까스', board:true,
     menus:[['수제돈까스',12000],['나물비빔밥',11000]]},
   {id:36, name:'본도시락', floor:1, location:'2홀 앞', photo:'바싹불고기 국반상', board:true,
@@ -39,18 +39,19 @@ function amount(price) {
   return typeof price === 'number' ? price.toLocaleString('ko-KR') + '원' : price;
 }
 
-function venueCard(v, link) {
+function venueCard(v, link, floor) {
   const image = 'assets/dining/' + v.id;
   const caption = v.photoType || '음식 사진';
   const rating = v.rating ? '★ ' + v.rating[0].toFixed(1) + '/5 · ' + v.rating[1] + '명' : '별점 미확인';
   const sourceLinks = [...(v.sources || [])];
   if (v.board) sourceLinks.push(['킨텍스 원본 메뉴판','https://www.kintex.com/imageView3.do?seq='+v.id+'&type=1JP&gubun=M']);
   if (v.rating) sourceLinks.push([v.rating[2]+' 별점',v.rating[3]]);
-  return `<li class="diningCard"><details>
-    <summary><span class="dishThumb"><img src="${image}.webp" alt="${v.photo}" loading="lazy"><small>${caption}</small></span>
+  return `<li class="diningCard">
+    <a class="dishRoute" href="#dine/${v.id}/${floor}"><span class="dishThumb"><img src="${image}.webp" alt="${v.photo}" loading="lazy"><small>${caption}</small></span>
     <span class="dishInfo"><small>${v.floor}층 · ${v.location}</small><strong>${v.name}</strong>
     ${v.menus.map(([name,price]) => `<span class="dishLine"><span>${name}</span> <b>${amount(price)}${v.id===46 && price?' (브랜드가)':''}${v.id===240?' (후기)':''}</b></span>`).join('')}
-    <span class="dishFooter"><small>${rating}</small><small>${v.board?'메뉴판':'사진'} 보기 ▾</small></span></span></summary>
+    <span class="dishFooter"><small>${rating}</small><small>지도 · 길찾기 ›</small></span></span></a>
+    <details><summary class="dishMenuToggle">${v.name} ${v.board?'메뉴판':'사진'} 보기</summary>
     <div class="dishDetail"><img src="${image}${v.board?'-menu':''}.webp" loading="lazy" alt="${v.name} ${v.board?'공식 메뉴판':v.photo}">
     <p class="note">${v.note || (v.board?'킨텍스 지점 메뉴판에 표시된 가격입니다.':'킨텍스 제1전시장 지점 안내 사진입니다.')}</p>
     <div class="links">${sourceLinks.map(([label,url])=>link(url,label)).join('')}</div></div>
@@ -62,6 +63,6 @@ export function diningDirectory(floor, link) {
   const selected = levels.includes(Number(floor)) ? Number(floor) : 0;
   const onFloor = level => venues.filter(v=>!level || v.floor===level);
   const tabs = [0,...levels].map(level => `<a href="#food/hall${level?'/'+level:''}" ${level===selected?'aria-current="page"':''}>${level?level+'층':'전체'} <small>${onFloor(level).length}</small></a>`).join('');
-  const sections = (selected?[selected]:levels).map(level=>`<section class="diningFloor"><h3>${level}층 <small>${onFloor(level).length}곳</small></h3><ul>${onFloor(level).map(v=>venueCard(v,link)).join('')}</ul></section>`).join('');
+  const sections = (selected?[selected]:levels).map(level=>`<section class="diningFloor"><h3>${level}층 <small>${onFloor(level).length}곳</small></h3><ul>${onFloor(level).map(v=>venueCard(v,link,selected)).join('')}</ul></section>`).join('');
   return `<h2>제1전시장 식당·카페</h2><nav class="floorFilters" aria-label="식당 층 선택">${tabs}</nav>${sections}<p class="note">12월 4일 확인 · 가격은 대표 메뉴 기준이며 행사 중 달라질 수 있어요. 별점은 지점별 후기의 5점 만점 평점이에요.</p><div class="links">${link(facilities,'킨텍스 식음시설 안내')}</div>`;
 }

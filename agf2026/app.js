@@ -5,6 +5,7 @@ import {fieldTips} from './field-tips.js';
 import {salesFor,salesSearchText} from './sales.js';
 import './contact.js';
 import {mapPanel,mountMap,unmountMap} from './map.js';
+import {diningDestination,diningRoutePage} from './dining-route.js';
 import {openOrderEditor} from './order-editor.js';
 import {stagePage,paintCalendar,checkReminders} from './stages.js';
 import {entryPage,foodPage,restaurantPage,food,flavors,external,gateGuide} from './guide.js';
@@ -23,6 +24,7 @@ function reconcileOrder(order,favorites){
 for(const d of eventDays){
  const old=visits[d]||{};
  visits[d]={fav:Array.isArray(old.fav)?old.fav.filter(id=>byId.has(id)):[],ticket:flavors[old.ticket]&&(d!==4||old.ticket!=='reentry')?old.ticket:'normal',minutes:[30,60,90].includes(old.minutes)?old.minutes:30,start:old.start&&Number.isFinite(old.start.x)&&Number.isFinite(old.start.y)?old.start:null};
+ visits[d].foodOrigin=byId.has(old.foodOrigin)?old.foodOrigin:null;
  visits[d].order=reconcileOrder(old.order,visits[d].fav);
  visits[d].shows=Array.isArray(old.shows)?old.shows:[];
  visits[d].notified=Array.isArray(old.notified)?old.notified:[];
@@ -123,15 +125,18 @@ function fieldAdvice(id){
   data.reports.map(item=>block(item,item.kind,'tipReport')).join('')+'</details>'+
   '<p class="minor">첫날 기록은 실시간 재고·대기 정보가 아니에요.</p></section>';
 }
+function foodFromBooth(b){
+ return '<button type="button" class="secondary" data-food-from="'+b.id+'">여기서 먹거리 찾기</button>';
+}
 function boothPage(b){
  const d=info(b.id),events=activeEvents(b.id);
- return '<a class="back" href="#map">‹ 부스 지도</a><div class="metaLine"><p class="eyebrow">킨텍스 제1전시장 / '+b.id+'</p>'+favoriteButton(b.id)+'</div><h1 class="articleTitle">'+esc(b.name)+'</h1>'+days()+'<div class="actions"><a class="primary" href="#route/'+b.id+'">'+icon('pin')+'이 부스로 길찾기</a></div>'+fieldAdvice(b.id)+'<official-gallery day="'+day+'" booth="'+b.id+'"></official-gallery>'+announcedSales(b.id)+'<section class="section"><h2>굿즈</h2>'+(d.goods.length?d.goods.map(s=>'<div class="infoRow">'+esc(s)+'</div>').join(''):'<p class="empty">'+(hasPhoto(b.id)?'판매·증정 조건은 위 공식 이미지에서 확인하세요.':'저장된 굿즈 안내가 없어요.')+'</p>')+'</section><section class="section"><div class="heading"><h2>현장 이벤트</h2><small>'+dayLabel()+'</small></div>'+(events.length?events.map(e=>'<div class="infoRow">'+esc(e.text)+'</div>').join(''):'<p class="empty">'+(hasPhoto(b.id,'참여 보상')?'참여 보상 조건은 위 공식 이미지에서 확인하세요.':'이날로 확인해 저장한 이벤트가 없어요.')+'</p>')+'</section><div class="sources links">'+d.sources.map(s=>external(s.url,esc(s.label))).join('')+external('https://www.agfkorea.com/event?idx=3','AGF 공식 배치도')+'</div><p class="note">12월 2일 확인 · 재고와 대기 상황은 현장에서 확인해 주세요.</p>';
+ return '<a class="back" href="#map">‹ 부스 지도</a><div class="metaLine"><p class="eyebrow">킨텍스 제1전시장 / '+b.id+'</p>'+favoriteButton(b.id)+'</div><h1 class="articleTitle">'+esc(b.name)+'</h1>'+days()+'<div class="actions"><a class="primary" href="#route/'+b.id+'">'+icon('pin')+'이 부스로 길찾기</a>'+foodFromBooth(b)+'</div>'+fieldAdvice(b.id)+'<official-gallery day="'+day+'" booth="'+b.id+'"></official-gallery>'+announcedSales(b.id)+'<section class="section"><h2>굿즈</h2>'+(d.goods.length?d.goods.map(s=>'<div class="infoRow">'+esc(s)+'</div>').join(''):'<p class="empty">'+(hasPhoto(b.id)?'판매·증정 조건은 위 공식 이미지에서 확인하세요.':'저장된 굿즈 안내가 없어요.')+'</p>')+'</section><section class="section"><div class="heading"><h2>현장 이벤트</h2><small>'+dayLabel()+'</small></div>'+(events.length?events.map(e=>'<div class="infoRow">'+esc(e.text)+'</div>').join(''):'<p class="empty">'+(hasPhoto(b.id,'참여 보상')?'참여 보상 조건은 위 공식 이미지에서 확인하세요.':'이날로 확인해 저장한 이벤트가 없어요.')+'</p>')+'</section><div class="sources links">'+d.sources.map(s=>external(s.url,esc(s.label))).join('')+external('https://www.agfkorea.com/event?idx=3','AGF 공식 배치도')+'</div><p class="note">12월 2일 확인 · 재고와 대기 상황은 현장에서 확인해 주세요.</p>';
 }
 function selectedCard(b){
  const d=info(b.id),events=activeEvents(b.id);
  const notes=(items)=>items.map(s=>'<li>'+esc(s)+'</li>').join('');
  return '<header class="fieldHeader"><span class="fieldId">'+b.id+'</span><h2>'+esc(b.name)+'</h2></header>'+
-   '<div class="fieldActions">'+favoriteButton(b.id)+'<a class="fieldRoute" href="#route/'+b.id+'">'+icon('pin')+'길찾기</a></div>'+
+   '<div class="fieldActions">'+favoriteButton(b.id)+'<a class="fieldRoute" href="#route/'+b.id+'">'+icon('pin')+'길찾기</a>'+foodFromBooth(b)+'</div>'+
    '<p class="fieldIntro">'+esc(b.intro)+'</p>'+fieldAdvice(b.id)+
    '<official-gallery field booth="'+b.id+'" day="'+day+'"></official-gallery>'+announcedSales(b.id)+
    '<details class="fieldNotes" '+(!hasPhoto(b.id)&&(events.length||d.goods.length)?'open':'')+'><summary>현장 안내 · '+dayLabel()+'</summary>'+
@@ -201,6 +206,8 @@ function render(){
  const [raw,id,floor]=location.hash.slice(1).split('/');
  page=raw||'home';const b=byId.get(id);
  if((page==='booth'||page==='route')&&!b)page='map';
+ const dest=page==='dine'?diningDestination(id):null;
+ if(page==='dine'&&!dest)page='food';
  const f=food.find(i=>i.id===id);
  let html;
  switch(page){
@@ -211,13 +218,14 @@ function render(){
  case 'booth':selectedId=id;html=boothPage(b);break;
  case 'route':selectedId=id;html=routePage(b);break;
  case 'stage':html=stagePage(day,visit().shows,days());break;
+ case 'dine':html=diningRoutePage(dest,visit(),floor);break;
  case 'food':html=f?restaurantPage(f):foodPage(id==='out'?'out':'in',floor);break;
  default:page='home';html=home();
  }
  app.innerHTML=html;
  const mapCanvas=app.querySelector('#mapCanvas');
  if(mapCanvas)mapCanvas.insertAdjacentHTML('beforeend','<p class="mapHint">두 손가락으로 확대·축소 · 한 손가락으로 이동</p><details class="help mapGates"><summary>'+dayLabel()+' 출입구 · 패스트 1홀 / 출구 2홀</summary>'+gateGuide(day,visit().ticket)+'<a class="bare" href="#entry">권종별 입장 안내 ›</a></details>');
- const active=['booth','route','tour'].includes(page)?'map':['entry','gallery','stage'].includes(page)?'home':page;
+ const active=['booth','route','tour','dine'].includes(page)?'map':['entry','gallery','stage'].includes(page)?'home':page;
  document.querySelector('#tabs').innerHTML=[['home','내 방문'],['map','부스 지도'],['food','먹거리']].map(([p,t])=>'<a href="#'+p+'" '+(p===active?'aria-current="page"':'')+'>'+icon(p)+t+'</a>').join('');
  document.title=(app.querySelector('h1')?.textContent||'나의 AGF')+' · 오타큐';
  if(page==='stage')paintCalendar(day,visit().shows);
@@ -240,6 +248,19 @@ function render(){
   document.querySelector('#query').oninput=e=>{query=e.target.value;results()};
   document.querySelector('#query').onkeydown=e=>{if(e.key==='Enter'){e.target.blur();document.querySelector('#resultHeading').scrollIntoView()}};
  }
+ if(page==='dine'){
+  const select=app.querySelector('#foodOrigin'),status=app.querySelector('#foodRouteStatus');
+  select.onchange=()=>{visit().foodOrigin=byId.has(select.value)?select.value:null;persist();render();app.querySelector('#foodOrigin').focus({preventScroll:true})};
+  mountMap(app.querySelector('#foodCanvas'),{food:dest,start:visit().start,startBooth:visit().foodOrigin,picking:true,notify,
+   onBooth:b=>{visit().foodOrigin=b.id;select.value=b.id;persist()},
+   onPick:p=>{visit().foodOrigin=null;visit().start=p;select.value='';select.options[0].textContent='지도에서 찍은 통로';persist()},
+   onRoute:points=>{
+    const origin=byId.get(visit().foodOrigin);
+    if(!origin&&!visit().start){status.textContent='지금 있는 부스를 선택하거나 지도에서 부스·흰색 통로를 누르세요.';return}
+    const name=origin?origin.id+' '+origin.name:'선택한 통로';
+    status.textContent=points.length?name+' → '+(dest.event?dest.id+' '+dest.name:'2홀 출구 방면 → '+dest.floor+'층 '+dest.name):'연결된 통로를 찾지 못했어요. 가까운 흰색 통로를 다시 눌러 주세요.';
+   }});
+ }
  if(page==='route'){
   mountMap(document.querySelector('#mapCanvas'),{booth:b,start:visit().start,picking:true,notify,onPick:p=>{visit().start=p;persist();document.querySelector('#origin').textContent='지도에서 찍은 위치'},onRoute:points=>{
    if(visit().start)document.querySelector('#routeText').textContent=points.length?'보라색 선을 따라 '+b.id+' 부스 옆 통로까지 이동하세요.':'연결된 통로를 찾지 못했어요. 출발점을 다시 찍어 주세요.';
@@ -251,6 +272,11 @@ app.addEventListener('click',e=>{
  const a=btn.dataset;
  if(eventDays.includes(Number(a.day))){day=Number(a.day);persist();render()}
  if(a.ticket){visit().ticket=a.ticket;persist();render()}
+ if(a.foodFrom&&byId.has(a.foodFrom)){visit().foodOrigin=a.foodFrom;persist();location.hash='#food/hall'}
+ if(btn.hasAttribute('data-plan-zoom')){
+  const svg=btn.closest('figure').querySelector('svg'),zoom=btn.getAttribute('aria-pressed')!=='true';
+  svg.setAttribute('viewBox',zoom?svg.dataset.close:svg.dataset.full);btn.setAttribute('aria-pressed',String(zoom));btn.textContent=zoom?'층 전체':'확대';
+ }
  if(a.area)location.hash=a.area==='in'?'#food/hall':'#food/out';
  if(a.fav)favorites(btn);
  if(a.filter){filter=a.filter;app.querySelectorAll('[data-filter]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.filter===filter));results()}

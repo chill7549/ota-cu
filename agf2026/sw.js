@@ -1,12 +1,13 @@
 importScripts('./stage-data.js');
 const scope = self.registration.scope;
 const prefix = 'ota-cu:' + new URL(scope).pathname + ':';
-const current = prefix + 'agf-2026-12-04-dining-1';
+const current = prefix + 'agf-2026-12-04-food-routes-1';
 const catalogUrl = new URL('assets/gallery/catalog.json',scope).href;
 const galleryRoot = new URL('assets/gallery/',scope).href;
 const paths = [
   'index.html','style.css','manifest.webmanifest','app.js','map.js','routing.js','tour.js','tour-worker.js','order-editor.js',
-  'program.js','field-tips.js','sales.js','contact.js','booths.js','doors.js','guide.js','dining.js','gallery.js','assets/aisles.bin','assets/entry-gates.jpg',
+  'program.js','field-tips.js','sales.js','contact.js','booths.js','doors.js','guide.js','dining.js','dining-route.js','gallery.js','assets/aisles.bin','assets/entry-gates.jpg',
+  ...[1,2,3].map(level=>'assets/dining/floor-'+level+'.webp'),
   ...[274,36,45,47,275,272,276,273,38].map(id=>'assets/dining/'+id+'-menu.webp'),
   ...[274,36,45,46,47,48,275,272,276,273,240,38,246].map(id=>'assets/dining/'+id+'.webp'),
   'stage-data.js','stages.js',...[18,19,20,21].map(id=>'assets/cafe/'+id+'.jpg'),

@@ -147,7 +147,7 @@ official-gallery{display:block}official-gallery[hidden]{display:none}
 .diningFloor h3 { display:flex; align-items:baseline; gap:10px; padding-bottom:6px; border-bottom:1px solid var(--ink); }
 .diningFloor ul { list-style:none; margin:0; padding:0; }
 .diningCard { border-bottom:1px solid #d8cfd7; }
-.diningCard summary { display:grid; grid-template-columns:clamp(84px,24vw,134px) 1fr; gap:12px; align-items:start; padding:14px 0; cursor:pointer; }
+.diningCard .dishRoute { color:var(--ink); text-decoration:none; display:grid; grid-template-columns:clamp(84px,24vw,134px) 1fr; gap:12px; align-items:start; padding:14px 0; cursor:pointer; }
 .diningCard summary::-webkit-details-marker { display:none; }
 .dishThumb { display:grid; justify-items:center; gap:3px; }
 .dishThumb img { width:100%; aspect-ratio:1.24; object-fit:contain; background:white; border-radius:8px; }
@@ -160,3 +160,17 @@ official-gallery{display:block}official-gallery[hidden]{display:none}
 .dishFooter small:last-child { color:var(--violet); }
 .dishDetail { padding:0 0 14px; }
 .dishDetail img { display:block; width:auto; height:auto; max-width:100%; max-height:85vh; margin:0 auto; object-fit:contain; }
+.dishMenuToggle { width:fit-content; margin-bottom:6px; padding:6px 3px; color:var(--violet); font-size:14px; font-weight:650; cursor:pointer; }
+.diningOrigin { display:grid; gap:6px; margin:16px 0; font-weight:700; }
+.diningOrigin select { width:100%; min-height:46px; border:1px solid #91859a; border-radius:8px; padding:8px; background:#fffdf8; }
+.diningMapTag rect { fill:#382273; stroke:white; stroke-width:2px; }
+.diningMapTag text { fill:white; font-size:17px; font-weight:750; }
+.foodSteps { padding-left:1.55em; }
+.foodSteps li { padding:3px 0 5px 4px; }
+.foodSteps li::marker { color:var(--violet); font-weight:750; }
+.facilityPlan { margin:16px 0 0; border:1px solid #c7becb; border-radius:10px; background:white; overflow:hidden; }
+.facilityPlan figcaption { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:6px 12px; background:#f2edf8; }
+.facilityPlan button { min-height:40px; border:0; background:transparent; color:var(--violet); font-weight:700; }
+.facilityPlan svg { display:block; width:100%; height:auto; }
+.facilityHalo,.facilityMark { fill:none; stroke:white; stroke-width:7; vector-effect:non-scaling-stroke; }
+.facilityMark { stroke:#a32c17; stroke-width:3; }

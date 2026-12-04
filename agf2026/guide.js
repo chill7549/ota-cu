@@ -39,8 +39,8 @@ function hallFood(floor){
   [21,'자판기 캔 드링크',[['걸즈 밴드 크라이 캔 드링크','7,000원','11가지 캔 디자인 중 랜덤 1종 · 카드 결제']]]
  ];
  const groups=menus.map(([id,title,items])=>'<section class="menuGroup"><h3>'+title+'</h3>'+items.map(([name,price,desc])=>'<div class="menuItem"><span><strong>'+name+'</strong><small>'+desc+'</small></span><b>'+price+'</b></div>').join('')+'<img loading="lazy" class="menuPoster" src="assets/cafe/'+id+'.jpg" alt="'+title+' 공식 메뉴판"><div class="links">'+external('https://www.agfkorea.com/collabo?idx='+id,'공식 안내')+'</div></section>').join('');
- const eventFood = '<details class="eventDining help"><summary>4홀 AGF 한정 먹거리 · 콜라보 카페 등 3곳</summary><p class="eyebrow">4홀 · E02</p><h2>애니플러스 콜라보 카페</h2><a class="bare" href="#route/E02">카페까지 길찾기 ›</a>'+groups+
-  '<section class="section"><h2>4홀의 다른 식음 부스</h2><a class="rowlink" href="#route/E03"><span><strong>E03 오사카당고</strong><small>당고 · 맛과 가격은 현장 확인</small></span><b class="push">›</b></a><a class="rowlink" href="#route/E01"><span><strong>E01 메가박스</strong><small>부스 위치 확인 · 판매 메뉴와 가격 미확인</small></span><b class="push">›</b></a><div class="links">'+external('https://www.agfkorea.com/event?idx=3','공식 부스 배치도')+'</div></section></details>';
+ const eventFood = '<details class="eventDining help"><summary>4홀 AGF 한정 먹거리 · 콜라보 카페 등 3곳</summary><p class="eyebrow">4홀 · E02</p><h2>애니플러스 콜라보 카페</h2><a class="bare" href="#dine/E02/1">카페까지 길찾기 ›</a>'+groups+
+  '<section class="section"><h2>4홀의 다른 식음 부스</h2><a class="rowlink" href="#dine/E03/1"><span><strong>E03 오사카당고</strong><small>당고 · 맛과 가격은 현장 확인</small></span><b class="push">›</b></a><a class="rowlink" href="#dine/E01/1"><span><strong>E01 메가박스</strong><small>부스 위치 확인 · 판매 메뉴와 가격 미확인</small></span><b class="push">›</b></a><div class="links">'+external('https://www.agfkorea.com/event?idx=3','공식 부스 배치도')+'</div></section></details>';
  return '<h1>전시장 안 먹거리</h1><div class="segments"><button data-area="out" aria-pressed="false">전시장 밖</button><button data-area="in" aria-pressed="true">전시장 안</button></div>'+(!['2','3'].includes(floor)?eventFood:'')+diningDirectory(floor,external);
 }
 export function restaurantPage(f){

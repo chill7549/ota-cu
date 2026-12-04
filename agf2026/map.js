@@ -72,15 +72,16 @@ function gateLabels(svg){
   }
   svg.append(layer);
 }
-export function mapPanel(picking=false,tour=false){
-  const legend=picking?'<div class="mapLegend"><i>● 출발</i><b>'+(tour?'숫자 · 방문 순서':'◆ 목적 부스')+'</b><span>보라색 선 · 추천 통로</span></div>':'';
+export function mapPanel(picking=false,tour=false,food=null){
+  const endLabel=food?(food.event?'◆ 음식 부스':'◆ 2홀 출구 방면'):tour?'숫자 · 방문 순서':'◆ 목적 부스';
+  const legend=picking?'<div class="mapLegend"><i>● 출발</i><b>'+endLabel+'</b><span>보라색 선 · 추천 통로</span></div>':'';
   const hallPicker=picking?'<strong>전시장 배치도</strong>':'<label class="hallPicker">홀 이동 <select aria-label="지도에서 이동할 홀"><option value="">선택</option>'+[1,2,3,4,5].map(n=>'<option value="'+n+'">'+n+'홀</option>').join('')+'</select></label>';
   return '<div class="tools">'+hallPicker+'<div><button data-zoom="out" aria-label="지도 축소">−</button><button data-zoom="in" aria-label="지도 확대">＋</button><button data-zoom="fit" aria-label="전시장 전체 보기">전체</button></div></div><div class="mapport" tabindex="0" aria-label="부스 지도. 확대한 뒤 지도를 밀어 이동할 수 있습니다"><svg xmlns="'+ns+'" viewBox="0 0 1550 914" role="group" aria-label="킨텍스 제1전시장 1~5홀"><image href="assets/floor_2.jpg" width="1550" height="914" preserveAspectRatio="none"/><g class="boothLayer"></g><g class="overlay" pointer-events="none"></g></svg></div>'+legend;
 }
-export async function mountMap(root,{booth,start=null,picking=false,onPick,onBooth,notify,onRoute,tourIds,fixedOrder=false,onTour}){
+export async function mountMap(root,{booth,start=null,picking=false,onPick,onBooth,notify,onRoute,tourIds,fixedOrder=false,onTour,food=null,startBooth=null}){
   const svg=root.querySelector('svg'),port=root.querySelector('.mapport'),overlay=root.querySelector('.overlay');
-  const blocks=boothLayer(svg.querySelector('.boothLayer'),picking);
-  gateLabels(svg);
+  const blocks=boothLayer(svg.querySelector('.boothLayer'),picking&&!food);
+  if(!food)gateLabels(svg);
   let marked;
   let zoom=1,origin=start,chosen=booth,points=[],router;
   let plan=null,activeLeg=-1;
@@ -90,6 +91,32 @@ export async function mountMap(root,{booth,start=null,picking=false,onPick,onBoo
     return '<g transform="translate('+x+' '+y+') scale('+scale+')" fill="'+color+'" stroke="white" stroke-width="1.3">'+symbol+'</g>';
   };
   function draw(){
+    if(food){
+      const eventBooth=food.event && booths.find(b=>b.id===food.id);
+      const end=eventBooth || {x:450,y:794};
+      const source=blocks.get(startBooth);
+      if(marked!==source){
+        marked?.classList.remove('isSelected');marked?.setAttribute('aria-pressed','false');
+        source?.classList.add('isSelected');source?.setAttribute('aria-pressed','true');marked=source;
+      }
+      points=router?router.foodRoute(origin,startBooth,eventBooth?.id):[];
+      overlay.replaceChildren();
+      if(points.length)overlay.append(svgNode('polyline',{points:points.map(p=>p.x+','+p.y).join(' '),class:'tourLine'}));
+      overlay.insertAdjacentHTML('beforeend',marker(end.x,end.y,'#542dc5','end'));
+      const first=points[0] || (!startBooth && origin);
+      if(first)overlay.insertAdjacentHTML('beforeend',marker(first.x,first.y,'#ee5131','start'));
+      const label=eventBooth?food.id+' '+food.name:food.name+' · '+food.floor+'층 '+(food.floor>1?'올라가는 곳 방면':'방면');
+      const hall=food.hall;
+      const scale=Math.max(1,Math.min(2.6,W/(svg.clientWidth||W)));
+      const half=Math.min(158,Math.max(80,label.length*6.5));
+      const targetX=eventBooth?eventBooth.x:[155,450,760,1060,1385][hall-1];
+      const x=Math.max(half*scale+3,Math.min(W-half*scale-3,targetX));
+      const y=eventBooth?eventBooth.y+30*scale:H-20*scale;
+      const tag=svgNode('g',{class:'diningMapTag',transform:'translate('+x+' '+y+') scale('+scale+')'});
+      tag.append(svgNode('rect',{x:-half,y:-19,width:half*2,height:37,rx:7}),svgNode('text',{'text-anchor':'middle',y:6},label));overlay.append(tag);
+      if(router)onRoute?.(points);
+      return;
+    }
     if(tourIds){
       overlay.replaceChildren();
       for(const [i,leg] of (plan?.legs||[]).entries()){
@@ -227,15 +254,20 @@ export async function mountMap(root,{booth,start=null,picking=false,onPick,onBoo
     if(!id)return;
     chosen=booths.find(b=>b.id===id);draw();onBooth?.(chosen);
   }
-  svg.onkeydown=e=>{if(!picking&&(e.key==='Enter'||e.key===' ')&&e.target.hasAttribute('data-booth')){e.preventDefault();select(e.target)}};
+  function pickFoodBooth(id){
+    startBooth=id;onBooth?.(booths.find(b=>b.id===id));draw();
+  }
+  svg.onkeydown=e=>{if((!picking||food)&&(e.key==='Enter'||e.key===' ')&&e.target.hasAttribute('data-booth')){e.preventDefault();if(food)pickFoodBooth(e.target.dataset.booth);else select(e.target)}};
   svg.onclick=e=>{
     if(dragged && e.detail!==0)return;
     const rect=svg.getBoundingClientRect(),x=(e.clientX-rect.left)*W/rect.width,y=(e.clientY-rect.top)*H/rect.height;
     if(picking){
+      const id=e.target.closest('[data-booth]')?.dataset.booth;
+      if(food&&id){pickFoodBooth(id);return}
       if(!router){notify('통로 지도를 준비하고 있어요. 잠시 후 다시 눌러주세요.');return}
       const hit=router.snap(x,y,9);
       if(!hit){notify('부스 사이의 흰색 통로를 눌러주세요. 확대하면 더 정확해요.');return}
-      origin=hit;onPick?.(hit);draw();calculateTour();return;
+      origin=hit;startBooth=null;onPick?.(hit);draw();calculateTour();return;
     }
     select(e.target);
   };

@@ -104,5 +104,26 @@ export function makeRouter(bytes, booths) {
     explore(from);
     return distances[to] < 0 ? [] : pathTo(to);
   }
-  return { snap, route, destinations, costsFrom, leg, indexOf };
+  // The AGF aisle grid ends at the front aisle of Hall 2. The public lobby
+  // continues on the separate KINTEX facilities plan.
+  function foodRoute(start, originBooth, eventBooth) {
+    const freePoint = start && snap(start.x, start.y);
+    const origins = originBooth ? destinations.get(originBooth) : freePoint && [indexOf(freePoint.x,freePoint.y)];
+    const ends = eventBooth ? destinations.get(eventBooth) : [indexOf(450,794)];
+    if (!origins?.length || !ends?.length) return [];
+    let shortest = Infinity, points = [];
+    for (const end of ends) {
+      if (!walkable(end)) continue;
+      explore(end);
+      for (const origin of origins) {
+        const distance = distances[origin];
+        if (distance >= 0 && distance < shortest) {
+          shortest = distance;
+          points = pathTo(origin).reverse();
+        }
+      }
+    }
+    return points;
+  }
+  return { snap, route, destinations, costsFrom, leg, indexOf, foodRoute };
 }

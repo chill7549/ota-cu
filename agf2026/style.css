@@ -174,3 +174,13 @@ official-gallery{display:block}official-gallery[hidden]{display:none}
 .facilityPlan svg { display:block; width:100%; height:auto; }
 .facilityHalo,.facilityMark { fill:none; stroke:white; stroke-width:7; vector-effect:non-scaling-stroke; }
 .facilityMark { stroke:#a32c17; stroke-width:3; }
+
+.homeHeading { display:flex; align-items:center; gap:16px; margin:6px 0 14px; }
+.homeHeading h1 { margin:0; }
+.shareQr { border:1px solid #d6cce3; border-radius:8px; padding:1px 3px 3px; background:#fdfbf8; color:var(--violet); font-weight:700; }
+.shareQr img { display:block; }
+.shareQr span { display:block; font-size:11px; line-height:1.1; }
+#webQr { box-sizing:border-box; width:min(390px,92vw); max-height:92dvh; overflow:auto; padding:18px; border:0; border-radius:16px; text-align:center; background:#fdfbf8; color:var(--ink); }
+#webQr::backdrop { background:rgb(30 23 40 / 65%); }
+#webQr img { display:block; width:100%; height:auto; margin:8px auto; }
+#webQr p { margin:0 0 12px; }

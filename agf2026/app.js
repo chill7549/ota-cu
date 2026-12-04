@@ -99,9 +99,15 @@ async function prepare(command='STATUS'){
  }catch(e){saveText=e.message&&e.message.match(/[가-힣]/)?e.message:'인터넷 연결과 저장 공간을 확인한 뒤 다시 저장해 주세요.'}
  working=false;paintStorage();
 }
+const homeHeading = `<div class="homeHeading"><h1>나의 AGF</h1>
+ <button type="button" class="shareQr" aria-label="오타큐 웹앱 QR 코드 확대" aria-haspopup="dialog" aria-controls="webQr">
+ <img src="assets/otaqu-web-qr.png" width="54" height="54" alt=""><span>QR 확대</span></button></div>
+ <dialog id="webQr" aria-labelledby="webQrTitle"><h2 id="webQrTitle">오타큐 웹앱 QR 코드</h2>
+ <img src="assets/otaqu-web-qr.png" width="564" height="564" alt="오타큐 정식 웹앱 주소를 담은 QR 코드">
+ <p>다른 핸드폰의 카메라로 스캔하세요.</p><button type="button" class="secondary" autofocus>닫기</button></dialog>`;
 function home(){
  const v=visit(),t=flavors[v.ticket];
- return '<h1>나의 AGF</h1>'+days()+'<section class="ticket"><div class="copy"><strong>AGF<span>2026</span></strong><b>킨텍스 제1전시장 · 1–5홀</b></div><img alt="" src="assets/visitor.webp"><div class="stub">12.0'+day+' / '+weekdaysEn[day]+'</div></section><a class="rowlink" href="#entry"><span class="iconTile">'+icon('ticket')+'</span><span><strong>입장 안내</strong><small>'+t.label+' · '+t.time+' 입장</small></span><b class="push">›</b></a><official-gallery preview day="'+day+'"></official-gallery><div class="homeGrid"><section class="section"><div class="heading"><h2>찜한 부스</h2><span class="minor">'+dayLabel()+' · '+v.fav.length+'곳</span></div><div class="list">'+(v.fav.length?v.fav.map(id=>row(byId.get(id),'상세 정보와 길찾기')).join(''):'<p class="empty">가고 싶은 부스에서 ‘찜하기’를 누르면 여기에 모여요.</p>')+'</div><a class="primary wide subtitle" href="#map">'+icon('map')+'부스 지도 열기</a></section><section id="offline" class="section">'+storageSection()+'</section></div>';
+ return homeHeading+days()+'<section class="ticket"><div class="copy"><strong>AGF<span>2026</span></strong><b>킨텍스 제1전시장 · 1–5홀</b></div><img alt="" src="assets/visitor.webp"><div class="stub">12.0'+day+' / '+weekdaysEn[day]+'</div></section><a class="rowlink" href="#entry"><span class="iconTile">'+icon('ticket')+'</span><span><strong>입장 안내</strong><small>'+t.label+' · '+t.time+' 입장</small></span><b class="push">›</b></a><official-gallery preview day="'+day+'"></official-gallery><div class="homeGrid"><section class="section"><div class="heading"><h2>찜한 부스</h2><span class="minor">'+dayLabel()+' · '+v.fav.length+'곳</span></div><div class="list">'+(v.fav.length?v.fav.map(id=>row(byId.get(id),'상세 정보와 길찾기')).join(''):'<p class="empty">가고 싶은 부스에서 ‘찜하기’를 누르면 여기에 모여요.</p>')+'</div><a class="primary wide subtitle" href="#map">'+icon('map')+'부스 지도 열기</a></section><section id="offline" class="section">'+storageSection()+'</section></div>';
 }
 const favoriteLabel=pressed=>pressed?'♥ 찜 해제':'♡ 찜하기';
 function favoriteButton(id){
@@ -242,6 +248,9 @@ function render(){
  document.title=(app.querySelector('h1')?.textContent||'나의 AGF')+' · 오타큐';
  if(page==='stage')paintCalendar(day,visit().shows);
  if(page==='home'){
+  const qr=app.querySelector('#webQr');
+  app.querySelector('.shareQr').onclick=()=>qr.showModal();
+  qr.querySelector('button').onclick=()=>qr.close();
   app.querySelector('.homeGrid').after(backupPanel(()=>({day,visits}),restoreBackup));
   app.append(document.createElement('ota-contact'));
   app.querySelector('.homeGrid .list').insertAdjacentHTML('beforebegin',tourLink());

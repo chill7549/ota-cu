@@ -51,7 +51,7 @@ function announcedSales(id){
 const activeEvents=id=>info(id).events.filter(e=>e.days.includes(day));
 const dayLabel=()=>weekdays[day]+'요일';
 const row=(b,sub)=>'<a class="record" href="#booth/'+b.id+'"><b class="code">'+b.id+'</b><span><strong>'+esc(b.name)+'</strong><small>'+esc(sub||b.aliases||'부스 상세 보기')+'</small></span></a>';
-let page,selectedId='A33',query='',filter='전체',area='out',saved=false,saveText='기기 저장 상태 확인 중…',working=false;
+let page,selectedId='A33',query='',filter='전체',saved=false,saveText='기기 저장 상태 확인 중…',working=false;
 function storageSection(){
  return '<div class="heading"><h2>아이폰에 저장</h2><span class="minor"><i class="statusDot '+(saved?'ready':'')+'"></i>'+(saved?'준비 완료':'현장 자료')+'</span></div><div class="panel"><h3>금·토·일 오프라인 팩</h3><p class="saveLine">공식 지도 · 107개 부스 · 굿즈와 보상 이미지 · 도보 통로</p><p class="saveState" role="status">'+esc(saveText)+'</p><button class="secondary wide" id="savePack" '+(working?'disabled':'')+'>'+(working?'준비 중…':saved?'저장 상태 다시 확인':'현장 자료 저장')+'</button></div><details class="help"><summary>아이폰 홈 화면에 추가하는 방법</summary><p>Safari에서 이 주소를 연 뒤 공유 → 홈 화면에 추가를 선택하세요. 홈 화면의 오타큐를 온라인에서 한 번 열고 ‘오프라인 사용 가능’을 확인해 주세요.</p></details>';
 }
@@ -198,7 +198,7 @@ function paintTourResult({loading,error,plan,showLeg}){
 }
 function render(){
  unmountMap();
- const [raw,id]=location.hash.slice(1).split('/');
+ const [raw,id,floor]=location.hash.slice(1).split('/');
  page=raw||'home';const b=byId.get(id);
  if((page==='booth'||page==='route')&&!b)page='map';
  const f=food.find(i=>i.id===id);
@@ -211,14 +211,14 @@ function render(){
  case 'booth':selectedId=id;html=boothPage(b);break;
  case 'route':selectedId=id;html=routePage(b);break;
  case 'stage':html=stagePage(day,visit().shows,days());break;
- case 'food':if(id==='hall')area='in';html=f?restaurantPage(f):foodPage(area);break;
+ case 'food':html=f?restaurantPage(f):foodPage(id==='out'?'out':'in',floor);break;
  default:page='home';html=home();
  }
  app.innerHTML=html;
  const mapCanvas=app.querySelector('#mapCanvas');
  if(mapCanvas)mapCanvas.insertAdjacentHTML('beforeend','<p class="mapHint">두 손가락으로 확대·축소 · 한 손가락으로 이동</p><details class="help mapGates"><summary>'+dayLabel()+' 출입구 · 패스트 1홀 / 출구 2홀</summary>'+gateGuide(day,visit().ticket)+'<a class="bare" href="#entry">권종별 입장 안내 ›</a></details>');
  const active=['booth','route','tour'].includes(page)?'map':['entry','gallery','stage'].includes(page)?'home':page;
- document.querySelector('#tabs').innerHTML=[['home','내 방문'],['map','부스 지도'],['food','주변 식당']].map(([p,t])=>'<a href="#'+p+'" '+(p===active?'aria-current="page"':'')+'>'+icon(p)+t+'</a>').join('');
+ document.querySelector('#tabs').innerHTML=[['home','내 방문'],['map','부스 지도'],['food','먹거리']].map(([p,t])=>'<a href="#'+p+'" '+(p===active?'aria-current="page"':'')+'>'+icon(p)+t+'</a>').join('');
  document.title=(app.querySelector('h1')?.textContent||'나의 AGF')+' · 오타큐';
  if(page==='stage')paintCalendar(day,visit().shows);
  if(page==='home'){
@@ -251,7 +251,7 @@ app.addEventListener('click',e=>{
  const a=btn.dataset;
  if(eventDays.includes(Number(a.day))){day=Number(a.day);persist();render()}
  if(a.ticket){visit().ticket=a.ticket;persist();render()}
- if(a.area){area=a.area;const hash=area==='in'?'#food/hall':'#food';if(location.hash===hash)render();else location.hash=hash}
+ if(a.area)location.hash=a.area==='in'?'#food/hall':'#food/out';
  if(a.fav)favorites(btn);
  if(a.filter){filter=a.filter;app.querySelectorAll('[data-filter]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.filter===filter));results()}
  if(btn.id==='savePack')prepare('SAVE');

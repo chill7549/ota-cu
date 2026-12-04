@@ -1,7 +1,7 @@
 importScripts('./stage-data.js');
 const scope = self.registration.scope;
 const prefix = 'ota-cu:' + new URL(scope).pathname + ':';
-const current = prefix + 'agf-2026-reports-2';
+const current = prefix + 'agf-2026-reports-3';
 const catalogUrl = new URL('assets/gallery/catalog.json',scope).href;
 const galleryRoot = new URL('assets/gallery/',scope).href;
 const paths = [

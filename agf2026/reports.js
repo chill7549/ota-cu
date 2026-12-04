@@ -81,6 +81,7 @@ class Reports extends HTMLElement{
       const name=r.kind==='note'?r.text:targets(r.booth,this.day,r.kind)[r.target];
       if(!name)continue;
       const li=element('li'),head=element('strong',r.kind==='wait'?'대기 '+r.value+'분':kinds[r.kind]);
+      if(r.kind==='stock'||r.kind==='event')head.className='reportAlert';
       if(!this.booth){const a=element('a',r.booth+' '+boothNames.get(r.booth));a.href='#booth/'+r.booth;li.append(a);}
       li.append(head,element('span',name),element('small',clock.format(r.last)+' · 제보 '+r.count+'건'+(r.kind==='wait'?' · 중앙값':'')));
       this.list.append(li);
